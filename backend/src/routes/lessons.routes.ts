@@ -68,7 +68,7 @@ async function assertLessonUnlocked(userId: string, lessonId: string): Promise<v
 
 lessonsRouter.get('/:lessonId', requireAuth, async (req, res, next) => {
   try {
-    await assertLessonUnlocked(req.user!.sub, req.params.lessonId);
+    await assertLessonUnlocked(req.user!.sub, String(req.params.lessonId));
 
     const user = await syncUserHearts(req.user!.sub);
     if (user.hearts <= 0) {
@@ -76,7 +76,7 @@ lessonsRouter.get('/:lessonId', requireAuth, async (req, res, next) => {
     }
 
     const lesson = await prisma.lesson.findUnique({
-      where: { id: req.params.lessonId },
+      where: { id: String(req.params.lessonId) },
       include: {
         unit: { include: { language: { select: { ttsLocale: true, name: true } } } },
         exercises: {
@@ -121,10 +121,10 @@ lessonsRouter.post(
   validateBody(submitAnswerSchema),
   async (req, res, next) => {
     try {
-      await assertLessonUnlocked(req.user!.sub, req.params.lessonId);
+      await assertLessonUnlocked(req.user!.sub, String(req.params.lessonId));
 
       const exercise = await prisma.exercise.findFirst({
-        where: { id: req.body.exerciseId, lessonId: req.params.lessonId },
+        where: { id: req.body.exerciseId, lessonId: String(req.params.lessonId) },
       });
 
       if (!exercise) {
@@ -200,9 +200,9 @@ lessonsRouter.post(
   validateBody(completeLessonSchema),
   async (req, res, next) => {
     try {
-      await assertLessonUnlocked(req.user!.sub, req.params.lessonId);
+      await assertLessonUnlocked(req.user!.sub, String(req.params.lessonId));
 
-      const lesson = await prisma.lesson.findUnique({ where: { id: req.params.lessonId } });
+      const lesson = await prisma.lesson.findUnique({ where: { id: String(req.params.lessonId) } });
       if (!lesson) {
         throw new AppError(404, 'Lesson not found');
       }

@@ -55,7 +55,7 @@ coursesRouter.patch(
 coursesRouter.get('/:languageCode', requireAuth, async (req, res, next) => {
   try {
     const language = await prisma.language.findUnique({
-      where: { code: req.params.languageCode.toLowerCase() },
+      where: { code: String(req.params.languageCode).toLowerCase() },
       include: {
         units: {
           orderBy: { orderIndex: 'asc' },

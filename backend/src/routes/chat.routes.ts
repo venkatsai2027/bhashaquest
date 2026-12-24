@@ -57,7 +57,7 @@ chatRouter.get('/:username', requireAuth, async (req, res, next) => {
   try {
     await purgeExpiredChatMessages();
     const userId = req.user!.sub;
-    const friend = await resolveFriendForChat(userId, req.params.username);
+    const friend = await resolveFriendForChat(userId, String(req.params.username));
     const now = new Date();
 
     const rows = await prisma.chatMessage.findMany({
@@ -114,7 +114,7 @@ chatRouter.post(
     try {
       await purgeExpiredChatMessages();
       const userId = req.user!.sub;
-      const friend = await resolveFriendForChat(userId, req.params.username);
+      const friend = await resolveFriendForChat(userId, String(req.params.username));
 
       const cleanText = req.body.text.trim();
       const enc = encryptChatText(cleanText);
@@ -151,7 +151,7 @@ chatRouter.post(
 chatRouter.delete('/:username', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const friend = await resolveFriendForChat(userId, req.params.username);
+    const friend = await resolveFriendForChat(userId, String(req.params.username));
 
     await prisma.chatMessage.deleteMany({
       where: { senderId: userId, recipientId: friend.id },

@@ -25,7 +25,7 @@ const AVATAR_LABELS: Record<string, string> = {
 publicProfileRouter.get('/:username', async (req, res, next) => {
   try {
     const user = await prisma.user.findUnique({
-      where: { username: req.params.username },
+      where: { username: String(req.params.username) },
       select: {
         username: true,
         displayName: true,

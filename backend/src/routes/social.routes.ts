@@ -124,7 +124,7 @@ socialRouter.post(
 socialRouter.delete('/unfollow/:username', requireAuth, async (req, res, next) => {
   try {
     const target = await prisma.user.findUnique({
-      where: { username: req.params.username },
+      where: { username: String(req.params.username) },
       select: { id: true },
     });
     if (!target) {

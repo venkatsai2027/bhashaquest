@@ -47,7 +47,7 @@ async function countCompletedUnits(userId: string, languageId: string): Promise<
 storiesRouter.get('/detail/:storyId', requireAuth, async (req, res, next) => {
   try {
     const story = await prisma.story.findUnique({
-      where: { id: req.params.storyId },
+      where: { id: String(req.params.storyId) },
       include: { language: { select: { id: true, ttsLocale: true, name: true } } },
     });
     if (!story) {
@@ -81,7 +81,7 @@ storiesRouter.get('/detail/:storyId', requireAuth, async (req, res, next) => {
 storiesRouter.get('/:languageCode', requireAuth, async (req, res, next) => {
   try {
     const language = await prisma.language.findUnique({
-      where: { code: req.params.languageCode.toLowerCase() },
+      where: { code: String(req.params.languageCode).toLowerCase() },
       include: {
         stories: {
           orderBy: { orderIndex: 'asc' },
@@ -128,7 +128,7 @@ storiesRouter.get('/:languageCode', requireAuth, async (req, res, next) => {
 
 storiesRouter.post('/:storyId/complete', requireAuth, async (req, res, next) => {
   try {
-    const story = await prisma.story.findUnique({ where: { id: req.params.storyId } });
+    const story = await prisma.story.findUnique({ where: { id: String(req.params.storyId) } });
     if (!story) {
       throw new AppError(404, 'Story not found');
     }
