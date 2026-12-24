@@ -1,0 +1,252 @@
+{
+  "languageCode": "hi",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Masala Chai in Delhi",
+      "nativeTitle": "दिल्ली की चाय",
+      "subtitle": "Order chai and samosa with a friend",
+      "emoji": "☕",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Aarav",
+          "avatar": "👨🏽",
+          "script": "नमस्ते! चाय पीने चलें?",
+          "transliteration": "Namaste! Chāy pīne chaleṁ?",
+          "translation": "Hello! Shall we go for tea?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "बिलकुल! मुझे कम चीनी चाहिए।",
+          "transliteration": "Bilkul! Mujhe kam chīnī chāhiye.",
+          "translation": "Definitely! I want less sugar.",
+          "question": {
+            "prompt": "How does Venkat want his tea?",
+            "options": [
+              "With less sugar",
+              "Iced",
+              "Extra sweet"
+            ],
+            "correctAnswer": "With less sugar"
+          }
+        },
+        {
+          "speaker": "Aarav",
+          "avatar": "👨🏽",
+          "script": "भैया, कितना हुआ?",
+          "transliteration": "Bhaiyā, kitnā huā?",
+          "translation": "Brother, how much is it?"
+        },
+        {
+          "speaker": "Vendor",
+          "avatar": "🧑🏽‍🍳",
+          "script": "तीस रुपये हुए।",
+          "transliteration": "Tīs rupaye hue.",
+          "translation": "It is thirty rupees.",
+          "question": {
+            "prompt": "What is the total?",
+            "options": [
+              "30 rupees",
+              "15 rupees",
+              "100 rupees"
+            ],
+            "correctAnswer": "30 rupees"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto to Connaught Place",
+      "nativeTitle": "कनॉट प्लेस ऑटो",
+      "subtitle": "Give directions cleanly in Hindi",
+      "emoji": "🛺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Neha",
+          "avatar": "👩🏽",
+          "script": "भैया, सीधे चलकर बाएँ मुड़िए।",
+          "transliteration": "Bhaiyā, sīdhe chalkar bāeṁ muṛiye.",
+          "translation": "Brother, go straight and turn left."
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "ठीक है मैडम, वहाँ रोक दूँ?",
+          "transliteration": "Ṭhīk hai maiḍam, vahāṁ rok dūṁ?",
+          "translation": "Okay madam, shall I stop there?",
+          "question": {
+            "prompt": "Which direction does Neha say?",
+            "options": [
+              "Left",
+              "Right",
+              "U-turn"
+            ],
+            "correctAnswer": "Left"
+          }
+        },
+        {
+          "speaker": "Neha",
+          "avatar": "👩🏽",
+          "script": "जी हाँ, धन्यवाद!",
+          "transliteration": "Jī hāṁ, dhanyavād!",
+          "translation": "Yes please, thank you!",
+          "question": {
+            "prompt": "Is Neha polite?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Office Chai Break",
+      "nativeTitle": "ऑफिस चाय ब्रेक",
+      "subtitle": "Quick small talk with a teammate",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Rohan",
+          "avatar": "👨🏽",
+          "script": "खाना हो गया?",
+          "transliteration": "Khānā ho gayā?",
+          "translation": "Did you eat?"
+        },
+        {
+          "speaker": "Priya",
+          "avatar": "👩🏽",
+          "script": "नहीं, तीन बजे मीटिंग है।",
+          "transliteration": "Nahīṁ, tīn baje mīṭiṅg hai.",
+          "translation": "No, I have a meeting at 3.",
+          "question": {
+            "prompt": "When is Priya's meeting?",
+            "options": [
+              "At 3 o'clock",
+              "At 10 AM",
+              "Tomorrow"
+            ],
+            "correctAnswer": "At 3 o'clock"
+          }
+        },
+        {
+          "speaker": "Rohan",
+          "avatar": "👨🏽",
+          "script": "चलो, बाद में मिलते हैं!",
+          "transliteration": "Chalo, bād meṁ milte haiṁ!",
+          "translation": "Alright, let's meet later!",
+          "question": {
+            "prompt": "When will they meet?",
+            "options": [
+              "Later",
+              "Never"
+            ],
+            "correctAnswer": "Later"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Delivery at the Gate",
+      "nativeTitle": "गेट पर डिलीवरी",
+      "subtitle": "Guide a rider smoothly",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "सर, मैं मेन गेट के पास हूँ।",
+          "transliteration": "Sar, maiṁ men geṭ ke pās hūṁ.",
+          "translation": "Sir, I am near the main gate."
+        },
+        {
+          "speaker": "Amit",
+          "avatar": "🧑🏽",
+          "script": "सिक्योरिटी को दे दीजिए, ऑनलाइन पे कर दिया है।",
+          "transliteration": "Sikyōriṭī ko de dījiye, ōn-lāin pe kar diyā hai.",
+          "translation": "Give to security, I paid online.",
+          "question": {
+            "prompt": "How did Amit pay?",
+            "options": [
+              "Online",
+              "Cash",
+              "Cheque"
+            ],
+            "correctAnswer": "Online"
+          }
+        },
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "जी सर, शुक्रिया!",
+          "transliteration": "Jī sar, śukriyā!",
+          "translation": "Okay sir, thank you!",
+          "question": {
+            "prompt": "Who receives the parcel?",
+            "options": [
+              "Security",
+              "Driver"
+            ],
+            "correctAnswer": "Security"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Diwali Wishes",
+      "nativeTitle": "दीवाली की शुभकामनाएँ",
+      "subtitle": "Celebrate Diwali in fluent Hindi",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Ananya",
+          "avatar": "👩🏽",
+          "script": "दीवाली की शुभकामनाएँ! क्या हाल है?",
+          "transliteration": "Dīvālī kī śubhkāmanāeṁ! Kyā hāl hai?",
+          "translation": "Happy Diwali! How are you?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "आपको भी शुभकामनाएँ! खाना जबरदस्त है!",
+          "transliteration": "Āpko bhī śubhkāmanāeṁ! Khānā zabardast hai!",
+          "translation": "Same to you! The food is awesome!",
+          "question": {
+            "prompt": "What does Venkat compliment?",
+            "options": [
+              "The food",
+              "The traffic"
+            ],
+            "correctAnswer": "The food"
+          }
+        },
+        {
+          "speaker": "Ananya",
+          "avatar": "👩🏽",
+          "script": "आप हिंदी बहुत अच्छी बोलते हैं!",
+          "transliteration": "Āp Hindī bahut achchhī bolte haiṁ!",
+          "translation": "You speak Hindi really well!",
+          "question": {
+            "prompt": "What does Ananya say?",
+            "options": [
+              "You speak Hindi well",
+              "You are late"
+            ],
+            "correctAnswer": "You speak Hindi well"
+          }
+        }
+      ]
+    }
+  ]
+}

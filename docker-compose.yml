@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: bhashaquest_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bhashaquest
+      POSTGRES_PASSWORD: change_me_strong_local_password
+      POSTGRES_DB: bhashaquest_dev
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - bhashaquest_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bhashaquest -d bhashaquest_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  bhashaquest_pgdata:

@@ -1,0 +1,3705 @@
+{
+  "code": "te",
+  "name": "Telugu",
+  "nativeName": "తెలుగు",
+  "ttsLocale": "te-IN",
+  "isActive": true,
+  "sortOrder": 2,
+  "units": [
+    {
+      "orderIndex": 1,
+      "title": "Unit 1: Greetings & Introductions",
+      "description": "Warm Telugu greetings, names, and polite welcomes",
+      "colorHex": "#0284C7",
+      "guidebook": {
+        "tip": "'Namaskāram' works respectfully at any time of day. Add '-aṇḍi' to sound polite!",
+        "phrases": [
+          {
+            "script": "నమస్కారం",
+            "transliteration": "Namaskāram",
+            "meaning": "Hello / Greetings"
+          },
+          {
+            "script": "మీ పేరు ఏమిటి?",
+            "transliteration": "Mī pēru ēmiṭi?",
+            "meaning": "What is your name?"
+          },
+          {
+            "script": "ధన్యవాదాలు",
+            "transliteration": "Dhanyavādālu",
+            "meaning": "Thank you"
+          },
+          {
+            "script": "బాగున్నారా?",
+            "transliteration": "Bāgunnārā?",
+            "meaning": "How are you?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Warm Greetings",
+          "description": "Core expressions for greetings & introductions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నమస్కారం",
+              "transliteration": "Namaskāram",
+              "ttsText": "నమస్కారం",
+              "options": [
+                "Hello / Greetings",
+                "How are you? (respectful)",
+                "I am doing well",
+                "What is your name?"
+              ],
+              "correctAnswer": "Hello / Greetings",
+              "explanation": "Works morning, noon, and night."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'How are you? (respectful)'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "మీరు ఎలా ఉన్నారు?",
+              "options": [
+                "మీరు ఎలా ఉన్నారు? (Mīru elā unnāru?)",
+                "నమస్కారం (Namaskāram)",
+                "నేను బాగున్నాను (Nēnu bāgunnānu)",
+                "నా పేరు వెంకట్ (Nā pēru Veṅkaṭ)"
+              ],
+              "correctAnswer": "మీరు ఎలా ఉన్నారు? (Mīru elā unnāru?)",
+              "explanation": "Use 'mīru' for respect."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నమస్కారం",
+                  "right": "Hello / Greetings"
+                },
+                {
+                  "left": "మీరు ఎలా ఉన్నారు?",
+                  "right": "How are you? (respectful)"
+                },
+                {
+                  "left": "నేను బాగున్నాను",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "మీ పేరు ఏమిటి?",
+                  "right": "What is your name?"
+                }
+              ],
+              "correctAnswer": "{\"నమస్కారం\": \"Hello / Greetings\", \"మీరు ఎలా ఉన్నారు?\": \"How are you? (respectful)\", \"నేను బాగున్నాను\": \"I am doing well\", \"మీ పేరు ఏమిటి?\": \"What is your name?\"}",
+              "explanation": "'Namaskāram' works respectfully at any time of day. Add '-aṇḍi' to sound polite!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Introducing Yourself",
+          "description": "Real-life practice for greetings & introductions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "నేను బాగున్నాను",
+              "transliteration": "Nēnu bāgunnānu",
+              "ttsText": "నేను బాగున్నాను",
+              "options": [
+                "I am doing well",
+                "What is your name?",
+                "My name is Venkat",
+                "Thank you"
+              ],
+              "correctAnswer": "I am doing well",
+              "explanation": "'Bāgunnānu' means I am good."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "నా పేరు వెంకట్",
+              "transliteration": "Nā pēru Veṅkaṭ",
+              "ttsText": "నా పేరు వెంకట్",
+              "options": [
+                "My name is Venkat",
+                "Thank you",
+                "Hello / Greetings",
+                "How are you? (respectful)"
+              ],
+              "correctAnswer": "My name is Venkat",
+              "explanation": "Swap in your own name."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Thank you':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ధన్యవాదాలు",
+              "options": [
+                "ధన్యవాదాలు (Dhanyavādālu)",
+                "మీ పేరు ఏమిటి? (Mī pēru ēmiṭi?)",
+                "మీరు ఎలా ఉన్నారు? (Mīru elā unnāru?)",
+                "నమస్కారం (Namaskāram)"
+              ],
+              "correctAnswer": "ధన్యవాదాలు (Dhanyavādālu)",
+              "explanation": "Polite way to thank anyone."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను బాగున్నాను",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "మీ పేరు ఏమిటి?",
+                  "right": "What is your name?"
+                },
+                {
+                  "left": "నా పేరు వెంకట్",
+                  "right": "My name is Venkat"
+                },
+                {
+                  "left": "ధన్యవాదాలు",
+                  "right": "Thank you"
+                }
+              ],
+              "correctAnswer": "{\"నేను బాగున్నాను\": \"I am doing well\", \"మీ పేరు ఏమిటి?\": \"What is your name?\", \"నా పేరు వెంకట్\": \"My name is Venkat\", \"ధన్యవాదాలు\": \"Thank you\"}",
+              "explanation": "Great work mastering Unit 1!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Unit 2: Telugu Vowels (అచ్చులు)",
+      "description": "Read core Telugu vowels clearly from అ to ఔ",
+      "colorHex": "#7C3AED",
+      "guidebook": {
+        "tip": "Telugu vowels come in short/long pairs: అ (a) vs ఆ (ā), ఇ (i) vs ఈ (ī).",
+        "phrases": [
+          {
+            "script": "అ ఆ ఇ ఈ",
+            "transliteration": "a ā i ī",
+            "meaning": "First four vowels"
+          },
+          {
+            "script": "ఉ ఊ ఎ ఏ",
+            "transliteration": "u ū e ē",
+            "meaning": "Middle vowels"
+          },
+          {
+            "script": "ఐ ఒ ఓ ఔ",
+            "transliteration": "ai o ō au",
+            "meaning": "Closing vowels"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Vowels అ–ఈ",
+          "description": "Core expressions for telugu vowels (అచ్చులు)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "అ",
+              "transliteration": "a",
+              "ttsText": "అ",
+              "options": [
+                "Vowel 'a' (as in America)",
+                "Long vowel 'ā' (as in father)",
+                "Short vowel 'i' (as in sit)",
+                "Long vowel 'ī' (as in see)"
+              ],
+              "correctAnswer": "Vowel 'a' (as in America)",
+              "explanation": "Short 'a' sound."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Long vowel 'ā' (as in father)'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఆ",
+              "options": [
+                "ఆ (ā)",
+                "అ (a)",
+                "ఇ (i)",
+                "ఉ (u)"
+              ],
+              "correctAnswer": "ఆ (ā)",
+              "explanation": "Hold the 'a' twice as long."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "అ",
+                  "right": "Vowel 'a' (as in America)"
+                },
+                {
+                  "left": "ఆ",
+                  "right": "Long vowel 'ā' (as in father)"
+                },
+                {
+                  "left": "ఇ",
+                  "right": "Short vowel 'i' (as in sit)"
+                },
+                {
+                  "left": "ఈ",
+                  "right": "Long vowel 'ī' (as in see)"
+                }
+              ],
+              "correctAnswer": "{\"అ\": \"Vowel 'a' (as in America)\", \"ఆ\": \"Long vowel 'ā' (as in father)\", \"ఇ\": \"Short vowel 'i' (as in sit)\", \"ఈ\": \"Long vowel 'ī' (as in see)\"}",
+              "explanation": "Telugu vowels come in short/long pairs: అ (a) vs ఆ (ā), ఇ (i) vs ఈ (ī)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Vowels ఉ–ఔ",
+          "description": "Real-life practice for telugu vowels (అచ్చులు)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఇ",
+              "transliteration": "i",
+              "ttsText": "ఇ",
+              "options": [
+                "Short vowel 'i' (as in sit)",
+                "Long vowel 'ī' (as in see)",
+                "Short vowel 'u' (as in put)",
+                "Long vowel 'ō' (as in go)"
+              ],
+              "correctAnswer": "Short vowel 'i' (as in sit)",
+              "explanation": "First letter of ఇల్లు (house)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఉ",
+              "transliteration": "u",
+              "ttsText": "ఉ",
+              "options": [
+                "Short vowel 'u' (as in put)",
+                "Long vowel 'ō' (as in go)",
+                "Vowel 'a' (as in America)",
+                "Long vowel 'ā' (as in father)"
+              ],
+              "correctAnswer": "Short vowel 'u' (as in put)",
+              "explanation": "Short rounded sound."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Long vowel 'ō' (as in go)':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఓ",
+              "options": [
+                "ఓ (ō)",
+                "ఈ (ī)",
+                "ఆ (ā)",
+                "అ (a)"
+              ],
+              "correctAnswer": "ఓ (ō)",
+              "explanation": "Long 'o' sound."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఇ",
+                  "right": "Short vowel 'i' (as in sit)"
+                },
+                {
+                  "left": "ఈ",
+                  "right": "Long vowel 'ī' (as in see)"
+                },
+                {
+                  "left": "ఉ",
+                  "right": "Short vowel 'u' (as in put)"
+                },
+                {
+                  "left": "ఓ",
+                  "right": "Long vowel 'ō' (as in go)"
+                }
+              ],
+              "correctAnswer": "{\"ఇ\": \"Short vowel 'i' (as in sit)\", \"ఈ\": \"Long vowel 'ī' (as in see)\", \"ఉ\": \"Short vowel 'u' (as in put)\", \"ఓ\": \"Long vowel 'ō' (as in go)\"}",
+              "explanation": "Great work mastering Unit 2!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Unit 3: Core Consonants (హల్లులు)",
+      "description": "Recognize everyday consonants and read first words",
+      "colorHex": "#059669",
+      "guidebook": {
+        "tip": "Read Telugu left to right. Every consonant carries a default 'a' sound.",
+        "phrases": [
+          {
+            "script": "అమ్మ",
+            "transliteration": "Amma",
+            "meaning": "Mother"
+          },
+          {
+            "script": "ఇల్లు",
+            "transliteration": "Illu",
+            "meaning": "House"
+          },
+          {
+            "script": "నీరు",
+            "transliteration": "Nīru",
+            "meaning": "Water"
+          },
+          {
+            "script": "మంచి",
+            "transliteration": "Manchi",
+            "meaning": "Good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Consonant Sounds",
+          "description": "Core expressions for core consonants (హల్లులు)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "అమ్మ",
+              "transliteration": "Amma",
+              "ttsText": "అమ్మ",
+              "options": [
+                "Mother",
+                "Father",
+                "House / Home",
+                "Water"
+              ],
+              "correctAnswer": "Mother",
+              "explanation": "One of the first words everyone learns."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Father'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నాన్న",
+              "options": [
+                "నాన్న (Nānna)",
+                "అమ్మ (Amma)",
+                "ఇల్లు (Illu)",
+                "చెట్టు (Cheṭṭu)"
+              ],
+              "correctAnswer": "నాన్న (Nānna)",
+              "explanation": "Warm word for Dad."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "అమ్మ",
+                  "right": "Mother"
+                },
+                {
+                  "left": "నాన్న",
+                  "right": "Father"
+                },
+                {
+                  "left": "ఇల్లు",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "నీరు",
+                  "right": "Water"
+                }
+              ],
+              "correctAnswer": "{\"అమ్మ\": \"Mother\", \"నాన్న\": \"Father\", \"ఇల్లు\": \"House / Home\", \"నీరు\": \"Water\"}",
+              "explanation": "Read Telugu left to right. Every consonant carries a default 'a' sound."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "First Words",
+          "description": "Real-life practice for core consonants (హల్లులు)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఇల్లు",
+              "transliteration": "Illu",
+              "ttsText": "ఇల్లు",
+              "options": [
+                "House / Home",
+                "Water",
+                "Tree",
+                "Good / Nice"
+              ],
+              "correctAnswer": "House / Home",
+              "explanation": "Starts with short 'i'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "చెట్టు",
+              "transliteration": "Cheṭṭu",
+              "ttsText": "చెట్టు",
+              "options": [
+                "Tree",
+                "Good / Nice",
+                "Mother",
+                "Father"
+              ],
+              "correctAnswer": "Tree",
+              "explanation": "Double 'ṭṭ' is crisp and retroflex."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Good / Nice':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "మంచి",
+              "options": [
+                "మంచి (Manchi)",
+                "నీరు (Nīru)",
+                "నాన్న (Nānna)",
+                "అమ్మ (Amma)"
+              ],
+              "correctAnswer": "మంచి (Manchi)",
+              "explanation": "e.g., 'manchi rōju' = good day."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఇల్లు",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "నీరు",
+                  "right": "Water"
+                },
+                {
+                  "left": "చెట్టు",
+                  "right": "Tree"
+                },
+                {
+                  "left": "మంచి",
+                  "right": "Good / Nice"
+                }
+              ],
+              "correctAnswer": "{\"ఇల్లు\": \"House / Home\", \"నీరు\": \"Water\", \"చెట్టు\": \"Tree\", \"మంచి\": \"Good / Nice\"}",
+              "explanation": "Great work mastering Unit 3!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Unit 4: Numbers, Time & Money",
+      "description": "Count 1–10, handle rupees, and talk about time",
+      "colorHex": "#D97706",
+      "guidebook": {
+        "tip": "Always add 'rūpāyalu' (rupees) after a number when paying.",
+        "phrases": [
+          {
+            "script": "ఒకటి",
+            "transliteration": "Okaṭi",
+            "meaning": "One"
+          },
+          {
+            "script": "రెండు",
+            "transliteration": "Reṇḍu",
+            "meaning": "Two"
+          },
+          {
+            "script": "మూడు",
+            "transliteration": "Mūḍu",
+            "meaning": "Three"
+          },
+          {
+            "script": "ఎంత?",
+            "transliteration": "Enta?",
+            "meaning": "How much?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Counting 1 to 10",
+          "description": "Core expressions for numbers, time & money",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ఒకటి",
+              "transliteration": "Okaṭi",
+              "ttsText": "ఒకటి",
+              "options": [
+                "One",
+                "Two",
+                "Five",
+                "Ten"
+              ],
+              "correctAnswer": "One",
+              "explanation": "Short spoken form: 'oka'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Two'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "రెండు",
+              "options": [
+                "రెండు (Reṇḍu)",
+                "ఒకటి (Okaṭi)",
+                "ఐదు (Aidu)",
+                "ఈరోజు (Īrōju)"
+              ],
+              "correctAnswer": "రెండు (Reṇḍu)",
+              "explanation": "e.g., 'reṇḍu kāfī' = two coffees."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఒకటి",
+                  "right": "One"
+                },
+                {
+                  "left": "రెండు",
+                  "right": "Two"
+                },
+                {
+                  "left": "ఐదు",
+                  "right": "Five"
+                },
+                {
+                  "left": "పది",
+                  "right": "Ten"
+                }
+              ],
+              "correctAnswer": "{\"ఒకటి\": \"One\", \"రెండు\": \"Two\", \"ఐదు\": \"Five\", \"పది\": \"Ten\"}",
+              "explanation": "Always add 'rūpāyalu' (rupees) after a number when paying."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Time & Rupees",
+          "description": "Real-life practice for numbers, time & money",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఐదు",
+              "transliteration": "Aidu",
+              "ttsText": "ఐదు",
+              "options": [
+                "Five",
+                "Ten",
+                "Today",
+                "Tomorrow"
+              ],
+              "correctAnswer": "Five",
+              "explanation": "Also used for ₹5."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఈరోజు",
+              "transliteration": "Īrōju",
+              "ttsText": "ఈరోజు",
+              "options": [
+                "Today",
+                "Tomorrow",
+                "One",
+                "Two"
+              ],
+              "correctAnswer": "Today",
+              "explanation": "Literally 'this day'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "రేపు",
+              "options": [
+                "రేపు (Rēpu)",
+                "పది (Padi)",
+                "రెండు (Reṇḍu)",
+                "ఒకటి (Okaṭi)"
+              ],
+              "correctAnswer": "రేపు (Rēpu)",
+              "explanation": "Very useful for scheduling."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఐదు",
+                  "right": "Five"
+                },
+                {
+                  "left": "పది",
+                  "right": "Ten"
+                },
+                {
+                  "left": "ఈరోజు",
+                  "right": "Today"
+                },
+                {
+                  "left": "రేపు",
+                  "right": "Tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"ఐదు\": \"Five\", \"పది\": \"Ten\", \"ఈరోజు\": \"Today\", \"రేపు\": \"Tomorrow\"}",
+              "explanation": "Great work mastering Unit 4!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Unit 5: Family, People & Respect",
+      "description": "Use anna, akka, and respectful verb endings",
+      "colorHex": "#E11D48",
+      "guidebook": {
+        "tip": "Address strangers warmly as 'anna' (elder brother), 'akka' (elder sister), or 'aṇḍi' (polite suffix).",
+        "phrases": [
+          {
+            "script": "అన్న",
+            "transliteration": "Anna",
+            "meaning": "Elder brother"
+          },
+          {
+            "script": "అక్క",
+            "transliteration": "Akka",
+            "meaning": "Elder sister"
+          },
+          {
+            "script": "స్నేహితుడు",
+            "transliteration": "Snēhituḍu",
+            "meaning": "Friend"
+          },
+          {
+            "script": "మీరు",
+            "transliteration": "Mīru",
+            "meaning": "You (respectful)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Family Words",
+          "description": "Core expressions for family, people & respect",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "అన్న",
+              "transliteration": "Anna",
+              "ttsText": "అన్న",
+              "options": [
+                "Elder brother",
+                "Elder sister",
+                "Younger brother",
+                "Younger sister"
+              ],
+              "correctAnswer": "Elder brother",
+              "explanation": "Friendly way to address men."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Elder sister'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "అక్క",
+              "options": [
+                "అక్క (Akka)",
+                "అన్న (Anna)",
+                "తమ్ముడు (Tammuḍu)",
+                "స్నేహితుడు (Snēhituḍu)"
+              ],
+              "correctAnswer": "అక్క (Akka)",
+              "explanation": "Friendly way to address women."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "అన్న",
+                  "right": "Elder brother"
+                },
+                {
+                  "left": "అక్క",
+                  "right": "Elder sister"
+                },
+                {
+                  "left": "తమ్ముడు",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "చెల్లెలు",
+                  "right": "Younger sister"
+                }
+              ],
+              "correctAnswer": "{\"అన్న\": \"Elder brother\", \"అక్క\": \"Elder sister\", \"తమ్ముడు\": \"Younger brother\", \"చెల్లెలు\": \"Younger sister\"}",
+              "explanation": "Address strangers warmly as 'anna' (elder brother), 'akka' (elder sister), or 'aṇḍi' (polite suffix)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Polite Address",
+          "description": "Real-life practice for family, people & respect",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "తమ్ముడు",
+              "transliteration": "Tammuḍu",
+              "ttsText": "తమ్ముడు",
+              "options": [
+                "Younger brother",
+                "Younger sister",
+                "Friend (male)",
+                "Family"
+              ],
+              "correctAnswer": "Younger brother",
+              "explanation": "Used affectionately."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "స్నేహితుడు",
+              "transliteration": "Snēhituḍu",
+              "ttsText": "స్నేహితుడు",
+              "options": [
+                "Friend (male)",
+                "Family",
+                "Elder brother",
+                "Elder sister"
+              ],
+              "correctAnswer": "Friend (male)",
+              "explanation": "Female: snēhiturālu."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Family':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "కుటుంబం",
+              "options": [
+                "కుటుంబం (Kuṭumbaṁ)",
+                "చెల్లెలు (Chellelu)",
+                "అక్క (Akka)",
+                "అన్న (Anna)"
+              ],
+              "correctAnswer": "కుటుంబం (Kuṭumbaṁ)",
+              "explanation": "Means whole household."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "తమ్ముడు",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "చెల్లెలు",
+                  "right": "Younger sister"
+                },
+                {
+                  "left": "స్నేహితుడు",
+                  "right": "Friend (male)"
+                },
+                {
+                  "left": "కుటుంబం",
+                  "right": "Family"
+                }
+              ],
+              "correctAnswer": "{\"తమ్ముడు\": \"Younger brother\", \"చెల్లెలు\": \"Younger sister\", \"స్నేహితుడు\": \"Friend (male)\", \"కుటుంబం\": \"Family\"}",
+              "explanation": "Great work mastering Unit 5!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Unit 6: Food, Tiffin & Filter Coffee",
+      "description": "Order biryani, dosa, idli, and chai smoothly",
+      "colorHex": "#EA580C",
+      "guidebook": {
+        "tip": "Say 'kāram takkuva' (less spicy) or 'chakkera takkuva' (less sugar) when ordering!",
+        "phrases": [
+          {
+            "script": "టిఫిన్",
+            "transliteration": "Ṭifin",
+            "meaning": "Breakfast"
+          },
+          {
+            "script": "భోజనం",
+            "transliteration": "Bhōjanaṁ",
+            "meaning": "Meal / Lunch"
+          },
+          {
+            "script": "కారం తక్కువ",
+            "transliteration": "Kāraṁ takkuva",
+            "meaning": "Less spicy"
+          },
+          {
+            "script": "చాలా బాగుంది",
+            "transliteration": "Chālā bāgundi",
+            "meaning": "It's very good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Ordering Tiffin",
+          "description": "Core expressions for food, tiffin & filter coffee",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నాకు కాఫీ కావాలి",
+              "transliteration": "Nāku kāfī kāvāli",
+              "ttsText": "నాకు కాఫీ కావాలి",
+              "options": [
+                "I want coffee",
+                "Did you have your meal?",
+                "Please make it less spicy",
+                "It is very tasty"
+              ],
+              "correctAnswer": "I want coffee",
+              "explanation": "'Kāvāli' = want/need."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Did you have your meal?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "భోజనం అయిందా?",
+              "options": [
+                "భోజనం అయిందా? (Bhōjanaṁ ayindā?)",
+                "నాకు కాఫీ కావాలి (Nāku kāfī kāvāli)",
+                "కారం తక్కువ పెట్టండి (Kāraṁ takkuva peṭṭaṇḍi)",
+                "బిల్లు ఇవ్వండి (Billu ivvaṇḍi)"
+              ],
+              "correctAnswer": "భోజనం అయిందా? (Bhōjanaṁ ayindā?)",
+              "explanation": "Classic warm greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నాకు కాఫీ కావాలి",
+                  "right": "I want coffee"
+                },
+                {
+                  "left": "భోజనం అయిందా?",
+                  "right": "Did you have your meal?"
+                },
+                {
+                  "left": "కారం తక్కువ పెట్టండి",
+                  "right": "Please make it less spicy"
+                },
+                {
+                  "left": "చాలా రుచిగా ఉంది",
+                  "right": "It is very tasty"
+                }
+              ],
+              "correctAnswer": "{\"నాకు కాఫీ కావాలి\": \"I want coffee\", \"భోజనం అయిందా?\": \"Did you have your meal?\", \"కారం తక్కువ పెట్టండి\": \"Please make it less spicy\", \"చాలా రుచిగా ఉంది\": \"It is very tasty\"}",
+              "explanation": "Say 'kāram takkuva' (less spicy) or 'chakkera takkuva' (less sugar) when ordering!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Tastes & Compliments",
+          "description": "Real-life practice for food, tiffin & filter coffee",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "కారం తక్కువ పెట్టండి",
+              "transliteration": "Kāraṁ takkuva peṭṭaṇḍi",
+              "ttsText": "కారం తక్కువ పెట్టండి",
+              "options": [
+                "Please make it less spicy",
+                "It is very tasty",
+                "Please give the bill",
+                "Please give drinking water"
+              ],
+              "correctAnswer": "Please make it less spicy",
+              "explanation": "Very handy at restaurants."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "బిల్లు ఇవ్వండి",
+              "transliteration": "Billu ivvaṇḍi",
+              "ttsText": "బిల్లు ఇవ్వండి",
+              "options": [
+                "Please give the bill",
+                "Please give drinking water",
+                "I want coffee",
+                "Did you have your meal?"
+              ],
+              "correctAnswer": "Please give the bill",
+              "explanation": "'Ivvaṇḍi' = please give."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please give drinking water':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "మంచి నీళ్ళు ఇవ్వండి",
+              "options": [
+                "మంచి నీళ్ళు ఇవ్వండి (Manchi nīḷḷu ivvaṇḍi)",
+                "చాలా రుచిగా ఉంది (Chālā ruchigā undi)",
+                "భోజనం అయిందా? (Bhōjanaṁ ayindā?)",
+                "నాకు కాఫీ కావాలి (Nāku kāfī kāvāli)"
+              ],
+              "correctAnswer": "మంచి నీళ్ళు ఇవ్వండి (Manchi nīḷḷu ivvaṇḍi)",
+              "explanation": "Common restaurant phrase."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "కారం తక్కువ పెట్టండి",
+                  "right": "Please make it less spicy"
+                },
+                {
+                  "left": "చాలా రుచిగా ఉంది",
+                  "right": "It is very tasty"
+                },
+                {
+                  "left": "బిల్లు ఇవ్వండి",
+                  "right": "Please give the bill"
+                },
+                {
+                  "left": "మంచి నీళ్ళు ఇవ్వండి",
+                  "right": "Please give drinking water"
+                }
+              ],
+              "correctAnswer": "{\"కారం తక్కువ పెట్టండి\": \"Please make it less spicy\", \"చాలా రుచిగా ఉంది\": \"It is very tasty\", \"బిల్లు ఇవ్వండి\": \"Please give the bill\", \"మంచి నీళ్ళు ఇవ్వండి\": \"Please give drinking water\"}",
+              "explanation": "Great work mastering Unit 6!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Unit 7: Getting Around & Autos",
+      "description": "Ask directions and talk to auto/cab drivers",
+      "colorHex": "#0D9488",
+      "guidebook": {
+        "tip": "Key directions: nērugā (straight), eḍama (left), kuḍi (right), āpaṇḍi (stop).",
+        "phrases": [
+          {
+            "script": "నేరుగా వెళ్ళండి",
+            "transliteration": "Nērugā veḷḷaṇḍi",
+            "meaning": "Go straight"
+          },
+          {
+            "script": "ఎడమ వైపు",
+            "transliteration": "Eḍama vaipu",
+            "meaning": "Left side"
+          },
+          {
+            "script": "కుడి వైపు",
+            "transliteration": "Kuḍi vaipu",
+            "meaning": "Right side"
+          },
+          {
+            "script": "ఇక్కడ ఆపండి",
+            "transliteration": "Ikkaḍa āpaṇḍi",
+            "meaning": "Stop here"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Directions",
+          "description": "Core expressions for getting around & autos",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నేరుగా వెళ్ళండి",
+              "transliteration": "Nērugā veḷḷaṇḍi",
+              "ttsText": "నేరుగా వెళ్ళండి",
+              "options": [
+                "Go straight",
+                "Turn left",
+                "Turn right",
+                "Stop here please"
+              ],
+              "correctAnswer": "Go straight",
+              "explanation": "'Nērugā' = straight."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Turn left'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఎడమ వైపు తిప్పండి",
+              "options": [
+                "ఎడమ వైపు తిప్పండి (Eḍama vaipu tippaṇḍi)",
+                "నేరుగా వెళ్ళండి (Nērugā veḷḷaṇḍi)",
+                "కుడి వైపు తిప్పండి (Kuḍi vaipu tippaṇḍi)",
+                "ఇది ఎంత దూరం? (Idi enta dūraṁ?)"
+              ],
+              "correctAnswer": "ఎడమ వైపు తిప్పండి (Eḍama vaipu tippaṇḍi)",
+              "explanation": "'Tippaṇḍi' = please turn."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేరుగా వెళ్ళండి",
+                  "right": "Go straight"
+                },
+                {
+                  "left": "ఎడమ వైపు తిప్పండి",
+                  "right": "Turn left"
+                },
+                {
+                  "left": "కుడి వైపు తిప్పండి",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "ఇక్కడ ఆపండి",
+                  "right": "Stop here please"
+                }
+              ],
+              "correctAnswer": "{\"నేరుగా వెళ్ళండి\": \"Go straight\", \"ఎడమ వైపు తిప్పండి\": \"Turn left\", \"కుడి వైపు తిప్పండి\": \"Turn right\", \"ఇక్కడ ఆపండి\": \"Stop here please\"}",
+              "explanation": "Key directions: nērugā (straight), eḍama (left), kuḍi (right), āpaṇḍi (stop)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Auto & Cab Phrases",
+          "description": "Real-life practice for getting around & autos",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "కుడి వైపు తిప్పండి",
+              "transliteration": "Kuḍi vaipu tippaṇḍi",
+              "ttsText": "కుడి వైపు తిప్పండి",
+              "options": [
+                "Turn right",
+                "Stop here please",
+                "How far is this?",
+                "Please go fast"
+              ],
+              "correctAnswer": "Turn right",
+              "explanation": "'Kuḍi' = right."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఇది ఎంత దూరం?",
+              "transliteration": "Idi enta dūraṁ?",
+              "ttsText": "ఇది ఎంత దూరం?",
+              "options": [
+                "How far is this?",
+                "Please go fast",
+                "Go straight",
+                "Turn left"
+              ],
+              "correctAnswer": "How far is this?",
+              "explanation": "'Dūraṁ' = distance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please go fast':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "త్వరగా వెళ్ళండి",
+              "options": [
+                "త్వరగా వెళ్ళండి (Tvaragā veḷḷaṇḍi)",
+                "ఇక్కడ ఆపండి (Ikkaḍa āpaṇḍi)",
+                "ఎడమ వైపు తిప్పండి (Eḍama vaipu tippaṇḍi)",
+                "నేరుగా వెళ్ళండి (Nērugā veḷḷaṇḍi)"
+              ],
+              "correctAnswer": "త్వరగా వెళ్ళండి (Tvaragā veḷḷaṇḍi)",
+              "explanation": "Useful when running late."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "కుడి వైపు తిప్పండి",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "ఇక్కడ ఆపండి",
+                  "right": "Stop here please"
+                },
+                {
+                  "left": "ఇది ఎంత దూరం?",
+                  "right": "How far is this?"
+                },
+                {
+                  "left": "త్వరగా వెళ్ళండి",
+                  "right": "Please go fast"
+                }
+              ],
+              "correctAnswer": "{\"కుడి వైపు తిప్పండి\": \"Turn right\", \"ఇక్కడ ఆపండి\": \"Stop here please\", \"ఇది ఎంత దూరం?\": \"How far is this?\", \"త్వరగా వెళ్ళండి\": \"Please go fast\"}",
+              "explanation": "Great work mastering Unit 7!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Unit 8: Everyday Action Verbs",
+      "description": "Polite requests and present continuous actions",
+      "colorHex": "#2563EB",
+      "guidebook": {
+        "tip": "Add '-aṇḍi' to almost any verb to make it immediately polite!",
+        "phrases": [
+          {
+            "script": "రండి",
+            "transliteration": "Raṇḍi",
+            "meaning": "Please come"
+          },
+          {
+            "script": "కూర్చోండి",
+            "transliteration": "Kūrchōṇḍi",
+            "meaning": "Please sit"
+          },
+          {
+            "script": "చెప్పండి",
+            "transliteration": "Cheppaṇḍi",
+            "meaning": "Please tell me"
+          },
+          {
+            "script": "వినండి",
+            "transliteration": "Vinaṇḍi",
+            "meaning": "Please listen"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Polite Requests",
+          "description": "Core expressions for everyday action verbs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "లోపలికి రండి",
+              "transliteration": "Lōpaliki raṇḍi",
+              "ttsText": "లోపలికి రండి",
+              "options": [
+                "Please come inside",
+                "Please sit here",
+                "I am studying/reading",
+                "I am going"
+              ],
+              "correctAnswer": "Please come inside",
+              "explanation": "'Lōpala' = inside."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please sit here'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఇక్కడ కూర్చోండి",
+              "options": [
+                "ఇక్కడ కూర్చోండి (Ikkaḍa kūrchōṇḍi)",
+                "లోపలికి రండి (Lōpaliki raṇḍi)",
+                "నేను చదువుతున్నాను (Nēnu chaduvutunnānu)",
+                "నేను వస్తున్నాను (Nēnu vastunnānu)"
+              ],
+              "correctAnswer": "ఇక్కడ కూర్చోండి (Ikkaḍa kūrchōṇḍi)",
+              "explanation": "Warm welcome phrase."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "లోపలికి రండి",
+                  "right": "Please come inside"
+                },
+                {
+                  "left": "ఇక్కడ కూర్చోండి",
+                  "right": "Please sit here"
+                },
+                {
+                  "left": "నేను చదువుతున్నాను",
+                  "right": "I am studying/reading"
+                },
+                {
+                  "left": "నేను వెళ్తున్నాను",
+                  "right": "I am going"
+                }
+              ],
+              "correctAnswer": "{\"లోపలికి రండి\": \"Please come inside\", \"ఇక్కడ కూర్చోండి\": \"Please sit here\", \"నేను చదువుతున్నాను\": \"I am studying/reading\", \"నేను వెళ్తున్నాను\": \"I am going\"}",
+              "explanation": "Add '-aṇḍi' to almost any verb to make it immediately polite!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Present Actions",
+          "description": "Real-life practice for everyday action verbs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "నేను చదువుతున్నాను",
+              "transliteration": "Nēnu chaduvutunnānu",
+              "ttsText": "నేను చదువుతున్నాను",
+              "options": [
+                "I am studying/reading",
+                "I am going",
+                "I am coming",
+                "Please wait a bit"
+              ],
+              "correctAnswer": "I am studying/reading",
+              "explanation": "'-tunnānu' = I am doing."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "నేను వస్తున్నాను",
+              "transliteration": "Nēnu vastunnānu",
+              "ttsText": "నేను వస్తున్నాను",
+              "options": [
+                "I am coming",
+                "Please wait a bit",
+                "Please come inside",
+                "Please sit here"
+              ],
+              "correctAnswer": "I am coming",
+              "explanation": "Quick reply on calls."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please wait a bit':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "కొంచెం ఆగండి",
+              "options": [
+                "కొంచెం ఆగండి (Koncheṁ āgaṇḍi)",
+                "నేను వెళ్తున్నాను (Nēnu veḷtunnānu)",
+                "ఇక్కడ కూర్చోండి (Ikkaḍa kūrchōṇḍi)",
+                "లోపలికి రండి (Lōpaliki raṇḍi)"
+              ],
+              "correctAnswer": "కొంచెం ఆగండి (Koncheṁ āgaṇḍi)",
+              "explanation": "'Koncheṁ' = a little."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను చదువుతున్నాను",
+                  "right": "I am studying/reading"
+                },
+                {
+                  "left": "నేను వెళ్తున్నాను",
+                  "right": "I am going"
+                },
+                {
+                  "left": "నేను వస్తున్నాను",
+                  "right": "I am coming"
+                },
+                {
+                  "left": "కొంచెం ఆగండి",
+                  "right": "Please wait a bit"
+                }
+              ],
+              "correctAnswer": "{\"నేను చదువుతున్నాను\": \"I am studying/reading\", \"నేను వెళ్తున్నాను\": \"I am going\", \"నేను వస్తున్నాను\": \"I am coming\", \"కొంచెం ఆగండి\": \"Please wait a bit\"}",
+              "explanation": "Great work mastering Unit 8!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Unit 9: Past, Future & Negatives",
+      "description": "Talk about yesterday, tomorrow, and what you didn't do",
+      "colorHex": "#9333EA",
+      "guidebook": {
+        "tip": "'Lēdu' means no/not/didn't and works after almost any action!",
+        "phrases": [
+          {
+            "script": "నిన్న",
+            "transliteration": "Ninna",
+            "meaning": "Yesterday"
+          },
+          {
+            "script": "వచ్చాను",
+            "transliteration": "Vachchānu",
+            "meaning": "I came"
+          },
+          {
+            "script": "వెళ్ళలేదు",
+            "transliteration": "Veḷḷalēdu",
+            "meaning": "Didn't go"
+          },
+          {
+            "script": "తెలియదు",
+            "transliteration": "Teliyadu",
+            "meaning": "I don't know"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Past & Future",
+          "description": "Core expressions for past, future & negatives",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నేను నిన్న వచ్చాను",
+              "transliteration": "Nēnu ninna vachchānu",
+              "ttsText": "నేను నిన్న వచ్చాను",
+              "options": [
+                "I came yesterday",
+                "I will come tomorrow",
+                "I haven't eaten yet",
+                "I don't know"
+              ],
+              "correctAnswer": "I came yesterday",
+              "explanation": "'-ānu' marks first-person past."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I will come tomorrow'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నేను రేపు వస్తాను",
+              "options": [
+                "నేను రేపు వస్తాను (Nēnu rēpu vastānu)",
+                "నేను నిన్న వచ్చాను (Nēnu ninna vachchānu)",
+                "నేను ఇంకా తినలేదు (Nēnu iṅkā tinalēdu)",
+                "అర్థం కాలేదు (Arthaṁ kālēdu)"
+              ],
+              "correctAnswer": "నేను రేపు వస్తాను (Nēnu rēpu vastānu)",
+              "explanation": "'-tānu' marks future."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను నిన్న వచ్చాను",
+                  "right": "I came yesterday"
+                },
+                {
+                  "left": "నేను రేపు వస్తాను",
+                  "right": "I will come tomorrow"
+                },
+                {
+                  "left": "నేను ఇంకా తినలేదు",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "నాకు తెలియదు",
+                  "right": "I don't know"
+                }
+              ],
+              "correctAnswer": "{\"నేను నిన్న వచ్చాను\": \"I came yesterday\", \"నేను రేపు వస్తాను\": \"I will come tomorrow\", \"నేను ఇంకా తినలేదు\": \"I haven't eaten yet\", \"నాకు తెలియదు\": \"I don't know\"}",
+              "explanation": "'Lēdu' means no/not/didn't and works after almost any action!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Everyday Negatives",
+          "description": "Real-life practice for past, future & negatives",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "నేను ఇంకా తినలేదు",
+              "transliteration": "Nēnu iṅkā tinalēdu",
+              "ttsText": "నేను ఇంకా తినలేదు",
+              "options": [
+                "I haven't eaten yet",
+                "I don't know",
+                "I didn't understand",
+                "No problem / It's okay"
+              ],
+              "correctAnswer": "I haven't eaten yet",
+              "explanation": "'Iṅkā' = yet/still."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "అర్థం కాలేదు",
+              "transliteration": "Arthaṁ kālēdu",
+              "ttsText": "అర్థం కాలేదు",
+              "options": [
+                "I didn't understand",
+                "No problem / It's okay",
+                "I came yesterday",
+                "I will come tomorrow"
+              ],
+              "correctAnswer": "I didn't understand",
+              "explanation": "Ask them to repeat slowly."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'No problem / It's okay':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఏం పర్వాలేదు",
+              "options": [
+                "ఏం పర్వాలేదు (Ēṁ parvālēdu)",
+                "నాకు తెలియదు (Nāku teliyadu)",
+                "నేను రేపు వస్తాను (Nēnu rēpu vastānu)",
+                "నేను నిన్న వచ్చాను (Nēnu ninna vachchānu)"
+              ],
+              "correctAnswer": "ఏం పర్వాలేదు (Ēṁ parvālēdu)",
+              "explanation": "Warm reassurance."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను ఇంకా తినలేదు",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "నాకు తెలియదు",
+                  "right": "I don't know"
+                },
+                {
+                  "left": "అర్థం కాలేదు",
+                  "right": "I didn't understand"
+                },
+                {
+                  "left": "ఏం పర్వాలేదు",
+                  "right": "No problem / It's okay"
+                }
+              ],
+              "correctAnswer": "{\"నేను ఇంకా తినలేదు\": \"I haven't eaten yet\", \"నాకు తెలియదు\": \"I don't know\", \"అర్థం కాలేదు\": \"I didn't understand\", \"ఏం పర్వాలేదు\": \"No problem / It's okay\"}",
+              "explanation": "Great work mastering Unit 9!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Unit 10: Shopping & Bargaining",
+      "description": "Ask prices, sizes, and negotiate politely",
+      "colorHex": "#16A34A",
+      "guidebook": {
+        "tip": "Smile and ask 'koncheṁ taggiñchaṇḍi' (please reduce a little) at local markets.",
+        "phrases": [
+          {
+            "script": "ధర ఎంత?",
+            "transliteration": "Dhara enta?",
+            "meaning": "What is the price?"
+          },
+          {
+            "script": "తగ్గించండి",
+            "transliteration": "Taggiñchaṇḍi",
+            "meaning": "Please reduce it"
+          },
+          {
+            "script": "బ్యాగ్ ఇవ్వండి",
+            "transliteration": "Byāg ivvaṇḍi",
+            "meaning": "Please give a bag"
+          },
+          {
+            "script": "మంచి నాణ్యత",
+            "transliteration": "Manchi nāṇyata",
+            "meaning": "Good quality"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Asking Prices",
+          "description": "Core expressions for shopping & bargaining",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "దీని ధర ఎంత?",
+              "transliteration": "Dīni dhara enta?",
+              "ttsText": "దీని ధర ఎంత?",
+              "options": [
+                "How much is this?",
+                "Please reduce the price a little",
+                "Is there another color?",
+                "This is very expensive"
+              ],
+              "correctAnswer": "How much is this?",
+              "explanation": "Works for any item."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please reduce the price a little'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "కొంచెం తగ్గించండి",
+              "options": [
+                "కొంచెం తగ్గించండి (Koncheṁ taggiñchaṇḍi)",
+                "దీని ధర ఎంత? (Dīni dhara enta?)",
+                "వేరే రంగు ఉందా? (Vērē raṅgu undā?)",
+                "ఫోన్ పే ఉందా? (Phōn Pē undā?)"
+              ],
+              "correctAnswer": "కొంచెం తగ్గించండి (Koncheṁ taggiñchaṇḍi)",
+              "explanation": "Friendly market phrase."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "దీని ధర ఎంత?",
+                  "right": "How much is this?"
+                },
+                {
+                  "left": "కొంచెం తగ్గించండి",
+                  "right": "Please reduce the price a little"
+                },
+                {
+                  "left": "వేరే రంగు ఉందా?",
+                  "right": "Is there another color?"
+                },
+                {
+                  "left": "ఇది చాలా ఖరీదు",
+                  "right": "This is very expensive"
+                }
+              ],
+              "correctAnswer": "{\"దీని ధర ఎంత?\": \"How much is this?\", \"కొంచెం తగ్గించండి\": \"Please reduce the price a little\", \"వేరే రంగు ఉందా?\": \"Is there another color?\", \"ఇది చాలా ఖరీదు\": \"This is very expensive\"}",
+              "explanation": "Smile and ask 'koncheṁ taggiñchaṇḍi' (please reduce a little) at local markets."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Negotiating",
+          "description": "Real-life practice for shopping & bargaining",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "వేరే రంగు ఉందా?",
+              "transliteration": "Vērē raṅgu undā?",
+              "ttsText": "వేరే రంగు ఉందా?",
+              "options": [
+                "Is there another color?",
+                "This is very expensive",
+                "Do you accept PhonePe?",
+                "I don't have change"
+              ],
+              "correctAnswer": "Is there another color?",
+              "explanation": "'Raṅgu' = color."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఫోన్ పే ఉందా?",
+              "transliteration": "Phōn Pē undā?",
+              "ttsText": "ఫోన్ పే ఉందా?",
+              "options": [
+                "Do you accept PhonePe?",
+                "I don't have change",
+                "How much is this?",
+                "Please reduce the price a little"
+              ],
+              "correctAnswer": "Do you accept PhonePe?",
+              "explanation": "Instant UPI question."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I don't have change':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నా దగ్గర చిల్లర లేదు",
+              "options": [
+                "నా దగ్గర చిల్లర లేదు (Nā daggara chillara lēdu)",
+                "ఇది చాలా ఖరీదు (Idi chālā kharīdu)",
+                "కొంచెం తగ్గించండి (Koncheṁ taggiñchaṇḍi)",
+                "దీని ధర ఎంత? (Dīni dhara enta?)"
+              ],
+              "correctAnswer": "నా దగ్గర చిల్లర లేదు (Nā daggara chillara lēdu)",
+              "explanation": "'Chillara' = loose change."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "వేరే రంగు ఉందా?",
+                  "right": "Is there another color?"
+                },
+                {
+                  "left": "ఇది చాలా ఖరీదు",
+                  "right": "This is very expensive"
+                },
+                {
+                  "left": "ఫోన్ పే ఉందా?",
+                  "right": "Do you accept PhonePe?"
+                },
+                {
+                  "left": "నా దగ్గర చిల్లర లేదు",
+                  "right": "I don't have change"
+                }
+              ],
+              "correctAnswer": "{\"వేరే రంగు ఉందా?\": \"Is there another color?\", \"ఇది చాలా ఖరీదు\": \"This is very expensive\", \"ఫోన్ పే ఉందా?\": \"Do you accept PhonePe?\", \"నా దగ్గర చిల్లర లేదు\": \"I don't have change\"}",
+              "explanation": "Great work mastering Unit 10!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Unit 11: Natural Spoken Contractions",
+      "description": "Sound like a native Hyderabad/Vijayawada speaker",
+      "colorHex": "#6366F1",
+      "guidebook": {
+        "tip": "In fast Telugu, 'vastunnānu' softens to 'vastunnā', 'chēstānu' to 'chēstā', and 'avvadu' means won't happen.",
+        "phrases": [
+          {
+            "script": "చేస్తా",
+            "transliteration": "Chēstā",
+            "meaning": "I'll do it"
+          },
+          {
+            "script": "వస్తున్నా",
+            "transliteration": "Vastunnā",
+            "meaning": "I'm coming"
+          },
+          {
+            "script": "అవును",
+            "transliteration": "Avunu",
+            "meaning": "Yes"
+          },
+          {
+            "script": "కాదు",
+            "transliteration": "Kādu",
+            "meaning": "No (not that)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Spoken Shortcuts",
+          "description": "Core expressions for natural spoken contractions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నేను ఇప్పుడే వస్తున్నా",
+              "transliteration": "Nēnu ippuḍē vastunnā",
+              "ttsText": "నేను ఇప్పుడే వస్తున్నా",
+              "options": [
+                "I am coming right now",
+                "I'll definitely do it",
+                "Sure / Okay",
+                "Oh really? Truly?"
+              ],
+              "correctAnswer": "I am coming right now",
+              "explanation": "Casual spoken ending."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I'll definitely do it'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "తప్పకుండా చేస్తా",
+              "options": [
+                "తప్పకుండా చేస్తా (Tappakuṇḍā chēstā)",
+                "నేను ఇప్పుడే వస్తున్నా (Nēnu ippuḍē vastunnā)",
+                "అలాగే అండి (Alāgē aṇḍi)",
+                "సరే, చూద్దాం (Sarē, chūddāṁ)"
+              ],
+              "correctAnswer": "తప్పకుండా చేస్తా (Tappakuṇḍā chēstā)",
+              "explanation": "'Tappakuṇḍā' = definitely."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను ఇప్పుడే వస్తున్నా",
+                  "right": "I am coming right now"
+                },
+                {
+                  "left": "తప్పకుండా చేస్తా",
+                  "right": "I'll definitely do it"
+                },
+                {
+                  "left": "అలాగే అండి",
+                  "right": "Sure / Okay"
+                },
+                {
+                  "left": "అవునా? నిజమా?",
+                  "right": "Oh really? Truly?"
+                }
+              ],
+              "correctAnswer": "{\"నేను ఇప్పుడే వస్తున్నా\": \"I am coming right now\", \"తప్పకుండా చేస్తా\": \"I'll definitely do it\", \"అలాగే అండి\": \"Sure / Okay\", \"అవునా? నిజమా?\": \"Oh really? Truly?\"}",
+              "explanation": "In fast Telugu, 'vastunnānu' softens to 'vastunnā', 'chēstānu' to 'chēstā', and 'avvadu' means won't happen."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Natural Replies",
+          "description": "Real-life practice for natural spoken contractions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "అలాగే అండి",
+              "transliteration": "Alāgē aṇḍi",
+              "ttsText": "అలాగే అండి",
+              "options": [
+                "Sure / Okay",
+                "Oh really? Truly?",
+                "Okay, let's see",
+                "What else is new?"
+              ],
+              "correctAnswer": "Sure / Okay",
+              "explanation": "Polite everyday agreement."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "సరే, చూద్దాం",
+              "transliteration": "Sarē, chūddāṁ",
+              "ttsText": "సరే, చూద్దాం",
+              "options": [
+                "Okay, let's see",
+                "What else is new?",
+                "I am coming right now",
+                "I'll definitely do it"
+              ],
+              "correctAnswer": "Okay, let's see",
+              "explanation": "Very natural response."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'What else is new?':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఇంకేంటి విశేషాలు?",
+              "options": [
+                "ఇంకేంటి విశేషాలు? (Iṅkēṇṭi viśēṣālu?)",
+                "అవునా? నిజమా? (Avunā? Nijamā?)",
+                "తప్పకుండా చేస్తా (Tappakuṇḍā chēstā)",
+                "నేను ఇప్పుడే వస్తున్నా (Nēnu ippuḍē vastunnā)"
+              ],
+              "correctAnswer": "ఇంకేంటి విశేషాలు? (Iṅkēṇṭi viśēṣālu?)",
+              "explanation": "Friendly catch-up question."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "అలాగే అండి",
+                  "right": "Sure / Okay"
+                },
+                {
+                  "left": "అవునా? నిజమా?",
+                  "right": "Oh really? Truly?"
+                },
+                {
+                  "left": "సరే, చూద్దాం",
+                  "right": "Okay, let's see"
+                },
+                {
+                  "left": "ఇంకేంటి విశేషాలు?",
+                  "right": "What else is new?"
+                }
+              ],
+              "correctAnswer": "{\"అలాగే అండి\": \"Sure / Okay\", \"అవునా? నిజమా?\": \"Oh really? Truly?\", \"సరే, చూద్దాం\": \"Okay, let's see\", \"ఇంకేంటి విశేషాలు?\": \"What else is new?\"}",
+              "explanation": "Great work mastering Unit 11!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Unit 12: Grammar Glue (Case Endings)",
+      "description": "Use -lō (in), -ki (to), -nuñchi (from), and -kōsaṁ (for)",
+      "colorHex": "#0EA5E9",
+      "guidebook": {
+        "tip": "Attach suffixes right onto nouns: iṇṭlō (at home), iṇṭiki (to home), iṇṭi nuñchi (from home).",
+        "phrases": [
+          {
+            "script": "ఇంట్లో",
+            "transliteration": "Iṇṭlō",
+            "meaning": "At home"
+          },
+          {
+            "script": "ఆఫీసుకి",
+            "transliteration": "Āfīsuki",
+            "meaning": "To the office"
+          },
+          {
+            "script": "ఇంటి నుంచి",
+            "transliteration": "Iṇṭi nuñchi",
+            "meaning": "From home"
+          },
+          {
+            "script": "నా కోసం",
+            "transliteration": "Nā kōsaṁ",
+            "meaning": "For me"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "In & To (-lō, -ki)",
+          "description": "Core expressions for grammar glue (case endings)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నేను ఇంట్లో ఉన్నాను",
+              "transliteration": "Nēnu iṇṭlō unnānu",
+              "ttsText": "నేను ఇంట్లో ఉన్నాను",
+              "options": [
+                "I am at home",
+                "I am going to the office",
+                "I came from Hyderabad",
+                "Wait for me"
+              ],
+              "correctAnswer": "I am at home",
+              "explanation": "'-lō' means in/at."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I am going to the office'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నేను ఆఫీసుకి వెళ్తున్నాను",
+              "options": [
+                "నేను ఆఫీసుకి వెళ్తున్నాను (Nēnu āfīsuki veḷtunnānu)",
+                "నేను ఇంట్లో ఉన్నాను (Nēnu iṇṭlō unnānu)",
+                "నేను హైదరాబాద్ నుంచి వచ్చాను (Nēnu Haidarābād nuñchi vachchānu)",
+                "పొద్దున్న నుంచి (Poddunna nuñchi)"
+              ],
+              "correctAnswer": "నేను ఆఫీసుకి వెళ్తున్నాను (Nēnu āfīsuki veḷtunnānu)",
+              "explanation": "'-ki' means to."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను ఇంట్లో ఉన్నాను",
+                  "right": "I am at home"
+                },
+                {
+                  "left": "నేను ఆఫీసుకి వెళ్తున్నాను",
+                  "right": "I am going to the office"
+                },
+                {
+                  "left": "నేను హైదరాబాద్ నుంచి వచ్చాను",
+                  "right": "I came from Hyderabad"
+                },
+                {
+                  "left": "నా కోసం ఆగండి",
+                  "right": "Wait for me"
+                }
+              ],
+              "correctAnswer": "{\"నేను ఇంట్లో ఉన్నాను\": \"I am at home\", \"నేను ఆఫీసుకి వెళ్తున్నాను\": \"I am going to the office\", \"నేను హైదరాబాద్ నుంచి వచ్చాను\": \"I came from Hyderabad\", \"నా కోసం ఆగండి\": \"Wait for me\"}",
+              "explanation": "Attach suffixes right onto nouns: iṇṭlō (at home), iṇṭiki (to home), iṇṭi nuñchi (from home)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "From & For",
+          "description": "Real-life practice for grammar glue (case endings)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "నేను హైదరాబాద్ నుంచి వచ్చాను",
+              "transliteration": "Nēnu Haidarābād nuñchi vachchānu",
+              "ttsText": "నేను హైదరాబాద్ నుంచి వచ్చాను",
+              "options": [
+                "I came from Hyderabad",
+                "Wait for me",
+                "Since morning",
+                "With friends"
+              ],
+              "correctAnswer": "I came from Hyderabad",
+              "explanation": "'Nuñchi' = from."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "పొద్దున్న నుంచి",
+              "transliteration": "Poddunna nuñchi",
+              "ttsText": "పొద్దున్న నుంచి",
+              "options": [
+                "Since morning",
+                "With friends",
+                "I am at home",
+                "I am going to the office"
+              ],
+              "correctAnswer": "Since morning",
+              "explanation": "Works for time too."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'With friends':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "స్నేహితులతో",
+              "options": [
+                "స్నేహితులతో (Snēhitulatō)",
+                "నా కోసం ఆగండి (Nā kōsaṁ āgaṇḍi)",
+                "నేను ఆఫీసుకి వెళ్తున్నాను (Nēnu āfīsuki veḷtunnānu)",
+                "నేను ఇంట్లో ఉన్నాను (Nēnu iṇṭlō unnānu)"
+              ],
+              "correctAnswer": "స్నేహితులతో (Snēhitulatō)",
+              "explanation": "'-tō' means with."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను హైదరాబాద్ నుంచి వచ్చాను",
+                  "right": "I came from Hyderabad"
+                },
+                {
+                  "left": "నా కోసం ఆగండి",
+                  "right": "Wait for me"
+                },
+                {
+                  "left": "పొద్దున్న నుంచి",
+                  "right": "Since morning"
+                },
+                {
+                  "left": "స్నేహితులతో",
+                  "right": "With friends"
+                }
+              ],
+              "correctAnswer": "{\"నేను హైదరాబాద్ నుంచి వచ్చాను\": \"I came from Hyderabad\", \"నా కోసం ఆగండి\": \"Wait for me\", \"పొద్దున్న నుంచి\": \"Since morning\", \"స్నేహితులతో\": \"With friends\"}",
+              "explanation": "Great work mastering Unit 12!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Unit 13: Modals: Want, Can & Know",
+      "description": "Express desires, ability, and permission clearly",
+      "colorHex": "#10B981",
+      "guidebook": {
+        "tip": "Use kāvāli (want), vaddu (don't want), chālu (enough), and -vachchu (can/may).",
+        "phrases": [
+          {
+            "script": "కావాలి",
+            "transliteration": "Kāvāli",
+            "meaning": "Want / Need"
+          },
+          {
+            "script": "వద్దు",
+            "transliteration": "Vaddu",
+            "meaning": "Don't want"
+          },
+          {
+            "script": "చాలు",
+            "transliteration": "Chālu",
+            "meaning": "Enough"
+          },
+          {
+            "script": "తెలుసు",
+            "transliteration": "Telusu",
+            "meaning": "I know"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Want & Enough",
+          "description": "Core expressions for modals: want, can & know",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నాకు నీళ్ళు కావాలి",
+              "transliteration": "Nāku nīḷḷu kāvāli",
+              "ttsText": "నాకు నీళ్ళు కావాలి",
+              "options": [
+                "I want water",
+                "I don't want sugar",
+                "This is enough",
+                "May I come inside?"
+              ],
+              "correctAnswer": "I want water",
+              "explanation": "Pair with 'nāku' (to me)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I don't want sugar'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నాకు చక్కెర వద్దు",
+              "options": [
+                "నాకు చక్కెర వద్దు (Nāku chakkera vaddu)",
+                "నాకు నీళ్ళు కావాలి (Nāku nīḷḷu kāvāli)",
+                "ఇది చాలు (Idi chālu)",
+                "నాకు తెలుగు తెలుసు (Nāku Telugu telusu)"
+              ],
+              "correctAnswer": "నాకు చక్కెర వద్దు (Nāku chakkera vaddu)",
+              "explanation": "'Vaddu' = no/don't want."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నాకు నీళ్ళు కావాలి",
+                  "right": "I want water"
+                },
+                {
+                  "left": "నాకు చక్కెర వద్దు",
+                  "right": "I don't want sugar"
+                },
+                {
+                  "left": "ఇది చాలు",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "నేను లోపలికి రావచ్చా?",
+                  "right": "May I come inside?"
+                }
+              ],
+              "correctAnswer": "{\"నాకు నీళ్ళు కావాలి\": \"I want water\", \"నాకు చక్కెర వద్దు\": \"I don't want sugar\", \"ఇది చాలు\": \"This is enough\", \"నేను లోపలికి రావచ్చా?\": \"May I come inside?\"}",
+              "explanation": "Use kāvāli (want), vaddu (don't want), chālu (enough), and -vachchu (can/may)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Can & Know",
+          "description": "Real-life practice for modals: want, can & know",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఇది చాలు",
+              "transliteration": "Idi chālu",
+              "ttsText": "ఇది చాలు",
+              "options": [
+                "This is enough",
+                "May I come inside?",
+                "I know Telugu",
+                "I understood"
+              ],
+              "correctAnswer": "This is enough",
+              "explanation": "Handy while serving food."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "నాకు తెలుగు తెలుసు",
+              "transliteration": "Nāku Telugu telusu",
+              "ttsText": "నాకు తెలుగు తెలుసు",
+              "options": [
+                "I know Telugu",
+                "I understood",
+                "I want water",
+                "I don't want sugar"
+              ],
+              "correctAnswer": "I know Telugu",
+              "explanation": "Add 'koncheṁ' for 'a little'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I understood':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "అర్థమైంది",
+              "options": [
+                "అర్థమైంది (Arthamaindi)",
+                "నేను లోపలికి రావచ్చా? (Nēnu lōpaliki rāvachchā?)",
+                "నాకు చక్కెర వద్దు (Nāku chakkera vaddu)",
+                "నాకు నీళ్ళు కావాలి (Nāku nīḷḷu kāvāli)"
+              ],
+              "correctAnswer": "అర్థమైంది (Arthamaindi)",
+              "explanation": "Opposite of 'arthaṁ kālēdu'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఇది చాలు",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "నేను లోపలికి రావచ్చా?",
+                  "right": "May I come inside?"
+                },
+                {
+                  "left": "నాకు తెలుగు తెలుసు",
+                  "right": "I know Telugu"
+                },
+                {
+                  "left": "అర్థమైంది",
+                  "right": "I understood"
+                }
+              ],
+              "correctAnswer": "{\"ఇది చాలు\": \"This is enough\", \"నేను లోపలికి రావచ్చా?\": \"May I come inside?\", \"నాకు తెలుగు తెలుసు\": \"I know Telugu\", \"అర్థమైంది\": \"I understood\"}",
+              "explanation": "Great work mastering Unit 13!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Unit 14: Connectors & 'If' Clauses",
+      "description": "Join sentences with kānī (but), endukaṇṭē (because), -tē (if)",
+      "colorHex": "#F59E0B",
+      "guidebook": {
+        "tip": "Smooth connectors instantly elevate you from beginner to confident speaker.",
+        "phrases": [
+          {
+            "script": "కానీ",
+            "transliteration": "Kānī",
+            "meaning": "But"
+          },
+          {
+            "script": "ఎందుకంటే",
+            "transliteration": "Endukaṇṭē",
+            "meaning": "Because"
+          },
+          {
+            "script": "తర్వాత",
+            "transliteration": "Tarvāta",
+            "meaning": "Later / Then"
+          },
+          {
+            "script": "లేకపోతే",
+            "transliteration": "Lēkapōtē",
+            "meaning": "Otherwise"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Linking Ideas",
+          "description": "Core expressions for connectors & 'if' clauses",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నేను వస్తాను, కానీ లేట్ అవుతుంది",
+              "transliteration": "Nēnu vastānu, kānī lēṭ avutundi",
+              "ttsText": "నేను వస్తాను, కానీ లేట్ అవుతుంది",
+              "options": [
+                "I'll come, but I'll be late",
+                "I will call later",
+                "Because there is heavy traffic",
+                "Come if possible"
+              ],
+              "correctAnswer": "I'll come, but I'll be late",
+              "explanation": "'Kānī' = but."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I will call later'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "తర్వాత కాల్ చేస్తాను",
+              "options": [
+                "తర్వాత కాల్ చేస్తాను (Tarvāta kāl chēstānu)",
+                "నేను వస్తాను, కానీ లేట్ అవుతుంది (Nēnu vastānu, kānī lēṭ avutundi)",
+                "ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది (Endukaṇṭē ṭrāfik ekkuva undi)",
+                "వర్షం పడితే (Varṣaṁ paḍitē)"
+              ],
+              "correctAnswer": "తర్వాత కాల్ చేస్తాను (Tarvāta kāl chēstānu)",
+              "explanation": "'Tarvāta' = later."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నేను వస్తాను, కానీ లేట్ అవుతుంది",
+                  "right": "I'll come, but I'll be late"
+                },
+                {
+                  "left": "తర్వాత కాల్ చేస్తాను",
+                  "right": "I will call later"
+                },
+                {
+                  "left": "ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది",
+                  "right": "Because there is heavy traffic"
+                },
+                {
+                  "left": "వీలైతే రండి",
+                  "right": "Come if possible"
+                }
+              ],
+              "correctAnswer": "{\"నేను వస్తాను, కానీ లేట్ అవుతుంది\": \"I'll come, but I'll be late\", \"తర్వాత కాల్ చేస్తాను\": \"I will call later\", \"ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది\": \"Because there is heavy traffic\", \"వీలైతే రండి\": \"Come if possible\"}",
+              "explanation": "Smooth connectors instantly elevate you from beginner to confident speaker."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Conditions (-tē)",
+          "description": "Real-life practice for connectors & 'if' clauses",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది",
+              "transliteration": "Endukaṇṭē ṭrāfik ekkuva undi",
+              "ttsText": "ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది",
+              "options": [
+                "Because there is heavy traffic",
+                "Come if possible",
+                "If it rains",
+                "If needed"
+              ],
+              "correctAnswer": "Because there is heavy traffic",
+              "explanation": "'Endukaṇṭē' = because."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "వర్షం పడితే",
+              "transliteration": "Varṣaṁ paḍitē",
+              "ttsText": "వర్షం పడితే",
+              "options": [
+                "If it rains",
+                "If needed",
+                "I'll come, but I'll be late",
+                "I will call later"
+              ],
+              "correctAnswer": "If it rains",
+              "explanation": "'Varṣaṁ' = rain."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'If needed':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "అవసరం అయితే",
+              "options": [
+                "అవసరం అయితే (Avasaraṁ aitē)",
+                "వీలైతే రండి (Vīlaitē raṇḍi)",
+                "తర్వాత కాల్ చేస్తాను (Tarvāta kāl chēstānu)",
+                "నేను వస్తాను, కానీ లేట్ అవుతుంది (Nēnu vastānu, kānī lēṭ avutundi)"
+              ],
+              "correctAnswer": "అవసరం అయితే (Avasaraṁ aitē)",
+              "explanation": "Super practical phrase."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది",
+                  "right": "Because there is heavy traffic"
+                },
+                {
+                  "left": "వీలైతే రండి",
+                  "right": "Come if possible"
+                },
+                {
+                  "left": "వర్షం పడితే",
+                  "right": "If it rains"
+                },
+                {
+                  "left": "అవసరం అయితే",
+                  "right": "If needed"
+                }
+              ],
+              "correctAnswer": "{\"ఎందుకంటే ట్రాఫిక్ ఎక్కువ ఉంది\": \"Because there is heavy traffic\", \"వీలైతే రండి\": \"Come if possible\", \"వర్షం పడితే\": \"If it rains\", \"అవసరం అయితే\": \"If needed\"}",
+              "explanation": "Great work mastering Unit 14!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Unit 15: House, Rent & Repairs",
+      "description": "Talk to landlords, househelp, and technicians",
+      "colorHex": "#EF4444",
+      "guidebook": {
+        "tip": "Essential living vocabulary: addē (rent), nīḷḷu (water), kareṇṭ (electricity), ripēri (repair).",
+        "phrases": [
+          {
+            "script": "అద్దె ఎంత?",
+            "transliteration": "Adde enta?",
+            "meaning": "How much is the rent?"
+          },
+          {
+            "script": "నీళ్ళు రావట్లేదు",
+            "transliteration": "Nīḷḷu rāvaṭlēdu",
+            "meaning": "Water isn't coming"
+          },
+          {
+            "script": "పని చేయట్లేదు",
+            "transliteration": "Pani chēyaṭlēdu",
+            "meaning": "Not working"
+          },
+          {
+            "script": "తాళం చెవి",
+            "transliteration": "Tāḷaṁ chevi",
+            "meaning": "Key"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Rent & Utilities",
+          "description": "Core expressions for house, rent & repairs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నెలకి అద్దె ఎంత?",
+              "transliteration": "Nelaki adde enta?",
+              "ttsText": "నెలకి అద్దె ఎంత?",
+              "options": [
+                "How much is rent per month?",
+                "The fan is not working",
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow"
+              ],
+              "correctAnswer": "How much is rent per month?",
+              "explanation": "'Nela' = month."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'The fan is not working'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఫ్యాన్ పని చేయట్లేదు",
+              "options": [
+                "ఫ్యాన్ పని చేయట్లేదు (Phyān pani chēyaṭlēdu)",
+                "నెలకి అద్దె ఎంత? (Nelaki adde enta?)",
+                "ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి (Ṭyāp nuñchi nīḷḷu kārutunnāyi)",
+                "రిపేరీకి ఎంత అవుతుంది? (Ripērīki enta avutundi?)"
+              ],
+              "correctAnswer": "ఫ్యాన్ పని చేయట్లేదు (Phyān pani chēyaṭlēdu)",
+              "explanation": "Works for any appliance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నెలకి అద్దె ఎంత?",
+                  "right": "How much is rent per month?"
+                },
+                {
+                  "left": "ఫ్యాన్ పని చేయట్లేదు",
+                  "right": "The fan is not working"
+                },
+                {
+                  "left": "ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "రేపు కొంచెం త్వరగా రండి",
+                  "right": "Come a bit early tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"నెలకి అద్దె ఎంత?\": \"How much is rent per month?\", \"ఫ్యాన్ పని చేయట్లేదు\": \"The fan is not working\", \"ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి\": \"Water is leaking from the tap\", \"రేపు కొంచెం త్వరగా రండి\": \"Come a bit early tomorrow\"}",
+              "explanation": "Essential living vocabulary: addē (rent), nīḷḷu (water), kareṇṭ (electricity), ripēri (repair)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Repairs & Help",
+          "description": "Real-life practice for house, rent & repairs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి",
+              "transliteration": "Ṭyāp nuñchi nīḷḷu kārutunnāyi",
+              "ttsText": "ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి",
+              "options": [
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow",
+                "How much will repair cost?",
+                "I have sent the rent"
+              ],
+              "correctAnswer": "Water is leaking from the tap",
+              "explanation": "'Kārutunnāyi' = leaking."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "రిపేరీకి ఎంత అవుతుంది?",
+              "transliteration": "Ripērīki enta avutundi?",
+              "ttsText": "రిపేరీకి ఎంత అవుతుంది?",
+              "options": [
+                "How much will repair cost?",
+                "I have sent the rent",
+                "How much is rent per month?",
+                "The fan is not working"
+              ],
+              "correctAnswer": "How much will repair cost?",
+              "explanation": "Direct and clear."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have sent the rent':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "అద్దె పంపించాను",
+              "options": [
+                "అద్దె పంపించాను (Adde pampiñchānu)",
+                "రేపు కొంచెం త్వరగా రండి (Rēpu koncheṁ tvaragā raṇḍi)",
+                "ఫ్యాన్ పని చేయట్లేదు (Phyān pani chēyaṭlēdu)",
+                "నెలకి అద్దె ఎంత? (Nelaki adde enta?)"
+              ],
+              "correctAnswer": "అద్దె పంపించాను (Adde pampiñchānu)",
+              "explanation": "'Pampiñchānu' = I sent."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "రేపు కొంచెం త్వరగా రండి",
+                  "right": "Come a bit early tomorrow"
+                },
+                {
+                  "left": "రిపేరీకి ఎంత అవుతుంది?",
+                  "right": "How much will repair cost?"
+                },
+                {
+                  "left": "అద్దె పంపించాను",
+                  "right": "I have sent the rent"
+                }
+              ],
+              "correctAnswer": "{\"ట్యాప్ నుంచి నీళ్ళు కారుతున్నాయి\": \"Water is leaking from the tap\", \"రేపు కొంచెం త్వరగా రండి\": \"Come a bit early tomorrow\", \"రిపేరీకి ఎంత అవుతుంది?\": \"How much will repair cost?\", \"అద్దె పంపించాను\": \"I have sent the rent\"}",
+              "explanation": "Great work mastering Unit 15!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 16,
+      "title": "Unit 16: Workplace & Office Talk",
+      "description": "Chat with colleagues about work, coffee, and weekends",
+      "colorHex": "#3B82F6",
+      "guidebook": {
+        "tip": "Asking 'bhojanaṁ ayindā?' at lunch builds instant rapport with Telugu teammates.",
+        "phrases": [
+          {
+            "script": "టీ తాగుదామా?",
+            "transliteration": "Ṭī tāgudāmā?",
+            "meaning": "Shall we drink tea?"
+          },
+          {
+            "script": "పని ఎక్కువ ఉంది",
+            "transliteration": "Pani ekkuva undi",
+            "meaning": "There is a lot of work"
+          },
+          {
+            "script": "నేను బయలుదేరుతున్నా",
+            "transliteration": "Nēnu bayaludērutunnā",
+            "meaning": "I'm heading out"
+          },
+          {
+            "script": "రేపు కలుద్దాం",
+            "transliteration": "Rēpu kaluddāṁ",
+            "meaning": "Let's meet tomorrow"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Coffee & Lunch",
+          "description": "Core expressions for workplace & office talk",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "టీ తాగుదామా?",
+              "transliteration": "Ṭī tāgudāmā?",
+              "ttsText": "టీ తాగుదామా?",
+              "options": [
+                "Shall we have tea?",
+                "There is heavy work today",
+                "I have a meeting at 3",
+                "I am working from home"
+              ],
+              "correctAnswer": "Shall we have tea?",
+              "explanation": "Friendly invite."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'There is heavy work today'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఈరోజు పని ఎక్కువ ఉంది",
+              "options": [
+                "ఈరోజు పని ఎక్కువ ఉంది (Īrōju pani ekkuva undi)",
+                "టీ తాగుదామా? (Ṭī tāgudāmā?)",
+                "మూడు గంటలకు మీటింగ్ ఉంది (Mūḍu gaṇṭalaku mīṭiṅg undi)",
+                "నేను ఇప్పుడు బయలుదేరుతున్నా (Nēnu ippuḍu bayaludērutunnā)"
+              ],
+              "correctAnswer": "ఈరోజు పని ఎక్కువ ఉంది (Īrōju pani ekkuva undi)",
+              "explanation": "'Ekkuva' = a lot."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "టీ తాగుదామా?",
+                  "right": "Shall we have tea?"
+                },
+                {
+                  "left": "ఈరోజు పని ఎక్కువ ఉంది",
+                  "right": "There is heavy work today"
+                },
+                {
+                  "left": "మూడు గంటలకు మీటింగ్ ఉంది",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "నేను ఇంటి నుంచి పని చేస్తున్నా",
+                  "right": "I am working from home"
+                }
+              ],
+              "correctAnswer": "{\"టీ తాగుదామా?\": \"Shall we have tea?\", \"ఈరోజు పని ఎక్కువ ఉంది\": \"There is heavy work today\", \"మూడు గంటలకు మీటింగ్ ఉంది\": \"I have a meeting at 3\", \"నేను ఇంటి నుంచి పని చేస్తున్నా\": \"I am working from home\"}",
+              "explanation": "Asking 'bhojanaṁ ayindā?' at lunch builds instant rapport with Telugu teammates."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Meetings & Exit",
+          "description": "Real-life practice for workplace & office talk",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "మూడు గంటలకు మీటింగ్ ఉంది",
+              "transliteration": "Mūḍu gaṇṭalaku mīṭiṅg undi",
+              "ttsText": "మూడు గంటలకు మీటింగ్ ఉంది",
+              "options": [
+                "I have a meeting at 3",
+                "I am working from home",
+                "I am leaving now",
+                "See you tomorrow"
+              ],
+              "correctAnswer": "I have a meeting at 3",
+              "explanation": "'Gaṇṭalu' = o'clock/hours."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "నేను ఇప్పుడు బయలుదేరుతున్నా",
+              "transliteration": "Nēnu ippuḍu bayaludērutunnā",
+              "ttsText": "నేను ఇప్పుడు బయలుదేరుతున్నా",
+              "options": [
+                "I am leaving now",
+                "See you tomorrow",
+                "Shall we have tea?",
+                "There is heavy work today"
+              ],
+              "correctAnswer": "I am leaving now",
+              "explanation": "'Bayaludēraḍaṁ' = setting out."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'See you tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "రేపు కలుద్దాం",
+              "options": [
+                "రేపు కలుద్దాం (Rēpu kaluddāṁ)",
+                "నేను ఇంటి నుంచి పని చేస్తున్నా (Nēnu iṇṭi nuñchi pani chēstunnā)",
+                "ఈరోజు పని ఎక్కువ ఉంది (Īrōju pani ekkuva undi)",
+                "టీ తాగుదామా? (Ṭī tāgudāmā?)"
+              ],
+              "correctAnswer": "రేపు కలుద్దాం (Rēpu kaluddāṁ)",
+              "explanation": "'Kaluddāṁ' = let's meet."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "మూడు గంటలకు మీటింగ్ ఉంది",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "నేను ఇంటి నుంచి పని చేస్తున్నా",
+                  "right": "I am working from home"
+                },
+                {
+                  "left": "నేను ఇప్పుడు బయలుదేరుతున్నా",
+                  "right": "I am leaving now"
+                },
+                {
+                  "left": "రేపు కలుద్దాం",
+                  "right": "See you tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"మూడు గంటలకు మీటింగ్ ఉంది\": \"I have a meeting at 3\", \"నేను ఇంటి నుంచి పని చేస్తున్నా\": \"I am working from home\", \"నేను ఇప్పుడు బయలుదేరుతున్నా\": \"I am leaving now\", \"రేపు కలుద్దాం\": \"See you tomorrow\"}",
+              "explanation": "Great work mastering Unit 16!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 17,
+      "title": "Unit 17: Health, Doctor & Pharmacy",
+      "description": "Describe fever, pain, and understand dosage",
+      "colorHex": "#14B8A6",
+      "guidebook": {
+        "tip": "Pair any body part with 'noppi' (pain): tala noppi (headache), kaḍupu noppi (stomachache).",
+        "phrases": [
+          {
+            "script": "ఒంట్లో బాగోలేదు",
+            "transliteration": "Oṇṭlō bāgōlēdu",
+            "meaning": "I'm not feeling well"
+          },
+          {
+            "script": "జ్వరం ఉంది",
+            "transliteration": "Jvaraṁ undi",
+            "meaning": "I have a fever"
+          },
+          {
+            "script": "తల నొప్పి",
+            "transliteration": "Tala noppi",
+            "meaning": "Headache"
+          },
+          {
+            "script": "భోజనం తర్వాత",
+            "transliteration": "Bhōjanaṁ tarvāta",
+            "meaning": "After food"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Symptoms",
+          "description": "Core expressions for health, doctor & pharmacy",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నాకు ఒంట్లో బాగోలేదు",
+              "transliteration": "Nāku oṇṭlō bāgōlēdu",
+              "ttsText": "నాకు ఒంట్లో బాగోలేదు",
+              "options": [
+                "I am not feeling well",
+                "I have fever since yesterday",
+                "I have a headache",
+                "Take twice a day"
+              ],
+              "correctAnswer": "I am not feeling well",
+              "explanation": "Universal sick phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I have fever since yesterday'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నిన్న నుంచి జ్వరం ఉంది",
+              "options": [
+                "నిన్న నుంచి జ్వరం ఉంది (Ninna nuñchi jvaraṁ undi)",
+                "నాకు ఒంట్లో బాగోలేదు (Nāku oṇṭlō bāgōlēdu)",
+                "తల నొప్పిగా ఉంది (Tala noppigā undi)",
+                "ఈ మందు ఉందా? (Ī mandu undā?)"
+              ],
+              "correctAnswer": "నిన్న నుంచి జ్వరం ఉంది (Ninna nuñchi jvaraṁ undi)",
+              "explanation": "'Jvaraṁ' = fever."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నాకు ఒంట్లో బాగోలేదు",
+                  "right": "I am not feeling well"
+                },
+                {
+                  "left": "నిన్న నుంచి జ్వరం ఉంది",
+                  "right": "I have fever since yesterday"
+                },
+                {
+                  "left": "తల నొప్పిగా ఉంది",
+                  "right": "I have a headache"
+                },
+                {
+                  "left": "రోజుకి రెండు సార్లు వేసుకోండి",
+                  "right": "Take twice a day"
+                }
+              ],
+              "correctAnswer": "{\"నాకు ఒంట్లో బాగోలేదు\": \"I am not feeling well\", \"నిన్న నుంచి జ్వరం ఉంది\": \"I have fever since yesterday\", \"తల నొప్పిగా ఉంది\": \"I have a headache\", \"రోజుకి రెండు సార్లు వేసుకోండి\": \"Take twice a day\"}",
+              "explanation": "Pair any body part with 'noppi' (pain): tala noppi (headache), kaḍupu noppi (stomachache)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Doctor & Pharmacy",
+          "description": "Real-life practice for health, doctor & pharmacy",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "తల నొప్పిగా ఉంది",
+              "transliteration": "Tala noppigā undi",
+              "ttsText": "తల నొప్పిగా ఉంది",
+              "options": [
+                "I have a headache",
+                "Take twice a day",
+                "Do you have this medicine?",
+                "Get well soon"
+              ],
+              "correctAnswer": "I have a headache",
+              "explanation": "'Noppi' = pain."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఈ మందు ఉందా?",
+              "transliteration": "Ī mandu undā?",
+              "ttsText": "ఈ మందు ఉందా?",
+              "options": [
+                "Do you have this medicine?",
+                "Get well soon",
+                "I am not feeling well",
+                "I have fever since yesterday"
+              ],
+              "correctAnswer": "Do you have this medicine?",
+              "explanation": "'Mandu' = medicine."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Get well soon':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "త్వరగా కోలుకోండి",
+              "options": [
+                "త్వరగా కోలుకోండి (Tvaragā kōlukōṇḍi)",
+                "రోజుకి రెండు సార్లు వేసుకోండి (Rōjuki reṇḍu sārlu vēsukōṇḍi)",
+                "నిన్న నుంచి జ్వరం ఉంది (Ninna nuñchi jvaraṁ undi)",
+                "నాకు ఒంట్లో బాగోలేదు (Nāku oṇṭlō bāgōlēdu)"
+              ],
+              "correctAnswer": "త్వరగా కోలుకోండి (Tvaragā kōlukōṇḍi)",
+              "explanation": "Warm wishes."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "తల నొప్పిగా ఉంది",
+                  "right": "I have a headache"
+                },
+                {
+                  "left": "రోజుకి రెండు సార్లు వేసుకోండి",
+                  "right": "Take twice a day"
+                },
+                {
+                  "left": "ఈ మందు ఉందా?",
+                  "right": "Do you have this medicine?"
+                },
+                {
+                  "left": "త్వరగా కోలుకోండి",
+                  "right": "Get well soon"
+                }
+              ],
+              "correctAnswer": "{\"తల నొప్పిగా ఉంది\": \"I have a headache\", \"రోజుకి రెండు సార్లు వేసుకోండి\": \"Take twice a day\", \"ఈ మందు ఉందా?\": \"Do you have this medicine?\", \"త్వరగా కోలుకోండి\": \"Get well soon\"}",
+              "explanation": "Great work mastering Unit 17!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 18,
+      "title": "Unit 18: Phone Calls & Deliveries",
+      "description": "Answer calls and guide delivery partners",
+      "colorHex": "#A855F7",
+      "guidebook": {
+        "tip": "Use 'gēṭ daggara raṇḍi' (come near the gate) and 'sekyūriṭīki ivvaṇḍi' (give to security).",
+        "phrases": [
+          {
+            "script": "ఎవరు మాట్లాడుతున్నారు?",
+            "transliteration": "Evaru māṭlāḍutunnāru?",
+            "meaning": "Who is speaking?"
+          },
+          {
+            "script": "వినిపించట్లేదు",
+            "transliteration": "Vinipiñchaṭlēdu",
+            "meaning": "Can't hear you"
+          },
+          {
+            "script": "గేట్ దగ్గర రండి",
+            "transliteration": "Gēṭ daggara raṇḍi",
+            "meaning": "Come near the gate"
+          },
+          {
+            "script": "కిందకి వస్తున్నా",
+            "transliteration": "Kindaki vastunnā",
+            "meaning": "Coming downstairs"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Phone Essentials",
+          "description": "Core expressions for phone calls & deliveries",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "హలో, ఎవరు మాట్లాడుతున్నారు?",
+              "transliteration": "Halō, evaru māṭlāḍutunnāru?",
+              "ttsText": "హలో, ఎవరు మాట్లాడుతున్నారు?",
+              "options": [
+                "Hello, who is speaking?",
+                "I can't hear properly",
+                "I'll call in 5 minutes",
+                "Come near the main gate"
+              ],
+              "correctAnswer": "Hello, who is speaking?",
+              "explanation": "Standard phone opener."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I can't hear properly'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "సరిగ్గా వినిపించట్లేదు",
+              "options": [
+                "సరిగ్గా వినిపించట్లేదు (Sariggā vinipiñchaṭlēdu)",
+                "హలో, ఎవరు మాట్లాడుతున్నారు? (Halō, evaru māṭlāḍutunnāru?)",
+                "ఐదు నిమిషాల్లో కాల్ చేస్తా (Aidu nimiṣāllō kāl chēstā)",
+                "సెక్యూరిటీకి ఇవ్వండి (Sekyūriṭīki ivvaṇḍi)"
+              ],
+              "correctAnswer": "సరిగ్గా వినిపించట్లేదు (Sariggā vinipiñchaṭlēdu)",
+              "explanation": "Handy on bad network."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "హలో, ఎవరు మాట్లాడుతున్నారు?",
+                  "right": "Hello, who is speaking?"
+                },
+                {
+                  "left": "సరిగ్గా వినిపించట్లేదు",
+                  "right": "I can't hear properly"
+                },
+                {
+                  "left": "ఐదు నిమిషాల్లో కాల్ చేస్తా",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "మెయిన్ గేట్ దగ్గర రండి",
+                  "right": "Come near the main gate"
+                }
+              ],
+              "correctAnswer": "{\"హలో, ఎవరు మాట్లాడుతున్నారు?\": \"Hello, who is speaking?\", \"సరిగ్గా వినిపించట్లేదు\": \"I can't hear properly\", \"ఐదు నిమిషాల్లో కాల్ చేస్తా\": \"I'll call in 5 minutes\", \"మెయిన్ గేట్ దగ్గర రండి\": \"Come near the main gate\"}",
+              "explanation": "Use 'gēṭ daggara raṇḍi' (come near the gate) and 'sekyūriṭīki ivvaṇḍi' (give to security)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Delivery Directions",
+          "description": "Real-life practice for phone calls & deliveries",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఐదు నిమిషాల్లో కాల్ చేస్తా",
+              "transliteration": "Aidu nimiṣāllō kāl chēstā",
+              "ttsText": "ఐదు నిమిషాల్లో కాల్ చేస్తా",
+              "options": [
+                "I'll call in 5 minutes",
+                "Come near the main gate",
+                "Give it to security",
+                "I have paid online"
+              ],
+              "correctAnswer": "I'll call in 5 minutes",
+              "explanation": "Quick promise."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "సెక్యూరిటీకి ఇవ్వండి",
+              "transliteration": "Sekyūriṭīki ivvaṇḍi",
+              "ttsText": "సెక్యూరిటీకి ఇవ్వండి",
+              "options": [
+                "Give it to security",
+                "I have paid online",
+                "Hello, who is speaking?",
+                "I can't hear properly"
+              ],
+              "correctAnswer": "Give it to security",
+              "explanation": "Easy drop-off instruction."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have paid online':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఆన్‌లైన్ పే చేశాను",
+              "options": [
+                "ఆన్‌లైన్ పే చేశాను (Ān-lain pē chēśānu)",
+                "మెయిన్ గేట్ దగ్గర రండి (Mēn gēṭ daggara raṇḍi)",
+                "సరిగ్గా వినిపించట్లేదు (Sariggā vinipiñchaṭlēdu)",
+                "హలో, ఎవరు మాట్లాడుతున్నారు? (Halō, evaru māṭlāḍutunnāru?)"
+              ],
+              "correctAnswer": "ఆన్‌లైన్ పే చేశాను (Ān-lain pē chēśānu)",
+              "explanation": "Clear confirmation."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఐదు నిమిషాల్లో కాల్ చేస్తా",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "మెయిన్ గేట్ దగ్గర రండి",
+                  "right": "Come near the main gate"
+                },
+                {
+                  "left": "సెక్యూరిటీకి ఇవ్వండి",
+                  "right": "Give it to security"
+                },
+                {
+                  "left": "ఆన్‌లైన్ పే చేశాను",
+                  "right": "I have paid online"
+                }
+              ],
+              "correctAnswer": "{\"ఐదు నిమిషాల్లో కాల్ చేస్తా\": \"I'll call in 5 minutes\", \"మెయిన్ గేట్ దగ్గర రండి\": \"Come near the main gate\", \"సెక్యూరిటీకి ఇవ్వండి\": \"Give it to security\", \"ఆన్‌లైన్ పే చేశాను\": \"I have paid online\"}",
+              "explanation": "Great work mastering Unit 18!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 19,
+      "title": "Unit 19: Friends & Local Expressions",
+      "description": "Warm everyday Telugu expressions and banter",
+      "colorHex": "#F97316",
+      "guidebook": {
+        "tip": "Use 'māma / bāva / guru' with close friends and 'aṇḍi' for everyone else.",
+        "phrases": [
+          {
+            "script": "సూపర్ ఉంది!",
+            "transliteration": "Sūpar undi!",
+            "meaning": "It's awesome!"
+          },
+          {
+            "script": "ఏంటి సంగతి?",
+            "transliteration": "Ēṇṭi saṅgati?",
+            "meaning": "What's up?"
+          },
+          {
+            "script": "టెన్షన్ పడకండి",
+            "transliteration": "Ṭenṣan paḍakaṇḍi",
+            "meaning": "Don't worry"
+          },
+          {
+            "script": "తప్పకుండా",
+            "transliteration": "Tappakuṇḍā",
+            "meaning": "Definitely"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Casual Plans",
+          "description": "Core expressions for friends & local expressions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ఏంటి సంగతి?",
+              "transliteration": "Ēṇṭi saṅgati?",
+              "ttsText": "ఏంటి సంగతి?",
+              "options": [
+                "What's up / What's the news?",
+                "Let's meet this evening",
+                "This is amazing / blew my mind!",
+                "Don't stress / Don't worry"
+              ],
+              "correctAnswer": "What's up / What's the news?",
+              "explanation": "Friendly greeting."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Let's meet this evening'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "సాయంత్రం కలుద్దాం",
+              "options": [
+                "సాయంత్రం కలుద్దాం (Sāyantraṁ kaluddāṁ)",
+                "ఏంటి సంగతి? (Ēṇṭi saṅgati?)",
+                "ఇది అదిరిపోయింది! (Idi adiripōyindi!)",
+                "మిమ్మల్ని కలవడం చాలా సంతోషం (Mimmalni kalavaḍaṁ chālā santōṣaṁ)"
+              ],
+              "correctAnswer": "సాయంత్రం కలుద్దాం (Sāyantraṁ kaluddāṁ)",
+              "explanation": "'Sāyantraṁ' = evening."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఏంటి సంగతి?",
+                  "right": "What's up / What's the news?"
+                },
+                {
+                  "left": "సాయంత్రం కలుద్దాం",
+                  "right": "Let's meet this evening"
+                },
+                {
+                  "left": "ఇది అదిరిపోయింది!",
+                  "right": "This is amazing / blew my mind!"
+                },
+                {
+                  "left": "టెన్షన్ పడకండి",
+                  "right": "Don't stress / Don't worry"
+                }
+              ],
+              "correctAnswer": "{\"ఏంటి సంగతి?\": \"What's up / What's the news?\", \"సాయంత్రం కలుద్దాం\": \"Let's meet this evening\", \"ఇది అదిరిపోయింది!\": \"This is amazing / blew my mind!\", \"టెన్షన్ పడకండి\": \"Don't stress / Don't worry\"}",
+              "explanation": "Use 'māma / bāva / guru' with close friends and 'aṇḍi' for everyone else."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Fun Expressions",
+          "description": "Real-life practice for friends & local expressions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ఇది అదిరిపోయింది!",
+              "transliteration": "Idi adiripōyindi!",
+              "ttsText": "ఇది అదిరిపోయింది!",
+              "options": [
+                "This is amazing / blew my mind!",
+                "Don't stress / Don't worry",
+                "Very happy to meet you",
+                "I will definitely come"
+              ],
+              "correctAnswer": "This is amazing / blew my mind!",
+              "explanation": "Huge Telugu compliment."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "మిమ్మల్ని కలవడం చాలా సంతోషం",
+              "transliteration": "Mimmalni kalavaḍaṁ chālā santōṣaṁ",
+              "ttsText": "మిమ్మల్ని కలవడం చాలా సంతోషం",
+              "options": [
+                "Very happy to meet you",
+                "I will definitely come",
+                "What's up / What's the news?",
+                "Let's meet this evening"
+              ],
+              "correctAnswer": "Very happy to meet you",
+              "explanation": "Polite parting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I will definitely come':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ఖచ్చితంగా వస్తాను",
+              "options": [
+                "ఖచ్చితంగా వస్తాను (Khachchitaṅgā vastānu)",
+                "టెన్షన్ పడకండి (Ṭenṣan paḍakaṇḍi)",
+                "సాయంత్రం కలుద్దాం (Sāyantraṁ kaluddāṁ)",
+                "ఏంటి సంగతి? (Ēṇṭi saṅgati?)"
+              ],
+              "correctAnswer": "ఖచ్చితంగా వస్తాను (Khachchitaṅgā vastānu)",
+              "explanation": "Strong reassurance."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ఇది అదిరిపోయింది!",
+                  "right": "This is amazing / blew my mind!"
+                },
+                {
+                  "left": "టెన్షన్ పడకండి",
+                  "right": "Don't stress / Don't worry"
+                },
+                {
+                  "left": "మిమ్మల్ని కలవడం చాలా సంతోషం",
+                  "right": "Very happy to meet you"
+                },
+                {
+                  "left": "ఖచ్చితంగా వస్తాను",
+                  "right": "I will definitely come"
+                }
+              ],
+              "correctAnswer": "{\"ఇది అదిరిపోయింది!\": \"This is amazing / blew my mind!\", \"టెన్షన్ పడకండి\": \"Don't stress / Don't worry\", \"మిమ్మల్ని కలవడం చాలా సంతోషం\": \"Very happy to meet you\", \"ఖచ్చితంగా వస్తాను\": \"I will definitely come\"}",
+              "explanation": "Great work mastering Unit 19!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 20,
+      "title": "Unit 20: Opinions, Stories & Capstone",
+      "description": "Share opinions, tell stories, and celebrate festivals",
+      "colorHex": "#22C55E",
+      "guidebook": {
+        "tip": "Congratulations on completing Telugu! Share wishes with 'Ugādi / Saṅkrānti śubhākāṅkṣalu!'",
+        "phrases": [
+          {
+            "script": "నా అభిప్రాయం",
+            "transliteration": "Nā abhiprāyaṁ",
+            "meaning": "My opinion"
+          },
+          {
+            "script": "మంచి ఆలోచన",
+            "transliteration": "Manchi ālōchana",
+            "meaning": "Good idea"
+          },
+          {
+            "script": "చాలా మజా వచ్చింది",
+            "transliteration": "Chālā majā vachchindi",
+            "meaning": "It was so much fun"
+          },
+          {
+            "script": "శుభాకాంక్షలు",
+            "transliteration": "Śubhākāṅkṣalu",
+            "meaning": "Best wishes"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Opinions & Stories",
+          "description": "Core expressions for opinions, stories & capstone",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "నా ప్రకారం ఇది మంచి ఆలోచన",
+              "transliteration": "Nā prakāraṁ idi manchi ālōchana",
+              "ttsText": "నా ప్రకారం ఇది మంచి ఆలోచన",
+              "options": [
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?",
+                "I am very happy",
+                "You speak Telugu very well"
+              ],
+              "correctAnswer": "In my opinion this is a good idea",
+              "explanation": "Natural discussion opener."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Do you know what happened yesterday?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "నిన్న ఏమైందో తెలుసా?",
+              "options": [
+                "నిన్న ఏమైందో తెలుసా? (Ninna ēmaindō telusā?)",
+                "నా ప్రకారం ఇది మంచి ఆలోచన (Nā prakāraṁ idi manchi ālōchana)",
+                "చాలా ఆనందంగా ఉంది (Chālā ānandaṅgā undi)",
+                "ఉగాది శుభాకాంక్షలు! (Ugādi śubhākāṅkṣalu!)"
+              ],
+              "correctAnswer": "నిన్న ఏమైందో తెలుసా? (Ninna ēmaindō telusā?)",
+              "explanation": "Start any story."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "నా ప్రకారం ఇది మంచి ఆలోచన",
+                  "right": "In my opinion this is a good idea"
+                },
+                {
+                  "left": "నిన్న ఏమైందో తెలుసా?",
+                  "right": "Do you know what happened yesterday?"
+                },
+                {
+                  "left": "చాలా ఆనందంగా ఉంది",
+                  "right": "I am very happy"
+                },
+                {
+                  "left": "మీరు తెలుగు బాగా మాట్లాడుతున్నారు",
+                  "right": "You speak Telugu very well"
+                }
+              ],
+              "correctAnswer": "{\"నా ప్రకారం ఇది మంచి ఆలోచన\": \"In my opinion this is a good idea\", \"నిన్న ఏమైందో తెలుసా?\": \"Do you know what happened yesterday?\", \"చాలా ఆనందంగా ఉంది\": \"I am very happy\", \"మీరు తెలుగు బాగా మాట్లాడుతున్నారు\": \"You speak Telugu very well\"}",
+              "explanation": "Congratulations on completing Telugu! Share wishes with 'Ugādi / Saṅkrānti śubhākāṅkṣalu!'"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Culture Capstone",
+          "description": "Real-life practice for opinions, stories & capstone",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "చాలా ఆనందంగా ఉంది",
+              "transliteration": "Chālā ānandaṅgā undi",
+              "ttsText": "చాలా ఆనందంగా ఉంది",
+              "options": [
+                "I am very happy",
+                "You speak Telugu very well",
+                "Happy Ugadi!",
+                "I really love Telugu"
+              ],
+              "correctAnswer": "I am very happy",
+              "explanation": "Warm expression."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ఉగాది శుభాకాంక్షలు!",
+              "transliteration": "Ugādi śubhākāṅkṣalu!",
+              "ttsText": "ఉగాది శుభాకాంక్షలు!",
+              "options": [
+                "Happy Ugadi!",
+                "I really love Telugu",
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?"
+              ],
+              "correctAnswer": "Happy Ugadi!",
+              "explanation": "Festival greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I really love Telugu':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "తెలుగు నాకు చాలా ఇష్టం",
+              "options": [
+                "తెలుగు నాకు చాలా ఇష్టం (Telugu nāku chālā iṣṭaṁ)",
+                "మీరు తెలుగు బాగా మాట్లాడుతున్నారు (Mīru Telugu bāgā māṭlāḍutunnāru)",
+                "నిన్న ఏమైందో తెలుసా? (Ninna ēmaindō telusā?)",
+                "నా ప్రకారం ఇది మంచి ఆలోచన (Nā prakāraṁ idi manchi ālōchana)"
+              ],
+              "correctAnswer": "తెలుగు నాకు చాలా ఇష్టం (Telugu nāku chālā iṣṭaṁ)",
+              "explanation": "Capstone finale!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "చాలా ఆనందంగా ఉంది",
+                  "right": "I am very happy"
+                },
+                {
+                  "left": "మీరు తెలుగు బాగా మాట్లాడుతున్నారు",
+                  "right": "You speak Telugu very well"
+                },
+                {
+                  "left": "ఉగాది శుభాకాంక్షలు!",
+                  "right": "Happy Ugadi!"
+                },
+                {
+                  "left": "తెలుగు నాకు చాలా ఇష్టం",
+                  "right": "I really love Telugu"
+                }
+              ],
+              "correctAnswer": "{\"చాలా ఆనందంగా ఉంది\": \"I am very happy\", \"మీరు తెలుగు బాగా మాట్లాడుతున్నారు\": \"You speak Telugu very well\", \"ఉగాది శుభాకాంక్షలు!\": \"Happy Ugadi!\", \"తెలుగు నాకు చాలా ఇష్టం\": \"I really love Telugu\"}",
+              "explanation": "Great work mastering Unit 20!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

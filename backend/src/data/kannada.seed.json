@@ -1,0 +1,4835 @@
+{
+  "code": "kn",
+  "name": "Kannada",
+  "nativeName": "ಕನ್ನಡ",
+  "ttsLocale": "kn-IN",
+  "isActive": true,
+  "sortOrder": 1,
+  "units": [
+    {
+      "orderIndex": 1,
+      "title": "Unit 1: Greetings & Introductions",
+      "description": "Greet people warmly, introduce yourself, and say polite farewells.",
+      "colorHex": "#58CC02",
+      "guidebook": {
+        "tip": "In Kannada, saying 'ಹೋಗಿ ಬರ್ತೀನಿ' (Hōgi bartīni — 'I will go and come back') is considered warmer and more auspicious than a blunt 'goodbye'.",
+        "phrases": [
+          {
+            "script": "ನಮಸ್ಕಾರ",
+            "transliteration": "Namaskāra",
+            "meaning": "Hello / Greetings"
+          },
+          {
+            "script": "ಧನ್ಯವಾದಗಳು",
+            "transliteration": "Dhanyavādagaḷu",
+            "meaning": "Thank you"
+          },
+          {
+            "script": "ಹೌದು / ಇಲ್ಲ",
+            "transliteration": "Haudu / Illa",
+            "meaning": "Yes / No"
+          },
+          {
+            "script": "ಕ್ಷಮಿಸಿ",
+            "transliteration": "Kṣamisi",
+            "meaning": "Sorry / Excuse me"
+          },
+          {
+            "script": "ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+            "transliteration": "Nīvu hēgiddīri?",
+            "meaning": "How are you? (polite)"
+          },
+          {
+            "script": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+            "transliteration": "Nānu cennāgiddēne",
+            "meaning": "I am fine"
+          },
+          {
+            "script": "ಹೋಗಿ ಬರ್ತೀನಿ",
+            "transliteration": "Hōgi bartīni",
+            "meaning": "See you later (lit. I'll go & come)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Warm Greetings",
+          "description": "Hello, thank you, yes, no, and sorry.",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does this greeting mean?",
+              "targetScript": "ನಮಸ್ಕಾರ",
+              "transliteration": "Namaskāra",
+              "ttsText": "ನಮಸ್ಕಾರ",
+              "options": [
+                "Hello / Greetings",
+                "Goodbye",
+                "Water",
+                "Thank you"
+              ],
+              "correctAnswer": "Hello / Greetings",
+              "explanation": "ನಮಸ್ಕಾರ (Namaskāra) is the universal polite greeting in Kannada."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the Kannada greetings:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಮಸ್ಕಾರ",
+              "options": [
+                {
+                  "left": "ನಮಸ್ಕಾರ",
+                  "right": "Hello"
+                },
+                {
+                  "left": "ಧನ್ಯವಾದಗಳು",
+                  "right": "Thank you"
+                },
+                {
+                  "left": "ಹೌದು",
+                  "right": "Yes"
+                },
+                {
+                  "left": "ಇಲ್ಲ",
+                  "right": "No"
+                }
+              ],
+              "correctAnswer": "{\"ನಮಸ್ಕಾರ\": \"Hello\", \"ಧನ್ಯವಾದಗಳು\": \"Thank you\", \"ಹೌದು\": \"Yes\", \"ಇಲ್ಲ\": \"No\"}",
+              "explanation": "Great match! These four words cover everyday politeness."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate to English:",
+              "targetScript": "ಕ್ಷಮಿಸಿ",
+              "transliteration": "Kṣamisi",
+              "ttsText": "ಕ್ಷಮಿಸಿ",
+              "options": [
+                "Sorry / Excuse me",
+                "Welcome",
+                "Good night",
+                "Please sit"
+              ],
+              "correctAnswer": "Sorry / Excuse me",
+              "explanation": "ಕ್ಷಮಿಸಿ (Kṣamisi) is used both to apologize and to politely get attention."
+            },
+            {
+              "orderIndex": 4,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete the polite thank you:",
+              "targetScript": "ತುಂಬಾ ____",
+              "transliteration": "Tumbā ____",
+              "ttsText": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು",
+              "options": [
+                "ಧನ್ಯವಾದಗಳು",
+                "ಇಲ್ಲ",
+                "ನೀರು",
+                "ಹೌದು"
+              ],
+              "correctAnswer": "ಧನ್ಯವಾದಗಳು",
+              "explanation": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು (Tumbā dhanyavādagaḷu) means 'Thank you very much!'."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Introducing Yourself",
+          "description": "Ask names and say how you are doing.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What is this person asking?",
+              "targetScript": "ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+              "transliteration": "Nīvu hēgiddīri?",
+              "ttsText": "ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+              "options": [
+                "How are you? (formal)",
+                "Where are you going?",
+                "What is your name?",
+                "How much is this?"
+              ],
+              "correctAnswer": "How are you? (formal)",
+              "explanation": "ನೀವು (Nīvu) = respectful 'you', ಹೇಗಿದ್ದೀರಿ (hēgiddīri) = how are you."
+            },
+            {
+              "orderIndex": 2,
+              "type": "WORD_BANK",
+              "promptText": "Build the Kannada sentence for 'I am fine':",
+              "targetScript": "I am fine",
+              "transliteration": "Nānu cennāgiddēne",
+              "ttsText": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+              "options": [
+                "ನಾನು",
+                "ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+                "ನೀವು",
+                "ಹೌದು",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+              "explanation": "ನಾನು (Nānu) = I, ಚೆನ್ನಾಗಿದ್ದೇನೆ (cennāgiddēne) = am doing well."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete 'What is your name?':",
+              "targetScript": "ನಿಮ್ಮ ____ ಏನು?",
+              "transliteration": "Nimma ____ ēnu?",
+              "ttsText": "ನಿಮ್ಮ ಹೆಸರು ಏನು?",
+              "options": [
+                "ಹೆಸರು",
+                "ನೀರು",
+                "ಊಟ",
+                "ಮನೆ"
+              ],
+              "correctAnswer": "ಹೆಸರು",
+              "explanation": "ಹೆಸರು (hesaru) = name. ನಿಮ್ಮ ಹೆಸರೇನು? is the natural contracted form."
+            },
+            {
+              "orderIndex": 4,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'My name is Asha'",
+              "targetScript": "My name is Asha",
+              "transliteration": "Nanna hesaru Āśā",
+              "ttsText": "ನನ್ನ ಹೆಸರು ಆಶಾ",
+              "options": [
+                "ನನ್ನ",
+                "ಹೆಸರು",
+                "ಆಶಾ",
+                "ನಿಮ್ಮ",
+                "ಏನು"
+              ],
+              "correctAnswer": "ನನ್ನ ಹೆಸರು ಆಶಾ",
+              "explanation": "ನನ್ನ (Nanna) = my, ಹೆಸರು (hesaru) = name."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Time of Day & Farewells",
+          "description": "Good morning, good night, and warm goodbyes.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the greetings & farewells:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಶುಭೋದಯ",
+              "options": [
+                {
+                  "left": "ಶುಭೋದಯ",
+                  "right": "Good morning"
+                },
+                {
+                  "left": "ಶುಭ ರಾತ್ರಿ",
+                  "right": "Good night"
+                },
+                {
+                  "left": "ಮತ್ತೆ ಸಿಗೋಣ",
+                  "right": "See you again"
+                },
+                {
+                  "left": "ಸುಸ್ವಾಗತ",
+                  "right": "Welcome"
+                }
+              ],
+              "correctAnswer": "{\"ಶುಭೋದಯ\": \"Good morning\", \"ಶುಭ ರಾತ್ರಿ\": \"Good night\", \"ಮತ್ತೆ ಸಿಗೋಣ\": \"See you again\", \"ಸುಸ್ವಾಗತ\": \"Welcome\"}",
+              "explanation": "ಶುಭ (Śubha) means auspicious/good."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "How do Kannadigas warmly say goodbye when leaving?",
+              "targetScript": "ಹೋಗಿ ಬರ್ತೀನಿ",
+              "transliteration": "Hōgi bartīni",
+              "ttsText": "ಹೋಗಿ ಬರ್ತೀನಿ",
+              "options": [
+                "I'll go and come back (Bye!)",
+                "Don't go",
+                "Good morning",
+                "Wait here"
+              ],
+              "correctAnswer": "I'll go and come back (Bye!)",
+              "explanation": "Saying ಹೋಗಿ ಬರ್ತೀನಿ (I'll go and return) is the culturally polite way to take leave."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'See you again'",
+              "targetScript": "See you again",
+              "transliteration": "Matte sigōṇa",
+              "ttsText": "ಮತ್ತೆ ಸಿಗೋಣ",
+              "options": [
+                "ಮತ್ತೆ",
+                "ಸಿಗೋಣ",
+                "ಇಲ್ಲ",
+                "ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ಮತ್ತೆ ಸಿಗೋಣ",
+              "explanation": "ಮತ್ತೆ (Matte) = again, ಸಿಗೋಣ (sigōṇa) = let's meet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Unit 2: Kannada Script — Vowels (ಸ್ವರಗಳು)",
+      "description": "Read and recognize all major Kannada vowels (short & long).",
+      "colorHex": "#CE82FF",
+      "guidebook": {
+        "tip": "Kannada script is phonetic—every letter has one clear sound! Vowels (ಸ್ವರಗಳು) come in short and long pairs: ಅ/ಆ, ಇ/ಈ, ಉ/ಊ, ಎ/ಏ, ಒ/ಓ.",
+        "phrases": [
+          {
+            "script": "ಅ / ಆ",
+            "transliteration": "a / ā",
+            "meaning": "Short 'a' (about) / Long 'ā' (father)"
+          },
+          {
+            "script": "ಇ / ಈ",
+            "transliteration": "i / ī",
+            "meaning": "Short 'i' (pin) / Long 'ī' (tree)"
+          },
+          {
+            "script": "ಉ / ಊ",
+            "transliteration": "u / ū",
+            "meaning": "Short 'u' (put) / Long 'ū' (food)"
+          },
+          {
+            "script": "ಎ / ಏ / ಐ",
+            "transliteration": "e / ē / ai",
+            "meaning": "met / gate / aisle"
+          },
+          {
+            "script": "ಒ / ಓ / ಔ",
+            "transliteration": "o / ō / au",
+            "meaning": "short o / go / out"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Vowels: ಅ ಆ ಇ ಈ",
+          "description": "Master the first four vowels of Kannada.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which sound does this letter make?",
+              "targetScript": "ಅ",
+              "transliteration": "a (short)",
+              "ttsText": "ಅ",
+              "options": [
+                "a (short)",
+                "ā (long)",
+                "i (short)",
+                "u (short)"
+              ],
+              "correctAnswer": "a (short)",
+              "explanation": "ಅ is the first letter of the Kannada varṇamāle (alphabet)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the first four vowels:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಅ ಆ ಇ ಈ",
+              "options": [
+                {
+                  "left": "ಅ",
+                  "right": "a (short)"
+                },
+                {
+                  "left": "ಆ",
+                  "right": "ā (long)"
+                },
+                {
+                  "left": "ಇ",
+                  "right": "i (short)"
+                },
+                {
+                  "left": "ಈ",
+                  "right": "ī (long)"
+                }
+              ],
+              "correctAnswer": "{\"ಅ\": \"a (short)\", \"ಆ\": \"ā (long)\", \"ಇ\": \"i (short)\", \"ಈ\": \"ī (long)\"}",
+              "explanation": "Notice how ಆ adds a loop/tail compared to ಅ!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Select the letter for long 'ī' (as in ಈಜು — swim):",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಈ",
+              "options": [
+                "ಈ",
+                "ಇ",
+                "ಅ",
+                "ಆ"
+              ],
+              "correctAnswer": "ಈ",
+              "explanation": "ಈ is long 'ī', while ಇ is short 'i'."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Vowels: ಉ ಊ ಎ ಏ",
+          "description": "Learn short & long u and e vowels.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Identify this vowel:",
+              "targetScript": "ಊ",
+              "transliteration": "ū (as in ಊಟ — meal)",
+              "ttsText": "ಊ",
+              "options": [
+                "ū (long)",
+                "u (short)",
+                "e (short)",
+                "a (short)"
+              ],
+              "correctAnswer": "ū (long)",
+              "explanation": "ಊ starts words like ಊಟ (ūṭa — meal) and ಊರು (ūru — town)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match these four vowels:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಉ ಊ ಎ ಏ",
+              "options": [
+                {
+                  "left": "ಉ",
+                  "right": "u (short)"
+                },
+                {
+                  "left": "ಊ",
+                  "right": "ū (long)"
+                },
+                {
+                  "left": "ಎ",
+                  "right": "e (short)"
+                },
+                {
+                  "left": "ಏ",
+                  "right": "ē (long)"
+                }
+              ],
+              "correctAnswer": "{\"ಉ\": \"u (short)\", \"ಊ\": \"ū (long)\", \"ಎ\": \"e (short)\", \"ಏ\": \"ē (long)\"}",
+              "explanation": "Great! ಎಲೆ (ele — leaf) uses ಎ, while ಏನು (ēnu — what) uses ಏ."
+            },
+            {
+              "orderIndex": 3,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which letter starts the word ಏನು (ēnu — what)?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಏ",
+              "options": [
+                "ಏ",
+                "ಎ",
+                "ಉ",
+                "ಇ"
+              ],
+              "correctAnswer": "ಏ",
+              "explanation": "ಏ is the long 'ē' sound in ಏನು (ēnu)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Vowels: ಐ ಒ ಓ ಔ",
+          "description": "Complete the Kannada vowel set.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the remaining vowels:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಐ ಒ ಓ ಔ",
+              "options": [
+                {
+                  "left": "ಐ",
+                  "right": "ai (aisle)"
+                },
+                {
+                  "left": "ಒ",
+                  "right": "o (short)"
+                },
+                {
+                  "left": "ಓ",
+                  "right": "ō (go)"
+                },
+                {
+                  "left": "ಔ",
+                  "right": "au (out)"
+                }
+              ],
+              "correctAnswer": "{\"ಐ\": \"ai (aisle)\", \"ಒ\": \"o (short)\", \"ಓ\": \"ō (go)\", \"ಔ\": \"au (out)\"}",
+              "explanation": "ಒಂದು (ondu — 1) starts with ಒ, and ಐದು (aidu — 5) starts with ಐ!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which vowel starts the number ಐದು (aidu — 5)?",
+              "targetScript": "ಐದು",
+              "transliteration": "Aidu",
+              "ttsText": "ಐದು",
+              "options": [
+                "ಐ (ai)",
+                "ಒ (o)",
+                "ಓ (ō)",
+                "ಔ (au)"
+              ],
+              "correctAnswer": "ಐ (ai)",
+              "explanation": "ಐ sounds like 'ai' in 'aisle'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which vowel starts the verb ಓದು (ōdu — read)?",
+              "targetScript": "ಓದು",
+              "transliteration": "Ōdu",
+              "ttsText": "ಓದು",
+              "options": [
+                "ಓ (ō)",
+                "ಒ (o)",
+                "ಉ (u)",
+                "ಅ (a)"
+              ],
+              "correctAnswer": "ಓ (ō)",
+              "explanation": "ಓದು (ōdu) means 'read' or 'study'!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Unit 3: Core Consonants (ವ್ಯಂಜನಗಳು)",
+      "description": "Recognize key Kannada consonants and read your first real words.",
+      "colorHex": "#9C27B0",
+      "guidebook": {
+        "tip": "Every basic Kannada consonant carries an inherent 'a' sound: ಕ = ka, ಗ = ga, ಮ = ma, ನ = na. Combine them to read real words like ಮರ (mara — tree)!",
+        "phrases": [
+          {
+            "script": "ಕ / ಗ / ಚ / ಜ",
+            "transliteration": "ka / ga / ca / ja",
+            "meaning": "Common starting consonants"
+          },
+          {
+            "script": "ತ / ದ / ನ",
+            "transliteration": "ta / da / na",
+            "meaning": "Soft dental consonants"
+          },
+          {
+            "script": "ಪ / ಬ / ಮ",
+            "transliteration": "pa / ba / ma",
+            "meaning": "Labial consonants"
+          },
+          {
+            "script": "ಮರ",
+            "transliteration": "Mara",
+            "meaning": "Tree"
+          },
+          {
+            "script": "ಮನೆ",
+            "transliteration": "Mane",
+            "meaning": "House / Home"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Consonants: ಕ ಗ ಚ ಜ",
+          "description": "Read the foundational Ka and Cha group letters.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which sound does ಕ make?",
+              "targetScript": "ಕ",
+              "transliteration": "ka (as in ಕನ್ನಡ)",
+              "ttsText": "ಕ",
+              "options": [
+                "ka",
+                "ga",
+                "ma",
+                "na"
+              ],
+              "correctAnswer": "ka",
+              "explanation": "ಕ is the first consonant—and the first letter of ಕನ್ನಡ (Kannaḍa)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match these four consonants:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಕ ಗ ಚ ಜ",
+              "options": [
+                {
+                  "left": "ಕ",
+                  "right": "ka"
+                },
+                {
+                  "left": "ಗ",
+                  "right": "ga"
+                },
+                {
+                  "left": "ಚ",
+                  "right": "ca"
+                },
+                {
+                  "left": "ಜ",
+                  "right": "ja"
+                }
+              ],
+              "correctAnswer": "{\"ಕ\": \"ka\", \"ಗ\": \"ga\", \"ಚ\": \"ca\", \"ಜ\": \"ja\"}",
+              "explanation": "You've got the first core consonant group down!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which letter starts ಜಲ (jala — water)?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಜ",
+              "options": [
+                "ಜ",
+                "ಚ",
+                "ಕ",
+                "ಗ"
+              ],
+              "correctAnswer": "ಜ",
+              "explanation": "ಜ represents the 'ja' sound."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Consonants: ತ ದ ನ ಪ ಬ ಮ",
+          "description": "Recognize soft Ta/Da/Na and Pa/Ba/Ma.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the consonants:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ತ ದ ನ ಮ",
+              "options": [
+                {
+                  "left": "ತ",
+                  "right": "ta"
+                },
+                {
+                  "left": "ದ",
+                  "right": "da"
+                },
+                {
+                  "left": "ನ",
+                  "right": "na"
+                },
+                {
+                  "left": "ಮ",
+                  "right": "ma"
+                }
+              ],
+              "correctAnswer": "{\"ತ\": \"ta\", \"ದ\": \"da\", \"ನ\": \"na\", \"ಮ\": \"ma\"}",
+              "explanation": "ನ starts ನಮಸ್ಕಾರ (Namaskāra) and ಮ starts ಮನೆ (Mane — home)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Which sound does ಬ make?",
+              "targetScript": "ಬ",
+              "transliteration": "ba (as in ಬನ್ನಿ — come)",
+              "ttsText": "ಬ",
+              "options": [
+                "ba",
+                "pa",
+                "ma",
+                "ta"
+              ],
+              "correctAnswer": "ba",
+              "explanation": "ಬ starts ಬನ್ನಿ (banni — please come) and ಬೆಂಗಳೂರು (Beṅgaḷūru)!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Identify the letter ಪ:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಪ",
+              "options": [
+                "ಪ",
+                "ಬ",
+                "ಮ",
+                "ನ"
+              ],
+              "correctAnswer": "ಪ",
+              "explanation": "ಪ represents the 'pa' sound."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Reading First Words (ಮರ, ಮನೆ, ನೀರು)",
+          "description": "Combine consonants to read everyday Kannada words.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "SCRIPT_RECOGNITION",
+              "promptText": "Read this simple 2-letter word: ಮ + ರ =",
+              "targetScript": "ಮರ",
+              "transliteration": "Ma-ra",
+              "ttsText": "ಮರ",
+              "options": [
+                "Tree (Mara)",
+                "Water (Nīru)",
+                "House (Mane)",
+                "Sun (Sūrya)"
+              ],
+              "correctAnswer": "Tree (Mara)",
+              "explanation": "ಮ (ma) + ರ (ra) = ಮರ (tree)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match these everyday Kannada words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಮರ ಮನೆ ನೀರು ಹಾಲು",
+              "options": [
+                {
+                  "left": "ಮರ",
+                  "right": "Tree"
+                },
+                {
+                  "left": "ಮನೆ",
+                  "right": "House"
+                },
+                {
+                  "left": "ನೀರು",
+                  "right": "Water"
+                },
+                {
+                  "left": "ಹಾಲು",
+                  "right": "Milk"
+                }
+              ],
+              "correctAnswer": "{\"ಮರ\": \"Tree\", \"ಮನೆ\": \"House\", \"ನೀರು\": \"Water\", \"ಹಾಲು\": \"Milk\"}",
+              "explanation": "You're reading real Kannada script!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Which Kannada word means 'House / Home'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಮನೆ",
+              "options": [
+                "ಮನೆ (Mane)",
+                "ಮರ (Mara)",
+                "ಹಾಲು (Hālu)",
+                "ಕನ್ನಡ (Kannaḍa)"
+              ],
+              "correctAnswer": "ಮನೆ (Mane)",
+              "explanation": "ಮ (ma) + ನೆ (ne) = ಮನೆ (home)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Unit 4: Numbers, Time & Money",
+      "description": "Count 1–100, talk about today/tomorrow, and ask prices.",
+      "colorHex": "#1CB0F6",
+      "guidebook": {
+        "tip": "To ask the price of anything, point and say 'ಇದು ಎಷ್ಟು?' (Idu eṣṭu? — How much is this?).",
+        "phrases": [
+          {
+            "script": "ಒಂದು, ಎರಡು, ಮೂರು, ನಾಲ್ಕು, ಐದು",
+            "transliteration": "Ondu, eraḍu, mūru, nālku, aidu",
+            "meaning": "1, 2, 3, 4, 5"
+          },
+          {
+            "script": "ಆರು, ಏಳು, ಎಂಟು, ಒಂಬತ್ತು, ಹತ್ತು",
+            "transliteration": "Āru, ēḷu, eṇṭu, ombattu, hattu",
+            "meaning": "6, 7, 8, 9, 10"
+          },
+          {
+            "script": "ಇಪ್ಪತ್ತು / ಐವತ್ತು / ನೂರು",
+            "transliteration": "Ippattu / Aivattu / Nūru",
+            "meaning": "20 / 50 / 100"
+          },
+          {
+            "script": "ಇವತ್ತು / ನಾಳೆ / ನಿನ್ನೆ",
+            "transliteration": "Ivattu / Nāḷe / Ninne",
+            "meaning": "Today / Tomorrow / Yesterday"
+          },
+          {
+            "script": "ಈಗ ಎಷ್ಟು ಗಂಟೆ?",
+            "transliteration": "Īga eṣṭu gaṇṭe?",
+            "meaning": "What time is it now?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Numbers 1 to 5",
+          "description": "Count from 1 to 5 in Kannada.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match Kannada numbers 1–4:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಒಂದು ಎರಡು ಮೂರು ನಾಲ್ಕು",
+              "options": [
+                {
+                  "left": "ಒಂದು",
+                  "right": "1 (One)"
+                },
+                {
+                  "left": "ಎರಡು",
+                  "right": "2 (Two)"
+                },
+                {
+                  "left": "ಮೂರು",
+                  "right": "3 (Three)"
+                },
+                {
+                  "left": "ನಾಲ್ಕು",
+                  "right": "4 (Four)"
+                }
+              ],
+              "correctAnswer": "{\"ಒಂದು\": \"1 (One)\", \"ಎರಡು\": \"2 (Two)\", \"ಮೂರು\": \"3 (Three)\", \"ನಾಲ್ಕು\": \"4 (Four)\"}",
+              "explanation": "1 = ಒಂದು, 2 = ಎರಡು, 3 = ಮೂರು, 4 = ನಾಲ್ಕು."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What number is ಐದು?",
+              "targetScript": "ಐದು",
+              "transliteration": "Aidu",
+              "ttsText": "ಐದು",
+              "options": [
+                "5 (Five)",
+                "3 (Three)",
+                "10 (Ten)",
+                "2 (Two)"
+              ],
+              "correctAnswer": "5 (Five)",
+              "explanation": "ಐದು (Aidu) = 5."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Ask 'How much is this?':",
+              "targetScript": "ಇದು ____?",
+              "transliteration": "Idu ____?",
+              "ttsText": "ಇದು ಎಷ್ಟು?",
+              "options": [
+                "ಎಷ್ಟು",
+                "ಹೌದು",
+                "ಬನ್ನಿ",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ಎಷ್ಟು",
+              "explanation": "ಎಷ್ಟು (eṣṭu) means 'how much / how many'."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Numbers 6 to 10 & Rupees",
+          "description": "Master 6–10 plus 20, 50, and 100 for shopping.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match numbers 6–10:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಆರು ಏಳು ಎಂಟು ಹತ್ತು",
+              "options": [
+                {
+                  "left": "ಆರು",
+                  "right": "6"
+                },
+                {
+                  "left": "ಏಳು",
+                  "right": "7"
+                },
+                {
+                  "left": "ಎಂಟು",
+                  "right": "8"
+                },
+                {
+                  "left": "ಹತ್ತು",
+                  "right": "10"
+                }
+              ],
+              "correctAnswer": "{\"ಆರು\": \"6\", \"ಏಳು\": \"7\", \"ಎಂಟು\": \"8\", \"ಹತ್ತು\": \"10\"}",
+              "explanation": "9 is ಒಂಬತ್ತು (ombattu)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "A shopkeeper says 'ನೂರು ರೂಪಾಯಿ'. How much is it?",
+              "targetScript": "ನೂರು ರೂಪಾಯಿ",
+              "transliteration": "Nūru rūpāyi",
+              "ttsText": "ನೂರು ರೂಪಾಯಿ",
+              "options": [
+                "100 rupees",
+                "10 rupees",
+                "50 rupees",
+                "20 rupees"
+              ],
+              "correctAnswer": "100 rupees",
+              "explanation": "ನೂರು (Nūru) = 100, ಐವತ್ತು (Aivattu) = 50, ಇಪ್ಪತ್ತು (Ippattu) = 20."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Fifty rupees'",
+              "targetScript": "Fifty rupees",
+              "transliteration": "Aivattu rūpāyi",
+              "ttsText": "ಐವತ್ತು ರೂಪಾಯಿ",
+              "options": [
+                "ಐವತ್ತು",
+                "ರೂಪಾಯಿ",
+                "ನೂರು",
+                "ಒಂದು"
+              ],
+              "correctAnswer": "ಐವತ್ತು ರೂಪಾಯಿ",
+              "explanation": "ಐವತ್ತು (Aivattu) = 50."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Today, Tomorrow & Telling Time",
+          "description": "Talk about days and ask the time.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the time words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಇವತ್ತು ನಾಳೆ ನಿನ್ನೆ ಈಗ",
+              "options": [
+                {
+                  "left": "ಇವತ್ತು",
+                  "right": "Today"
+                },
+                {
+                  "left": "ನಾಳೆ",
+                  "right": "Tomorrow"
+                },
+                {
+                  "left": "ನಿನ್ನೆ",
+                  "right": "Yesterday"
+                },
+                {
+                  "left": "ಈಗ",
+                  "right": "Now"
+                }
+              ],
+              "correctAnswer": "{\"ಇವತ್ತು\": \"Today\", \"ನಾಳೆ\": \"Tomorrow\", \"ನಿನ್ನೆ\": \"Yesterday\", \"ಈಗ\": \"Now\"}",
+              "explanation": "Very handy for scheduling with friends and colleagues!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ಈಗ ಎಷ್ಟು ಗಂಟೆ?' mean?",
+              "targetScript": "ಈಗ ಎಷ್ಟು ಗಂಟೆ?",
+              "transliteration": "Īga eṣṭu gaṇṭe?",
+              "ttsText": "ಈಗ ಎಷ್ಟು ಗಂಟೆ?",
+              "options": [
+                "What time is it now?",
+                "How old are you?",
+                "Where is the clock?",
+                "When is lunch?"
+              ],
+              "correctAnswer": "What time is it now?",
+              "explanation": "ಈಗ (īga) = now, ಎಷ್ಟು (eṣṭu) = how many, ಗಂಟೆ (gaṇṭe) = hour/o'clock."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'See you tomorrow'",
+              "targetScript": "See you tomorrow",
+              "transliteration": "Nāḷe sigōṇa",
+              "ttsText": "ನಾಳೆ ಸಿಗೋಣ",
+              "options": [
+                "ನಾಳೆ",
+                "ಸಿಗೋಣ",
+                "ನಿನ್ನೆ",
+                "ಇವತ್ತು"
+              ],
+              "correctAnswer": "ನಾಳೆ ಸಿಗೋಣ",
+              "explanation": "ನಾಳೆ (Nāḷe) = tomorrow, ಸಿಗೋಣ (sigōṇa) = let's meet!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Unit 5: Family, People & Respect",
+      "description": "Family terms, pronouns, and talking about home and work.",
+      "colorHex": "#FF9600",
+      "guidebook": {
+        "tip": "In Karnataka, calling an older man ಅಣ್ಣ (Aṇṇa — elder brother) or an older woman ಅಕ್ಕ (Akka — elder sister) is friendly and respectful—even with strangers!",
+        "phrases": [
+          {
+            "script": "ಅಮ್ಮ / ಅಪ್ಪ",
+            "transliteration": "Amma / Appa",
+            "meaning": "Mother / Father"
+          },
+          {
+            "script": "ಅಣ್ಣ / ಅಕ್ಕ",
+            "transliteration": "Aṇṇa / Akka",
+            "meaning": "Elder brother / Elder sister"
+          },
+          {
+            "script": "ತಮ್ಮ / ತಂಗಿ",
+            "transliteration": "Tamma / Taṅgi",
+            "meaning": "Younger brother / Younger sister"
+          },
+          {
+            "script": "ನಾನು / ನಾವು",
+            "transliteration": "Nānu / Nāvu",
+            "meaning": "I / We"
+          },
+          {
+            "script": "ಅವರು / ಇವರು",
+            "transliteration": "Avaru / Ivaru",
+            "meaning": "They or He/She (respectful)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Family Members",
+          "description": "Mother, father, brothers, and sisters.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the family words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಅಮ್ಮ ಅಪ್ಪ ಅಣ್ಣ ಅಕ್ಕ",
+              "options": [
+                {
+                  "left": "ಅಮ್ಮ",
+                  "right": "Mother"
+                },
+                {
+                  "left": "ಅಪ್ಪ",
+                  "right": "Father"
+                },
+                {
+                  "left": "ಅಣ್ಣ",
+                  "right": "Elder brother"
+                },
+                {
+                  "left": "ಅಕ್ಕ",
+                  "right": "Elder sister"
+                }
+              ],
+              "correctAnswer": "{\"ಅಮ್ಮ\": \"Mother\", \"ಅಪ್ಪ\": \"Father\", \"ಅಣ್ಣ\": \"Elder brother\", \"ಅಕ್ಕ\": \"Elder sister\"}",
+              "explanation": "ಅಣ್ಣ and ಅಕ್ಕ are also used respectfully with drivers, shopkeepers, and seniors!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does ತಂಗಿ mean?",
+              "targetScript": "ತಂಗಿ",
+              "transliteration": "Taṅgi",
+              "ttsText": "ತಂಗಿ",
+              "options": [
+                "Younger sister",
+                "Elder sister",
+                "Mother",
+                "Aunt"
+              ],
+              "correctAnswer": "Younger sister",
+              "explanation": "ತಮ್ಮ (Tamma) = younger brother, ತಂಗಿ (Taṅgi) = younger sister."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'My mother'",
+              "targetScript": "My mother",
+              "transliteration": "Nanna amma",
+              "ttsText": "ನನ್ನ ಅಮ್ಮ",
+              "options": [
+                "ನನ್ನ",
+                "ಅಮ್ಮ",
+                "ನಿಮ್ಮ",
+                "ಅಪ್ಪ"
+              ],
+              "correctAnswer": "ನನ್ನ ಅಮ್ಮ",
+              "explanation": "ನನ್ನ (Nanna) = my."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Pronouns & Respectful Speech",
+          "description": "Use ನೀವು (you), ನಾವು (we), and ಅವರು (they/respectful he/she).",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the Kannada pronouns:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾನು ನಾವು ನೀವು ಅವರು",
+              "options": [
+                {
+                  "left": "ನಾನು",
+                  "right": "I"
+                },
+                {
+                  "left": "ನಾವು",
+                  "right": "We"
+                },
+                {
+                  "left": "ನೀವು",
+                  "right": "You (polite)"
+                },
+                {
+                  "left": "ಅವರು",
+                  "right": "They / He / She (polite)"
+                }
+              ],
+              "correctAnswer": "{\"ನಾನು\": \"I\", \"ನಾವು\": \"We\", \"ನೀವು\": \"You (polite)\", \"ಅವರು\": \"They / He / She (polite)\"}",
+              "explanation": "Use ನೀವು with anyone older or unfamiliar; ನೀನು is only for close friends/kids."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Choose the respectful 'you' for a stranger:",
+              "targetScript": "____ ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?",
+              "transliteration": "____ ellinda bandiddīri?",
+              "ttsText": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?",
+              "options": [
+                "ನೀವು",
+                "ನಾನು",
+                "ಅದು",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ನೀವು",
+              "explanation": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ? means 'Where are you from?'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate: 'ಇವರು ನನ್ನ ಗೆಳೆಯ'",
+              "targetScript": "ಇವರು ನನ್ನ ಗೆಳೆಯ",
+              "transliteration": "Ivaru nanna geḷeya",
+              "ttsText": "ಇವರು ನನ್ನ ಗೆಳೆಯ",
+              "options": [
+                "He is my friend",
+                "She is my sister",
+                "That is my house",
+                "We are colleagues"
+              ],
+              "correctAnswer": "He is my friend",
+              "explanation": "ಗೆಳೆಯ (geḷeya) = male friend, ಗೆಳತಿ (geḷati) = female friend."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Home, Work & Languages",
+          "description": "Say where you live, work, and what languages you speak.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I know a little Kannada'",
+              "targetScript": "I know a little Kannada",
+              "transliteration": "Svalpa Kannaḍa barutte",
+              "ttsText": "ಸ್ವಲ್ಪ ಕನ್ನಡ ಬರುತ್ತೆ",
+              "options": [
+                "ಸ್ವಲ್ಪ",
+                "ಕನ್ನಡ",
+                "ಬರುತ್ತೆ",
+                "ಇಲ್ಲ",
+                "ನೀರು"
+              ],
+              "correctAnswer": "ಸ್ವಲ್ಪ ಕನ್ನಡ ಬರುತ್ತೆ",
+              "explanation": "Locals appreciate hearing this phrase!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does ಕೆಲಸ mean?",
+              "targetScript": "ಕೆಲಸ",
+              "transliteration": "Kelasa",
+              "ttsText": "ಕೆಲಸ",
+              "options": [
+                "Work / Job",
+                "Home",
+                "Food",
+                "Road"
+              ],
+              "correctAnswer": "Work / Job",
+              "explanation": "ನನಗೆ ಕೆಲಸ ಇದೆ (Nanage kelasa ide) = I have work."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'My home is in Bengaluru'",
+              "targetScript": "My home is in Bengaluru",
+              "transliteration": "Nanna mane Beṅgaḷūrinallide",
+              "ttsText": "ನನ್ನ ಮನೆ ಬೆಂಗಳೂರಿನಲ್ಲಿದೆ",
+              "options": [
+                "ನನ್ನ",
+                "ಮನೆ",
+                "ಬೆಂಗಳೂರಿನಲ್ಲಿದೆ",
+                "ಕೆಲಸ"
+              ],
+              "correctAnswer": "ನನ್ನ ಮನೆ ಬೆಂಗಳೂರಿನಲ್ಲಿದೆ",
+              "explanation": "-ಅಲ್ಲಿದೆ (-allide) means 'is in'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Unit 6: Food, Darshini & Filter Coffee",
+      "description": "Order South Indian food, filter coffee, and describe tastes.",
+      "colorHex": "#E65100",
+      "guidebook": {
+        "tip": "Two magic Kannada words for dining: ಬೇಕು (bēku — want/need) and ಬೇಡ (bēḍa — don't want). Add ಕೊಡಿ (koḍi — please give) to order anything!",
+        "phrases": [
+          {
+            "script": "ನೀರು ಕೊಡಿ",
+            "transliteration": "Nīru koḍi",
+            "meaning": "Please give water"
+          },
+          {
+            "script": "ಒಂದು ಕಾಫಿ ಕೊಡಿ",
+            "transliteration": "Ondu kāphi koḍi",
+            "meaning": "One coffee, please"
+          },
+          {
+            "script": "ಸಕ್ಕರೆ ಕಡಿಮೆ",
+            "transliteration": "Sakkare kaḍime",
+            "meaning": "Less sugar"
+          },
+          {
+            "script": "ಊಟ ಆಯ್ತಾ?",
+            "transliteration": "Ūṭa āytā?",
+            "meaning": "Have you eaten?"
+          },
+          {
+            "script": "ತುಂಬಾ ರುಚಿಯಾಗಿದೆ",
+            "transliteration": "Tumbā ruciyāgide",
+            "meaning": "It is very tasty!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Food & Drink Essentials",
+          "description": "Water, milk, rice, dosa, coffee, and tea.",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the food & drink words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನೀರು ಹಾಲು ಅನ್ನ ಊಟ",
+              "options": [
+                {
+                  "left": "ನೀರು",
+                  "right": "Water"
+                },
+                {
+                  "left": "ಹಾಲು",
+                  "right": "Milk"
+                },
+                {
+                  "left": "ಅನ್ನ",
+                  "right": "Cooked rice"
+                },
+                {
+                  "left": "ಊಟ",
+                  "right": "Meal"
+                }
+              ],
+              "correctAnswer": "{\"ನೀರು\": \"Water\", \"ಹಾಲು\": \"Milk\", \"ಅನ್ನ\": \"Cooked rice\", \"ಊಟ\": \"Meal\"}",
+              "explanation": "ಊಟ (ūṭa) refers to a full meal (lunch or dinner)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "A friend warmly asks: 'ಊಟ ಆಯ್ತಾ?'",
+              "targetScript": "ಊಟ ಆಯ್ತಾ?",
+              "transliteration": "Ūṭa āytā?",
+              "ttsText": "ಊಟ ಆಯ್ತಾ?",
+              "options": [
+                "Have you eaten?",
+                "Where is the restaurant?",
+                "Is it spicy?",
+                "Want coffee?"
+              ],
+              "correctAnswer": "Have you eaten?",
+              "explanation": "You can reply 'ಆಯ್ತು' (Āytu — Yes, I have) or 'ಇನ್ನೂ ಇಲ್ಲ' (Innū illa — Not yet)."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Politely ask for water:",
+              "targetScript": "ನೀರು ____",
+              "transliteration": "Nīru ____",
+              "ttsText": "ನೀರು ಕೊಡಿ",
+              "options": [
+                "ಕೊಡಿ",
+                "ಬೇಡ",
+                "ಇಲ್ಲ",
+                "ಏನು"
+              ],
+              "correctAnswer": "ಕೊಡಿ",
+              "explanation": "ಕೊಡಿ (koḍi) = please give."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Ordering at a Darshini",
+          "description": "Use ಬೇಕು (want), ಬೇಡ (don't want), and less sugar/spice.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "WORD_BANK",
+              "promptText": "Order 'One coffee, please':",
+              "targetScript": "One coffee, please",
+              "transliteration": "Ondu kāphi koḍi",
+              "ttsText": "ಒಂದು ಕಾಫಿ ಕೊಡಿ",
+              "options": [
+                "ಒಂದು",
+                "ಕಾಫಿ",
+                "ಕೊಡಿ",
+                "ಎರಡು",
+                "ನೀರು"
+              ],
+              "correctAnswer": "ಒಂದು ಕಾಫಿ ಕೊಡಿ",
+              "explanation": "ಒಂದು (ondu) = one, ಕಾಫಿ (kāphi) = coffee, ಕೊಡಿ (koḍi) = please give."
+            },
+            {
+              "orderIndex": 2,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the ordering words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಬೇಕು ಬೇಡ ಬಿಸಿ ತಣ್ಣಗೆ",
+              "options": [
+                {
+                  "left": "ಬೇಕು",
+                  "right": "Want / Need"
+                },
+                {
+                  "left": "ಬೇಡ",
+                  "right": "Don't want"
+                },
+                {
+                  "left": "ಬಿಸಿ",
+                  "right": "Hot"
+                },
+                {
+                  "left": "ತಣ್ಣಗೆ",
+                  "right": "Cold"
+                }
+              ],
+              "correctAnswer": "{\"ಬೇಕು\": \"Want / Need\", \"ಬೇಡ\": \"Don't want\", \"ಬಿಸಿ\": \"Hot\", \"ತಣ್ಣಗೆ\": \"Cold\"}",
+              "explanation": "ಸಕ್ಕರೆ ಬೇಡ (Sakkare bēḍa) = No sugar!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Less sugar'",
+              "targetScript": "Less sugar",
+              "transliteration": "Sakkare kaḍime",
+              "ttsText": "ಸಕ್ಕರೆ ಕಡಿಮೆ",
+              "options": [
+                "ಸಕ್ಕರೆ",
+                "ಕಡಿಮೆ",
+                "ಜಾಸ್ತಿ",
+                "ನೀರು"
+              ],
+              "correctAnswer": "ಸಕ್ಕರೆ ಕಡಿಮೆ",
+              "explanation": "ಸಕ್ಕರೆ (sakkare) = sugar, ಕಡಿಮೆ (kaḍime) = less, ಜಾಸ್ತಿ (jāsti) = more."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Tastes & Compliments",
+          "description": "Compliment tasty food and ask for the bill.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the taste words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ರುಚಿ ಖಾರ ಸಿಹಿ ಉಪ್ಪು",
+              "options": [
+                {
+                  "left": "ರುಚಿ",
+                  "right": "Tasty"
+                },
+                {
+                  "left": "ಖಾರ",
+                  "right": "Spicy"
+                },
+                {
+                  "left": "ಸಿಹಿ",
+                  "right": "Sweet"
+                },
+                {
+                  "left": "ಉಪ್ಪು",
+                  "right": "Salt"
+                }
+              ],
+              "correctAnswer": "{\"ರುಚಿ\": \"Tasty\", \"ಖಾರ\": \"Spicy\", \"ಸಿಹಿ\": \"Sweet\", \"ಉಪ್ಪು\": \"Salt\"}",
+              "explanation": "ಖಾರ ಕಡಿಮೆ (Khāra kaḍime) = less spicy!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ತುಂಬಾ ರುಚಿಯಾಗಿದೆ' mean?",
+              "targetScript": "ತುಂಬಾ ರುಚಿಯಾಗಿದೆ",
+              "transliteration": "Tumbā ruciyāgide",
+              "ttsText": "ತುಂಬಾ ರುಚಿಯಾಗಿದೆ",
+              "options": [
+                "It is very tasty!",
+                "It is too salty",
+                "Bring water",
+                "No more please"
+              ],
+              "correctAnswer": "It is very tasty!",
+              "explanation": "Hosts and cooks love hearing ತುಂಬಾ ರುಚಿಯಾಗಿದೆ!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Please give the bill'",
+              "targetScript": "Please give the bill",
+              "transliteration": "Bil koḍi",
+              "ttsText": "ಬಿಲ್ ಕೊಡಿ",
+              "options": [
+                "ಬಿಲ್",
+                "ಕೊಡಿ",
+                "ಬೇಕು",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ಬಿಲ್ ಕೊಡಿ",
+              "explanation": "Simple, natural, and used everywhere in Karnataka."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Unit 7: Getting Around Bengaluru",
+      "description": "Autos, metro, directions, and navigating the city confidently.",
+      "colorHex": "#009688",
+      "guidebook": {
+        "tip": "Add -ಕ್ಕೆ (-kke) for direction: ಬಲಕ್ಕೆ (to the right), ಎಡಕ್ಕೆ (to the left). And 'ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ' (Illi nillisi) means 'Stop here'!",
+        "phrases": [
+          {
+            "script": "ಬಲಕ್ಕೆ / ಎಡಕ್ಕೆ",
+            "transliteration": "Balakke / Eḍakke",
+            "meaning": "To the right / To the left"
+          },
+          {
+            "script": "ನೇರವಾಗಿ ಹೋಗಿ",
+            "transliteration": "Nēravāgi hōgi",
+            "meaning": "Go straight"
+          },
+          {
+            "script": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+            "transliteration": "Illi nillisi",
+            "meaning": "Stop here"
+          },
+          {
+            "script": "ಹತ್ತಿರ / ದೂರ",
+            "transliteration": "Hattira / Dūra",
+            "meaning": "Near / Far"
+          },
+          {
+            "script": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+            "transliteration": "Meṭrō nildāṇa ellide?",
+            "meaning": "Where is the metro station?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Directions & Places",
+          "description": "Left, right, straight, near, and far.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the direction words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಬಲಕ್ಕೆ ಎಡಕ್ಕೆ ಹತ್ತಿರ ದೂರ",
+              "options": [
+                {
+                  "left": "ಬಲಕ್ಕೆ",
+                  "right": "To the right"
+                },
+                {
+                  "left": "ಎಡಕ್ಕೆ",
+                  "right": "To the left"
+                },
+                {
+                  "left": "ಹತ್ತಿರ",
+                  "right": "Near"
+                },
+                {
+                  "left": "ದೂರ",
+                  "right": "Far"
+                }
+              ],
+              "correctAnswer": "{\"ಬಲಕ್ಕೆ\": \"To the right\", \"ಎಡಕ್ಕೆ\": \"To the left\", \"ಹತ್ತಿರ\": \"Near\", \"ದೂರ\": \"Far\"}",
+              "explanation": "ಮುಂದೆ (munde) = ahead, ಹಿಂದೆ (hinde) = behind."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Tell the driver 'Go straight':",
+              "targetScript": "____ ಹೋಗಿ",
+              "transliteration": "____ hōgi",
+              "ttsText": "ನೇರವಾಗಿ ಹೋಗಿ",
+              "options": [
+                "ನೇರವಾಗಿ",
+                "ಇಲ್ಲ",
+                "ನೀರು",
+                "ಊಟ"
+              ],
+              "correctAnswer": "ನೇರವಾಗಿ",
+              "explanation": "ನೇರವಾಗಿ (nēravāgi) = straight, ಹೋಗಿ (hōgi) = please go."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Stop here'",
+              "targetScript": "Stop here",
+              "transliteration": "Illi nillisi",
+              "ttsText": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+              "options": [
+                "ಇಲ್ಲಿ",
+                "ನಿಲ್ಲಿಸಿ",
+                "ಅಲ್ಲಿ",
+                "ಹೋಗಿ"
+              ],
+              "correctAnswer": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+              "explanation": "ಇಲ್ಲಿ (illi) = here, ಅಲ್ಲಿ (alli) = there, ನಿಲ್ಲಿಸಿ (nillisi) = please stop."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Talking to Auto & Cab Drivers",
+          "description": "Ask if they'll go to a place and check distance.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What are you asking the driver?",
+              "targetScript": "ಇಂದಿರಾನಗರ ಬರ್ತೀರಾ?",
+              "transliteration": "Indirānagara bartīrā?",
+              "ttsText": "ಇಂದಿರಾನಗರ ಬರ್ತೀರಾ?",
+              "options": [
+                "Will you come to Indiranagar?",
+                "Is Indiranagar far?",
+                "Where is the metro?",
+                "How much is the fare?"
+              ],
+              "correctAnswer": "Will you come to Indiranagar?",
+              "explanation": "ಬರ್ತೀರಾ? (bartīrā?) = Will you come? Works with any destination name!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?' mean?",
+              "targetScript": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+              "transliteration": "Meṭrō nildāṇa ellide?",
+              "ttsText": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+              "options": [
+                "Where is the metro station?",
+                "When does the metro arrive?",
+                "Buy a metro ticket",
+                "Turn left at the metro"
+              ],
+              "correctAnswer": "Where is the metro station?",
+              "explanation": "ಎಲ್ಲಿದೆ? (ellide?) = Where is it?"
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Ask 'How far is it?':",
+              "targetScript": "ಎಷ್ಟು ____?",
+              "transliteration": "Eṣṭu ____?",
+              "ttsText": "ಎಷ್ಟು ದೂರ?",
+              "options": [
+                "ದೂರ",
+                "ಹೌದು",
+                "ಬಿಸಿ",
+                "ಸಿಹಿ"
+              ],
+              "correctAnswer": "ದೂರ",
+              "explanation": "ಎಷ್ಟು ದೂರ? (Eṣṭu dūra?) = How far?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Unit 8: Everyday Action Verbs",
+      "description": "Use core verbs, polite requests, and present continuous tense.",
+      "colorHex": "#3F51B5",
+      "guidebook": {
+        "tip": "Kannada sentence order is Subject–Object–Verb (SOV): 'I Kannada learning am' → ನಾನು ಕನ್ನಡ ಕಲಿತಾ ಇದ್ದೀನಿ (Nānu Kannaḍa kalitā iddīni)!",
+        "phrases": [
+          {
+            "script": "ಬನ್ನಿ / ಹೋಗಿ",
+            "transliteration": "Banni / Hōgi",
+            "meaning": "Please come / Please go"
+          },
+          {
+            "script": "ಕೂತ್ಕೊಳ್ಳಿ",
+            "transliteration": "Kūtkōḷḷi",
+            "meaning": "Please sit down"
+          },
+          {
+            "script": "ಹೇಳಿ / ಕೇಳಿ",
+            "transliteration": "Hēḷi / Kēḷi",
+            "meaning": "Please tell / Please listen or ask"
+          },
+          {
+            "script": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+            "transliteration": "Svalpa nidhānavāgi hēḷi",
+            "meaning": "Please speak a little slowly"
+          },
+          {
+            "script": "ನಾನು ಕನ್ನಡ ಕಲಿತಾ ಇದ್ದೀನಿ",
+            "transliteration": "Nānu Kannaḍa kalitā iddīni",
+            "meaning": "I am learning Kannada"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Polite Everyday Requests",
+          "description": "Come, go, sit, speak, and ask politely.",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the polite requests:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಬನ್ನಿ ಕೂತ್ಕೊಳ್ಳಿ ಹೇಳಿ ನೋಡಿ",
+              "options": [
+                {
+                  "left": "ಬನ್ನಿ",
+                  "right": "Please come"
+                },
+                {
+                  "left": "ಕೂತ್ಕೊಳ್ಳಿ",
+                  "right": "Please sit"
+                },
+                {
+                  "left": "ಹೇಳಿ",
+                  "right": "Please tell"
+                },
+                {
+                  "left": "ನೋಡಿ",
+                  "right": "Please look"
+                }
+              ],
+              "correctAnswer": "{\"ಬನ್ನಿ\": \"Please come\", \"ಕೂತ್ಕೊಳ್ಳಿ\": \"Please sit\", \"ಹೇಳಿ\": \"Please tell\", \"ನೋಡಿ\": \"Please look\"}",
+              "explanation": "Ending verbs with -ಇ (-i) makes them polite and respectful!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "When someone speaks too fast, say:",
+              "targetScript": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+              "transliteration": "Svalpa nidhānavāgi hēḷi",
+              "ttsText": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+              "options": [
+                "Please speak a little slowly",
+                "Speak louder",
+                "I don't know",
+                "Write it down"
+              ],
+              "correctAnswer": "Please speak a little slowly",
+              "explanation": "ನಿಧಾನವಾಗಿ (nidhānavāgi) = slowly, ಹೇಳಿ (hēḷi) = please say/speak."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Please come inside'",
+              "targetScript": "Please come inside",
+              "transliteration": "Oḷage banni",
+              "ttsText": "ಒಳಗೆ ಬನ್ನಿ",
+              "options": [
+                "ಒಳಗೆ",
+                "ಬನ್ನಿ",
+                "ಹೊರಗೆ",
+                "ಹೋಗಿ"
+              ],
+              "correctAnswer": "ಒಳಗೆ ಬನ್ನಿ",
+              "explanation": "ಒಳಗೆ (oḷage) = inside, ಹೊರಗೆ (horage) = outside."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Present Tense ('I am doing...')",
+          "description": "Talk about what you are doing right now.",
+          "xpReward": 35,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I am learning Kannada'",
+              "targetScript": "I am learning Kannada",
+              "transliteration": "Nānu Kannaḍa kalitā iddīni",
+              "ttsText": "ನಾನು ಕನ್ನಡ ಕಲಿತಾ ಇದ್ದೀನಿ",
+              "options": [
+                "ನಾನು",
+                "ಕನ್ನಡ",
+                "ಕಲಿತಾ",
+                "ಇದ್ದೀನಿ",
+                "ಹೋಗಿ"
+              ],
+              "correctAnswer": "ನಾನು ಕನ್ನಡ ಕಲಿತಾ ಇದ್ದೀನಿ",
+              "explanation": "Verb stem + ತಾ ಇದ್ದೀನಿ (-tā iddīni) = 'am doing' (spoken Kannada)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ನಾನು ಮನೆಗೆ ಹೋಗ್ತಾ ಇದ್ದೀನಿ' mean?",
+              "targetScript": "ನಾನು ಮನೆಗೆ ಹೋಗ್ತಾ ಇದ್ದೀನಿ",
+              "transliteration": "Nānu manege hōgtā iddīni",
+              "ttsText": "ನಾನು ಮನೆಗೆ ಹೋಗ್ತಾ ಇದ್ದೀನಿ",
+              "options": [
+                "I am going home",
+                "I am at home",
+                "Come to my home",
+                "I ate at home"
+              ],
+              "correctAnswer": "I am going home",
+              "explanation": "ಮನೆಗೆ (manege) = to home, ಹೋಗ್ತಾ ಇದ್ದೀನಿ (hōgtā iddīni) = am going."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete 'I am eating a meal':",
+              "targetScript": "ನಾನು ಊಟ ____ ಇದ್ದೀನಿ",
+              "transliteration": "Nānu ūṭa ____ iddīni",
+              "ttsText": "ನಾನು ಊಟ ಮಾಡ್ತಾ ಇದ್ದೀನಿ",
+              "options": [
+                "ಮಾಡ್ತಾ",
+                "ಬನ್ನಿ",
+                "ಇಲ್ಲ",
+                "ಕೊಡಿ"
+              ],
+              "correctAnswer": "ಮಾಡ್ತಾ",
+              "explanation": "ಊಟ ಮಾಡ್ತಾ ಇದ್ದೀನಿ (ūṭa māḍtā iddīni) = I am having my meal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Unit 9: Past, Future & Negatives",
+      "description": "Talk about yesterday, tomorrow, and say 'I don't know' or 'can't'.",
+      "colorHex": "#795548",
+      "guidebook": {
+        "tip": "Negatives in spoken Kannada are super practical: ಗೊತ್ತಿಲ್ಲ (gottilla — don't know), ಆಗಲ್ಲ (āgalla — won't happen / can't), ಬರಲ್ಲ (baralla — won't come).",
+        "phrases": [
+          {
+            "script": "ನಾನು ಹೋದೆ / ಬಂದೆ",
+            "transliteration": "Nānu hōde / bande",
+            "meaning": "I went / I came"
+          },
+          {
+            "script": "ನಾನು ನಾಳೆ ಬರ್ತೀನಿ",
+            "transliteration": "Nānu nāḷe bartīni",
+            "meaning": "I will come tomorrow"
+          },
+          {
+            "script": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+            "transliteration": "Nanage gottilla",
+            "meaning": "I don't know"
+          },
+          {
+            "script": "ನನಗೆ ಗೊತ್ತು",
+            "transliteration": "Nanage gottu",
+            "meaning": "I know"
+          },
+          {
+            "script": "ಪರವಾಗಿಲ್ಲ",
+            "transliteration": "Paravāgilla",
+            "meaning": "No problem / It's okay"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Past & Future Actions",
+          "description": "Say what you did yesterday and will do tomorrow.",
+          "xpReward": 35,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the past tense verbs:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಹೋದೆ ಬಂದೆ ನೋಡಿದೆ ಮಾಡಿದೆ",
+              "options": [
+                {
+                  "left": "ಹೋದೆ",
+                  "right": "I went"
+                },
+                {
+                  "left": "ಬಂದೆ",
+                  "right": "I came"
+                },
+                {
+                  "left": "ನೋಡಿದೆ",
+                  "right": "I saw"
+                },
+                {
+                  "left": "ಮಾಡಿದೆ",
+                  "right": "I did"
+                }
+              ],
+              "correctAnswer": "{\"ಹೋದೆ\": \"I went\", \"ಬಂದೆ\": \"I came\", \"ನೋಡಿದೆ\": \"I saw\", \"ಮಾಡಿದೆ\": \"I did\"}",
+              "explanation": "For 'I' (ನಾನು), past tense verbs typically end in -ಎ (-e)!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I will come tomorrow'",
+              "targetScript": "I will come tomorrow",
+              "transliteration": "Nānu nāḷe bartīni",
+              "ttsText": "ನಾನು ನಾಳೆ ಬರ್ತೀನಿ",
+              "options": [
+                "ನಾನು",
+                "ನಾಳೆ",
+                "ಬರ್ತೀನಿ",
+                "ನಿನ್ನೆ",
+                "ಹೋದೆ"
+              ],
+              "correctAnswer": "ನಾನು ನಾಳೆ ಬರ್ತೀನಿ",
+              "explanation": "ಬರ್ತೀನಿ (bartīni) = I will come."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate: 'ನಿನ್ನೆ ಸಿನಿಮಾ ನೋಡಿದೆ'",
+              "targetScript": "ನಿನ್ನೆ ಸಿನಿಮಾ ನೋಡಿದೆ",
+              "transliteration": "Ninne sinimā nōḍide",
+              "ttsText": "ನಿನ್ನೆ ಸಿನಿಮಾ ನೋಡಿದೆ",
+              "options": [
+                "I watched a movie yesterday",
+                "Let's watch a movie tomorrow",
+                "I like movies",
+                "Where is the theatre?"
+              ],
+              "correctAnswer": "I watched a movie yesterday",
+              "explanation": "ನಿನ್ನೆ (ninne) = yesterday, ನೋಡಿದೆ (nōḍide) = saw/watched."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Useful Negatives & Reassurances",
+          "description": "Say 'I don't know', 'No problem', and 'Not possible'.",
+          "xpReward": 35,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match these essential spoken phrases:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಗೊತ್ತಿಲ್ಲ ಗೊತ್ತು ಪರವಾಗಿಲ್ಲ ಆಗಲ್ಲ",
+              "options": [
+                {
+                  "left": "ಗೊತ್ತಿಲ್ಲ",
+                  "right": "Don't know"
+                },
+                {
+                  "left": "ಗೊತ್ತು",
+                  "right": "Know"
+                },
+                {
+                  "left": "ಪರವಾಗಿಲ್ಲ",
+                  "right": "No problem"
+                },
+                {
+                  "left": "ಆಗಲ್ಲ",
+                  "right": "Not possible / Can't"
+                }
+              ],
+              "correctAnswer": "{\"ಗೊತ್ತಿಲ್ಲ\": \"Don't know\", \"ಗೊತ್ತು\": \"Know\", \"ಪರವಾಗಿಲ್ಲ\": \"No problem\", \"ಆಗಲ್ಲ\": \"Not possible / Can't\"}",
+              "explanation": "ಪರವಾಗಿಲ್ಲ (Paravāgilla — No worries!) is one of the friendliest replies in Kannada."
+            },
+            {
+              "orderIndex": 2,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I don't know'",
+              "targetScript": "I don't know",
+              "transliteration": "Nanage gottilla",
+              "ttsText": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+              "options": [
+                "ನನಗೆ",
+                "ಗೊತ್ತಿಲ್ಲ",
+                "ಗೊತ್ತು",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+              "explanation": "ನನಗೆ (nanage) = to me, ಗೊತ್ತಿಲ್ಲ (gottilla) = is not known."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Someone apologizes ('ಕ್ಷಮಿಸಿ'). You reply 'No problem':",
+              "targetScript": "____!",
+              "transliteration": "____!",
+              "ttsText": "ಪರವಾಗಿಲ್ಲ",
+              "options": [
+                "ಪರವಾಗಿಲ್ಲ",
+                "ಗೊತ್ತಿಲ್ಲ",
+                "ಬೇಡ",
+                "ಆಗಲ್ಲ"
+              ],
+              "correctAnswer": "ಪರವಾಗಿಲ್ಲ",
+              "explanation": "ಪರವಾಗಿಲ್ಲ (Paravāgilla) = No problem / It's totally fine!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Unit 10: Shopping, Weather & Everyday Fluency",
+      "description": "Bargain politely, talk about Bengaluru rain, and handle emergencies.",
+      "colorHex": "#D81B60",
+      "guidebook": {
+        "tip": "You've reached everyday conversational fluency! Use 'ನನಗೆ ___ ಇಷ್ಟ' (Nanage ___ iṣṭa) to say 'I like ___' about food, places, or Kannada itself.",
+        "phrases": [
+          {
+            "script": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ",
+            "transliteration": "Svalpa kaḍime māḍi",
+            "meaning": "Please reduce the price a little"
+          },
+          {
+            "script": "ಚಿಲ್ಲರೆ ಇದೆಯಾ?",
+            "transliteration": "Cillare ideyā?",
+            "meaning": "Do you have change?"
+          },
+          {
+            "script": "ಮಳೆ ಬರ್ತಾ ಇದೆ",
+            "transliteration": "Maḷe bartā ide",
+            "meaning": "It is raining"
+          },
+          {
+            "script": "ಸಹಾಯ ಮಾಡಿ",
+            "transliteration": "Sahāya māḍi",
+            "meaning": "Please help"
+          },
+          {
+            "script": "ನನಗೆ ಕನ್ನಡ ಇಷ್ಟ",
+            "transliteration": "Nanage Kannaḍa iṣṭa",
+            "meaning": "I like Kannada!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Shopping & Bargaining",
+          "description": "Ask for change, other options, and polite discounts.",
+          "xpReward": 35,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Please reduce it a little'",
+              "targetScript": "Please reduce it a little",
+              "transliteration": "Svalpa kaḍime māḍi",
+              "ttsText": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ",
+              "options": [
+                "ಸ್ವಲ್ಪ",
+                "ಕಡಿಮೆ",
+                "ಮಾಡಿ",
+                "ಜಾಸ್ತಿ",
+                "ಕೊಡಿ"
+              ],
+              "correctAnswer": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ",
+              "explanation": "Works politely at markets and street shops!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ಚಿಲ್ಲರೆ ಇದೆಯಾ?' ask?",
+              "targetScript": "ಚಿಲ್ಲರೆ ಇದೆಯಾ?",
+              "transliteration": "Cillare ideyā?",
+              "ttsText": "ಚಿಲ್ಲರೆ ಇದೆಯಾ?",
+              "options": [
+                "Do you have change?",
+                "Is it fresh?",
+                "Can I pay by card?",
+                "Is the shop open?"
+              ],
+              "correctAnswer": "Do you have change?",
+              "explanation": "ಚಿಲ್ಲರೆ (cillare) = loose change, ಇದೆಯಾ? (ideyā?) = is there / do you have?"
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Ask the shopkeeper 'Show another one':",
+              "targetScript": "ಬೇರೆ ____",
+              "transliteration": "Bēre ____",
+              "ttsText": "ಬೇರೆ ತೋರಿಸಿ",
+              "options": [
+                "ತೋರಿಸಿ",
+                "ಕೊಡಿ",
+                "ನಿಲ್ಲಿಸಿ",
+                "ಹೋಗಿ"
+              ],
+              "correctAnswer": "ತೋರಿಸಿ",
+              "explanation": "ಬೇರೆ (bēre) = different/another, ತೋರಿಸಿ (tōrisi) = please show."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Weather, Feelings & Help",
+          "description": "Talk about rain, heat, happiness, and ask for help.",
+          "xpReward": 40,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the weather & feelings words:",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಮಳೆ ಬಿಸಿಲು ಚಳಿ ಖುಷಿ",
+              "options": [
+                {
+                  "left": "ಮಳೆ",
+                  "right": "Rain"
+                },
+                {
+                  "left": "ಬಿಸಿಲು",
+                  "right": "Sunshine / Heat"
+                },
+                {
+                  "left": "ಚಳಿ",
+                  "right": "Cold"
+                },
+                {
+                  "left": "ಖುಷಿ",
+                  "right": "Happiness"
+                }
+              ],
+              "correctAnswer": "{\"ಮಳೆ\": \"Rain\", \"ಬಿಸಿಲು\": \"Sunshine / Heat\", \"ಚಳಿ\": \"Cold\", \"ಖುಷಿ\": \"Happiness\"}",
+              "explanation": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮಳೆ ಬರ್ತಾ ಇದೆ = It is raining in Bengaluru!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ಸಹಾಯ ಮಾಡಿ' mean?",
+              "targetScript": "ಸಹಾಯ ಮಾಡಿ",
+              "transliteration": "Sahāya māḍi",
+              "ttsText": "ಸಹಾಯ ಮಾಡಿ",
+              "options": [
+                "Please help",
+                "Thank you",
+                "Go straight",
+                "No problem"
+              ],
+              "correctAnswer": "Please help",
+              "explanation": "ಸಹಾಯ (sahāya) = help, ಮಾಡಿ (māḍi) = please do."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I like Kannada!'",
+              "targetScript": "I like Kannada!",
+              "transliteration": "Nanage Kannaḍa iṣṭa",
+              "ttsText": "ನನಗೆ ಕನ್ನಡ ಇಷ್ಟ",
+              "options": [
+                "ನನಗೆ",
+                "ಕನ್ನಡ",
+                "ಇಷ್ಟ",
+                "ಬೇಡ",
+                "ಇಲ್ಲ"
+              ],
+              "correctAnswer": "ನನಗೆ ಕನ್ನಡ ಇಷ್ಟ",
+              "explanation": "ಅಭಿನಂದನೆಗಳು (Abhinandanegaḷu — Congratulations)! You completed the full core Kannada course!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Unit 11: Natural Spoken Contractions",
+      "description": "Speak like a local with everyday Bengaluru Kannada contractions",
+      "colorHex": "#7C3AED",
+      "guidebook": {
+        "tip": "In everyday spoken Kannada, textbook '-uttēne' shortens to '-tīni' (I do/will do) and '-uvudilla' shortens to '-alla' (won't/don't).",
+        "phrases": [
+          {
+            "script": "ಮಾಡ್ತೀನಿ",
+            "transliteration": "Māḍtīni",
+            "meaning": "I am doing / I will do"
+          },
+          {
+            "script": "ಹೋಗ್ತೀನಿ",
+            "transliteration": "Hōgtīni",
+            "meaning": "I am going / I will go"
+          },
+          {
+            "script": "ಬರಲ್ಲ",
+            "transliteration": "Baralla",
+            "meaning": "Won't come / doesn't come"
+          },
+          {
+            "script": "ಆಯ್ತು",
+            "transliteration": "Āytu",
+            "meaning": "Done / okay / happened"
+          },
+          {
+            "script": "ಪರವಾಗಿಲ್ಲ",
+            "transliteration": "Paravāgilla",
+            "meaning": "No problem / it's okay"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Spoken Present (-tīni)",
+          "description": "Use natural '-tīni' contractions for daily actions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this spoken Kannada phrase mean?",
+              "targetScript": "ನಾನು ಈಗ ಬರ್ತೀನಿ",
+              "transliteration": "Nānu īga bartīni",
+              "ttsText": "ನಾನು ಈಗ ಬರ್ತೀನಿ",
+              "options": [
+                "I am coming now",
+                "I went yesterday",
+                "I don't know",
+                "Please wait here"
+              ],
+              "correctAnswer": "I am coming now",
+              "explanation": "'Bartīni' is the natural spoken form of 'baruttēne' (I am coming / will come)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I will do it' in natural spoken Kannada?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಮಾಡ್ತೀನಿ",
+              "options": [
+                "ಮಾಡ್ತೀನಿ (Māḍtīni)",
+                "ಹೋಗ್ತೀನಿ (Hōgtīni)",
+                "ತಿಂತೀನಿ (Tintīni)",
+                "ಕೊಡ್ತೀನಿ (Koḍtīni)"
+              ],
+              "correctAnswer": "ಮಾಡ್ತೀನಿ (Māḍtīni)",
+              "explanation": "'Māḍtīni' is used constantly in daily speech for both 'I am doing' and 'I will do'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I am going home'",
+              "targetScript": "ನಾನು ಮನೆಗೆ ___",
+              "transliteration": "Nānu manege ___",
+              "ttsText": "ನಾನು ಮನೆಗೆ ಹೋಗ್ತೀನಿ",
+              "options": [
+                "ಹೋಗ್ತೀನಿ",
+                "ತಿಂತೀನಿ",
+                "ಕೊಡ್ತೀನಿ",
+                "ಬರಲ್ಲ"
+              ],
+              "correctAnswer": "ಹೋಗ್ತೀನಿ",
+              "explanation": "'Manege hōgtīni' = I am going home."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the spoken verb contractions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಮಾಡ್ತೀನಿ",
+                  "right": "I will do"
+                },
+                {
+                  "left": "ಹೋಗ್ತೀನಿ",
+                  "right": "I will go"
+                },
+                {
+                  "left": "ಬರ್ತೀನಿ",
+                  "right": "I will come"
+                },
+                {
+                  "left": "ತಿಂತೀನಿ",
+                  "right": "I will eat"
+                }
+              ],
+              "correctAnswer": "{\"ಮಾಡ್ತೀನಿ\": \"I will do\", \"ಹೋಗ್ತೀನಿ\": \"I will go\", \"ಬರ್ತೀನಿ\": \"I will come\", \"ತಿಂತೀನಿ\": \"I will eat\"}",
+              "explanation": "Add '-tīni' to verb stems for natural first-person spoken Kannada."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Fast Negatives (-alla)",
+          "description": "Say 'won't / doesn't' the way locals actually speak",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this spoken sentence:",
+              "targetScript": "ಅವರು ಇವತ್ತು ಬರಲ್ಲ",
+              "transliteration": "Avaru ivattu baralla",
+              "ttsText": "ಅವರು ಇವತ್ತು ಬರಲ್ಲ",
+              "options": [
+                "They won't come today",
+                "They came yesterday",
+                "They are here now",
+                "They will come tomorrow"
+              ],
+              "correctAnswer": "They won't come today",
+              "explanation": "'Baralla' is the spoken contraction of 'baruvudilla' (won't come)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'That won't work / It's not possible'",
+              "targetScript": "ಅದು ___",
+              "transliteration": "Adu ___",
+              "ttsText": "ಅದು ಆಗಲ್ಲ",
+              "options": [
+                "ಆಗಲ್ಲ",
+                "ಆಯ್ತು",
+                "ಬರ್ತೀನಿ",
+                "ಸರಿ"
+              ],
+              "correctAnswer": "ಆಗಲ್ಲ",
+              "explanation": "'Āgalla' means 'cannot happen / won't work / not possible'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I won't go today'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾನು ಇವತ್ತು ಹೋಗಲ್ಲ",
+              "options": [
+                "ನಾನು",
+                "ಇವತ್ತು",
+                "ಹೋಗಲ್ಲ",
+                "ಬರ್ತೀನಿ"
+              ],
+              "correctAnswer": "ನಾನು ಇವತ್ತು ಹೋಗಲ್ಲ",
+              "explanation": "'Nānu ivattu hōgalla' = I won't go today."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the fast negatives",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಬರಲ್ಲ",
+                  "right": "Won't come"
+                },
+                {
+                  "left": "ಹೋಗಲ್ಲ",
+                  "right": "Won't go"
+                },
+                {
+                  "left": "ಮಾಡಲ್ಲ",
+                  "right": "Won't do"
+                },
+                {
+                  "left": "ಆಗಲ್ಲ",
+                  "right": "Not possible"
+                }
+              ],
+              "correctAnswer": "{\"ಬರಲ್ಲ\": \"Won't come\", \"ಹೋಗಲ್ಲ\": \"Won't go\", \"ಮಾಡಲ್ಲ\": \"Won't do\", \"ಆಗಲ್ಲ\": \"Not possible\"}",
+              "explanation": "The '-alla' ending works for every subject (I, you, he, she, they) in spoken Kannada!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Natural Everyday Replies",
+          "description": "Respond smoothly with āytu, paravāgilla, and sari biḍi",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "Someone apologizes for being 5 minutes late. What's the friendliest reply?",
+              "targetScript": "ಪರವಾಗಿಲ್ಲ",
+              "transliteration": "Paravāgilla",
+              "ttsText": "ಪರವಾಗಿಲ್ಲ",
+              "options": [
+                "No problem, it's okay",
+                "I am angry",
+                "Where is the bus?",
+                "How much is this?"
+              ],
+              "correctAnswer": "No problem, it's okay",
+              "explanation": "'Paravāgilla' is the go-to Kannada phrase for 'No worries / It's fine'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಆಯ್ತು, ಸರಿ' mean?",
+              "targetScript": "ಆಯ್ತು, ಸರಿ",
+              "transliteration": "Āytu, sari",
+              "ttsText": "ಆಯ್ತು, ಸರಿ",
+              "options": [
+                "Done, okay / Alright",
+                "Wait a minute",
+                "Not yet",
+                "Tell me again"
+              ],
+              "correctAnswer": "Done, okay / Alright",
+              "explanation": "'Āytu' (done/happened) + 'sari' (okay) is heard in almost every conversation."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Okay, leave it / never mind' politely?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಸರಿ ಬಿಡಿ",
+              "options": [
+                "ಸರಿ ಬಿಡಿ (Sari biḍi)",
+                "ಬೇಗ ಬನ್ನಿ (Bēga banni)",
+                "ನನಗೆ ಗೊತ್ತು (Nanage gottu)",
+                "ಇಲ್ಲಿ ನೋಡಿ (Illi nōḍi)"
+              ],
+              "correctAnswer": "ಸರಿ ಬಿಡಿ (Sari biḍi)",
+              "explanation": "'Biḍi' is the respectful form of 'leave it' — very common for 'never mind / no worries'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Really? Is it true?'",
+              "targetScript": "___ ನಾ?",
+              "transliteration": "___ nā?",
+              "ttsText": "ನಿಜನಾ?",
+              "options": [
+                "ನಿಜ",
+                "ಬರಲ್ಲ",
+                "ಮನೆ",
+                "ನೀರು"
+              ],
+              "correctAnswer": "ನಿಜ",
+              "explanation": "'Nija nā?' (or 'Nija vā?') means 'Really? / Is that true?'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Unit 12: Core Grammar Glue (Case Endings)",
+      "description": "Master -alli, -ge, -inda, and -ōskara to build any sentence",
+      "colorHex": "#0284C7",
+      "guidebook": {
+        "tip": "Kannada uses suffixes at the end of nouns instead of English prepositions: -alli (in/at), -ge (to/for), -inda (from), -ōskara (for the sake of).",
+        "phrases": [
+          {
+            "script": "ಮನೆಯಲ್ಲಿ",
+            "transliteration": "Maneyalli",
+            "meaning": "At home / in the house"
+          },
+          {
+            "script": "ಆಫೀಸ್‌ಗೆ",
+            "transliteration": "Āfīs-ge",
+            "meaning": "To the office"
+          },
+          {
+            "script": "ಬೆಂಗಳೂರಿಂದ",
+            "transliteration": "Beṅgaḷūrinda",
+            "meaning": "From Bengaluru"
+          },
+          {
+            "script": "ನನಗೋಸ್ಕರ",
+            "transliteration": "Nanagōskara",
+            "meaning": "For me"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "In, At & To (-alli & -ge)",
+          "description": "Say where you are and where you are going",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಮನೆಯಲ್ಲಿ ಇದ್ದೀನಿ' mean?",
+              "targetScript": "ಮನೆಯಲ್ಲಿ ಇದ್ದೀನಿ",
+              "transliteration": "Maneyalli iddīni",
+              "ttsText": "ಮನೆಯಲ್ಲಿ ಇದ್ದೀನಿ",
+              "options": [
+                "I am at home",
+                "I am going home",
+                "I left home",
+                "This is my home"
+              ],
+              "correctAnswer": "I am at home",
+              "explanation": "'-alli' means 'in / at', and 'iddīni' means 'I am (present)'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I am going to the office'",
+              "targetScript": "ನಾನು ಆಫೀಸ್‌___ ಹೋಗ್ತೀನಿ",
+              "transliteration": "Nānu āfīs-___ hōgtīni",
+              "ttsText": "ನಾನು ಆಫೀಸ್‌ಗೆ ಹೋಗ್ತೀನಿ",
+              "options": [
+                "ಗೆ",
+                "ಇಂದ",
+                "ಅಲ್ಲಿ",
+                "ಓಸ್ಕರ"
+              ],
+              "correctAnswer": "ಗೆ",
+              "explanation": "'-ge' means 'to' (direction/recipient)."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I am in Bengaluru'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದೀನಿ",
+              "options": [
+                "ನಾನು",
+                "ಬೆಂಗಳೂರಿನಲ್ಲಿ",
+                "ಇದ್ದೀನಿ",
+                "ಹೋಗ್ತೀನಿ"
+              ],
+              "correctAnswer": "ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದೀನಿ",
+              "explanation": "'Beṅgaḷūrinalli iddīni' = I am in Bengaluru."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the location suffixes",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಮನೆಯಲ್ಲಿ",
+                  "right": "At home"
+                },
+                {
+                  "left": "ಮನೆಗೆ",
+                  "right": "To home"
+                },
+                {
+                  "left": "ಅಂಗಡಿಯಲ್ಲಿ",
+                  "right": "In the shop"
+                },
+                {
+                  "left": "ಅಂಗಡಿಗೆ",
+                  "right": "To the shop"
+                }
+              ],
+              "correctAnswer": "{\"ಮನೆಯಲ್ಲಿ\": \"At home\", \"ಮನೆಗೆ\": \"To home\", \"ಅಂಗಡಿಯಲ್ಲಿ\": \"In the shop\", \"ಅಂಗಡಿಗೆ\": \"To the shop\"}",
+              "explanation": "Once you know -alli (in/at) and -ge (to), you can attach them to any place!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "From & For (-inda & -ōskara)",
+          "description": "Talk about origins, starting times, and who something is for",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this sentence:",
+              "targetScript": "ನಾನು ಮೈಸೂರಿಂದ ಬಂದೆ",
+              "transliteration": "Nānu Maisūrinda bande",
+              "ttsText": "ನಾನು ಮೈಸೂರಿಂದ ಬಂದೆ",
+              "options": [
+                "I came from Mysuru",
+                "I am going to Mysuru",
+                "I live in Mysuru",
+                "I like Mysuru"
+              ],
+              "correctAnswer": "I came from Mysuru",
+              "explanation": "'-inda' means 'from' (place, person, or time)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Wait for me'",
+              "targetScript": "___ ಕಾಯಿರಿ",
+              "transliteration": "___ kāyiri",
+              "ttsText": "ನನಗೋಸ್ಕರ ಕಾಯಿರಿ",
+              "options": [
+                "ನನಗೋಸ್ಕರ",
+                "ಮನೆಯಿಂದ",
+                "ಮನೆಯಲ್ಲಿ",
+                "ಅಲ್ಲಿಗೆ"
+              ],
+              "correctAnswer": "ನನಗೋಸ್ಕರ",
+              "explanation": "'Nanagōskara' = for me / for my sake."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಬೆಳಿಗ್ಗೆಯಿಂದ' mean?",
+              "targetScript": "ಬೆಳಿಗ್ಗೆಯಿಂದ",
+              "transliteration": "Beḷiggeyinda",
+              "ttsText": "ಬೆಳಿಗ್ಗೆಯಿಂದ",
+              "options": [
+                "Since morning",
+                "Until morning",
+                "Every morning",
+                "Tomorrow morning"
+              ],
+              "correctAnswer": "Since morning",
+              "explanation": "Attach '-inda' to time words to mean 'since' (e.g., beḷiggeyinda = since morning)."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the suffixes to their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "-ಅಲ್ಲಿ (-alli)",
+                  "right": "In / At"
+                },
+                {
+                  "left": "-ಗೆ (-ge)",
+                  "right": "To"
+                },
+                {
+                  "left": "-ಇಂದ (-inda)",
+                  "right": "From / Since"
+                },
+                {
+                  "left": "-ಓಸ್ಕರ (-ōskara)",
+                  "right": "For"
+                }
+              ],
+              "correctAnswer": "{\"-ಅಲ್ಲಿ (-alli)\": \"In / At\", \"-ಗೆ (-ge)\": \"To\", \"-ಇಂದ (-inda)\": \"From / Since\", \"-ಓಸ್ಕರ (-ōskara)\": \"For\"}",
+              "explanation": "These 4 suffixes are the backbone of spoken Kannada sentences."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Combining Suffixes Naturally",
+          "description": "Build full real-world sentences with places and people",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I came from the office to home'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾನು ಆಫೀಸ್‌ನಿಂದ ಮನೆಗೆ ಬಂದೆ",
+              "options": [
+                "ನಾನು",
+                "ಆಫೀಸ್‌ನಿಂದ",
+                "ಮನೆಗೆ",
+                "ಬಂದೆ"
+              ],
+              "correctAnswer": "ನಾನು ಆಫೀಸ್‌ನಿಂದ ಮನೆಗೆ ಬಂದೆ",
+              "explanation": "Notice the smooth flow: source (-inda) → destination (-ge) → verb (bande)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ನಿಮಗೆ ಕಾಫಿ ಬೇಕಾ?",
+              "transliteration": "Nimage kāfi bēkā?",
+              "ttsText": "ನಿಮಗೆ ಕಾಫಿ ಬೇಕಾ?",
+              "options": [
+                "Do you want coffee?",
+                "Where is the coffee?",
+                "I made coffee",
+                "Coffee is hot"
+              ],
+              "correctAnswer": "Do you want coffee?",
+              "explanation": "In Kannada, 'you want' is literally 'to you (-ge) is needed (bēkā)'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Give it to him/her (respectful)'",
+              "targetScript": "___ ಕೊಡಿ",
+              "transliteration": "___ koḍi",
+              "ttsText": "ಅವರಿಗೆ ಕೊಡಿ",
+              "options": [
+                "ಅವರಿಗೆ",
+                "ಅವರಿಂದ",
+                "ಅಲ್ಲಿ",
+                "ನನಗೆ"
+              ],
+              "correctAnswer": "ಅವರಿಗೆ",
+              "explanation": "'Avarige' = to them / to him or her (respectful)."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "Which means 'With friends'?",
+              "targetScript": "ಸ್ನೇಹಿತರ ಜೊತೆ",
+              "transliteration": "Snēhitara jote",
+              "ttsText": "ಸ್ನೇಹಿತರ ಜೊತೆ",
+              "options": [
+                "With friends",
+                "Without friends",
+                "From friends",
+                "For friends"
+              ],
+              "correctAnswer": "With friends",
+              "explanation": "'Jote' means 'with / together with'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Unit 13: Modals — Want, Need, Can & Know",
+      "description": "Express desires, ability, permission, and understanding",
+      "colorHex": "#059669",
+      "guidebook": {
+        "tip": "Bēku (want/need), Bēḍa (don't want), Sāku (enough), Gottu (know), Gottilla (don't know), and -bahudu (can/may) cover half of everyday talk.",
+        "phrases": [
+          {
+            "script": "ನನಗೆ ಬೇಕು",
+            "transliteration": "Nanage bēku",
+            "meaning": "I want / I need"
+          },
+          {
+            "script": "ಬೇಡ, ಸಾಕು",
+            "transliteration": "Bēḍa, sāku",
+            "meaning": "No thanks, that's enough"
+          },
+          {
+            "script": "ಮಾಡಬಹುದು",
+            "transliteration": "Māḍabahudu",
+            "meaning": "Can do / may do"
+          },
+          {
+            "script": "ಅರ್ಥ ಆಯ್ತು",
+            "transliteration": "Artha āytu",
+            "meaning": "I understood"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Want, Don't Want & Enough",
+          "description": "Use bēku, bēḍa, and sāku effortlessly",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಇಷ್ಟು ಸಾಕು, ಬೇಡ' mean?",
+              "targetScript": "ಇಷ್ಟು ಸಾಕು, ಬೇಡ",
+              "transliteration": "Iṣṭu sāku, bēḍa",
+              "ttsText": "ಇಷ್ಟು ಸಾಕು, ಬೇಡ",
+              "options": [
+                "This much is enough, no more",
+                "Give me more please",
+                "I want everything",
+                "It is too expensive"
+              ],
+              "correctAnswer": "This much is enough, no more",
+              "explanation": "'Iṣṭu sāku' (this much is enough) is super useful at meals and shops."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I need a little water'",
+              "targetScript": "ನನಗೆ ಸ್ವಲ್ಪ ನೀರು ___",
+              "transliteration": "Nanage svalpa nīru ___",
+              "ttsText": "ನನಗೆ ಸ್ವಲ್ಪ ನೀರು ಬೇಕು",
+              "options": [
+                "ಬೇಕು",
+                "ಬೇಡ",
+                "ಗೊತ್ತಿಲ್ಲ",
+                "ಆಗಲ್ಲ"
+              ],
+              "correctAnswer": "ಬೇಕು",
+              "explanation": "'Nanage ... bēku' = I want / need ..."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I don't want sugar'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನನಗೆ ಸಕ್ಕರೆ ಬೇಡ",
+              "options": [
+                "ನನಗೆ",
+                "ಸಕ್ಕರೆ",
+                "ಬೇಡ",
+                "ಬೇಕು"
+              ],
+              "correctAnswer": "ನನಗೆ ಸಕ್ಕರೆ ಬೇಡ",
+              "explanation": "'Sakkare' = sugar; 'bēḍa' = don't want."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the modal words",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಬೇಕು",
+                  "right": "Want / Need"
+                },
+                {
+                  "left": "ಬೇಡ",
+                  "right": "Don't want"
+                },
+                {
+                  "left": "ಸಾಕು",
+                  "right": "Enough"
+                },
+                {
+                  "left": "ಇನ್ನೂ ಸ್ವಲ್ಪ",
+                  "right": "A little more"
+                }
+              ],
+              "correctAnswer": "{\"ಬೇಕು\": \"Want / Need\", \"ಬೇಡ\": \"Don't want\", \"ಸಾಕು\": \"Enough\", \"ಇನ್ನೂ ಸ್ವಲ್ಪ\": \"A little more\"}",
+              "explanation": "You will use these four phrases every single day in Karnataka."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Can, May & Cannot",
+          "description": "Ask permission and express ability with -bahudu and āgalla",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನಾನು ಒಳಗೆ ಬರಬಹುದಾ?' mean?",
+              "targetScript": "ನಾನು ಒಳಗೆ ಬರಬಹುದಾ?",
+              "transliteration": "Nānu oḷage barabahudā?",
+              "ttsText": "ನಾನು ಒಳಗೆ ಬರಬಹುದಾ?",
+              "options": [
+                "May I come inside?",
+                "Please go outside",
+                "Who is inside?",
+                "I am already inside"
+              ],
+              "correctAnswer": "May I come inside?",
+              "explanation": "Attach '-bahudā?' to a verb to politely ask 'Can I / May I ...?'"
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Can we sit here?'",
+              "targetScript": "ಇಲ್ಲಿ ___?",
+              "transliteration": "Illi ___?",
+              "ttsText": "ಇಲ್ಲಿ ಕೂತ್ಕೋಬಹುದಾ?",
+              "options": [
+                "ಕೂತ್ಕೋಬಹುದಾ",
+                "ಬರಲ್ಲ",
+                "ಗೊತ್ತಿಲ್ಲ",
+                "ಸಾಕು"
+              ],
+              "correctAnswer": "ಕೂತ್ಕೋಬಹುದಾ",
+              "explanation": "'Kūtkōbahudā?' = Can (I/we) sit?"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ನನ್ನ ಕೈಲಿ ಆಗಲ್ಲ",
+              "transliteration": "Nanna kaili āgalla",
+              "ttsText": "ನನ್ನ ಕೈಲಿ ಆಗಲ್ಲ",
+              "options": [
+                "I can't do it (it's beyond me)",
+                "I will do it now",
+                "Give me your hand",
+                "It is very easy"
+              ],
+              "correctAnswer": "I can't do it (it's beyond me)",
+              "explanation": "Literally 'in my hand it won't happen' — very natural spoken Kannada for 'I can't'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you ask 'Can you help me?'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದಾ?",
+              "options": [
+                "ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದಾ?",
+                "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+                "ಅದು ಬೇಡ",
+                "ಇಲ್ಲಿ ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದಾ?",
+              "explanation": "'Sahāya māḍabahudā?' = Could you help?"
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Knowing & Understanding",
+          "description": "Use gottu, gottilla, and artha āytu in conversation",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಗೊತ್ತು' mean?",
+              "targetScript": "ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಗೊತ್ತು",
+              "transliteration": "Nanage svalpa Kannaḍa gottu",
+              "ttsText": "ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಗೊತ್ತು",
+              "options": [
+                "I know a little Kannada",
+                "I don't know Kannada",
+                "Teach me Kannada",
+                "Kannada is easy"
+              ],
+              "correctAnswer": "I know a little Kannada",
+              "explanation": "'Gottu' means 'known' — always paired with '-ge' (nanage gottu = I know)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I didn't understand, please say it again'",
+              "targetScript": "ನನಗೆ ___ ಆಗಲಿಲ್ಲ, ಇನ್ನೊಮ್ಮೆ ಹೇಳಿ",
+              "transliteration": "Nanage ___ āgalilla, innomme hēḷi",
+              "ttsText": "ನನಗೆ ಅರ್ಥ ಆಗಲಿಲ್ಲ, ಇನ್ನೊಮ್ಮೆ ಹೇಳಿ",
+              "options": [
+                "ಅರ್ಥ",
+                "ಸಾಕು",
+                "ಬೇಡ",
+                "ನೀರು"
+              ],
+              "correctAnswer": "ಅರ್ಥ",
+              "explanation": "'Artha āgalilla' (or spoken 'artha āglilla') = didn't understand."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Now I understood'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಈಗ ನನಗೆ ಅರ್ಥ ಆಯ್ತು",
+              "options": [
+                "ಈಗ",
+                "ನನಗೆ",
+                "ಅರ್ಥ",
+                "ಆಯ್ತು"
+              ],
+              "correctAnswer": "ಈಗ ನನಗೆ ಅರ್ಥ ಆಯ್ತು",
+              "explanation": "'Īga nanage artha āytu' = Now I understood."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the understanding phrases",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಗೊತ್ತು",
+                  "right": "I know"
+                },
+                {
+                  "left": "ಗೊತ್ತಿಲ್ಲ",
+                  "right": "I don't know"
+                },
+                {
+                  "left": "ಅರ್ಥ ಆಯ್ತು",
+                  "right": "Understood"
+                },
+                {
+                  "left": "ಇನ್ನೊಮ್ಮೆ ಹೇಳಿ",
+                  "right": "Say it again"
+                }
+              ],
+              "correctAnswer": "{\"ಗೊತ್ತು\": \"I know\", \"ಗೊತ್ತಿಲ್ಲ\": \"I don't know\", \"ಅರ್ಥ ಆಯ್ತು\": \"Understood\", \"ಇನ್ನೊಮ್ಮೆ ಹೇಳಿ\": \"Say it again\"}",
+              "explanation": "Saying 'svalpa nidānāgi hēḷi' (speak slowly) + 'artha āytu' wins instant smiles!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Unit 14: Connecting Sentences & 'If' Clauses",
+      "description": "Speak in full, flowing sentences using but, because, then, and if",
+      "colorHex": "#D97706",
+      "guidebook": {
+        "tip": "Link short phrases into fluent speech with ādre (but), yākandre (because), āmele (then/later), and the '-dre' suffix for 'if'.",
+        "phrases": [
+          {
+            "script": "ಆದ್ರೆ",
+            "transliteration": "Ādre",
+            "meaning": "But"
+          },
+          {
+            "script": "ಯಾಕಂದ್ರೆ",
+            "transliteration": "Yākandre",
+            "meaning": "Because"
+          },
+          {
+            "script": "ಆಮೇಲೆ",
+            "transliteration": "Āmele",
+            "meaning": "Later / After that"
+          },
+          {
+            "script": "ಬೇಕಾದ್ರೆ",
+            "transliteration": "Bēkādre",
+            "meaning": "If you want / If needed"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "But, Because & Then",
+          "description": "Connect ideas smoothly with ādre, yākandre, and āmele",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ನಾನು ಬರ್ತೀನಿ, ಆದ್ರೆ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ",
+              "transliteration": "Nānu bartīni, ādre svalpa lēṭ āgutte",
+              "ttsText": "ನಾನು ಬರ್ತೀನಿ, ಆದ್ರೆ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ",
+              "options": [
+                "I will come, but it will be a little late",
+                "I came early today",
+                "I am not coming at all",
+                "Wait for me tomorrow"
+              ],
+              "correctAnswer": "I will come, but it will be a little late",
+              "explanation": "'Ādre' is the spoken form of 'ādare' (but)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I'll call you later'",
+              "targetScript": "ನಾನು ___ ಕಾಲ್ ಮಾಡ್ತೀನಿ",
+              "transliteration": "Nānu ___ kāl māḍtīni",
+              "ttsText": "ನಾನು ಆಮೇಲೆ ಕಾಲ್ ಮಾಡ್ತೀನಿ",
+              "options": [
+                "ಆಮೇಲೆ",
+                "ಯಾಕಂದ್ರೆ",
+                "ಆದ್ರೆ",
+                "ಅಥವಾ"
+              ],
+              "correctAnswer": "ಆಮೇಲೆ",
+              "explanation": "'Āmele' means 'later' or 'afterwards'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಯಾಕಂದ್ರೆ ಟ್ರಾಫಿಕ್ ಜಾಸ್ತಿ ಇದೆ' mean?",
+              "targetScript": "ಯಾಕಂದ್ರೆ ಟ್ರಾಫಿಕ್ ಜಾಸ್ತಿ ಇದೆ",
+              "transliteration": "Yākandre ṭrāfik jāsti ide",
+              "ttsText": "ಯಾಕಂದ್ರೆ ಟ್ರಾಫಿಕ್ ಜಾಸ್ತಿ ಇದೆ",
+              "options": [
+                "Because there is heavy traffic",
+                "Where is the traffic?",
+                "There is no traffic today",
+                "Take the metro instead"
+              ],
+              "correctAnswer": "Because there is heavy traffic",
+              "explanation": "'Yākandre' (spoken form of 'ēkendare') means 'because'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the connectors",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಆದ್ರೆ",
+                  "right": "But"
+                },
+                {
+                  "left": "ಯಾಕಂದ್ರೆ",
+                  "right": "Because"
+                },
+                {
+                  "left": "ಆಮೇಲೆ",
+                  "right": "Later / Then"
+                },
+                {
+                  "left": "ಮತ್ತೆ",
+                  "right": "And / Again"
+                }
+              ],
+              "correctAnswer": "{\"ಆದ್ರೆ\": \"But\", \"ಯಾಕಂದ್ರೆ\": \"Because\", \"ಆಮೇಲೆ\": \"Later / Then\", \"ಮತ್ತೆ\": \"And / Again\"}",
+              "explanation": "These four connectors instantly turn beginner phrases into natural speech."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "'If' Clauses (-dre)",
+          "description": "Express conditions like 'if you want', 'if it rains', 'if you come'",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಬೇಕಾದ್ರೆ ತಗೊಳ್ಳಿ' mean?",
+              "targetScript": "ಬೇಕಾದ್ರೆ ತಗೊಳ್ಳಿ",
+              "transliteration": "Bēkādre tagōḷḷi",
+              "ttsText": "ಬೇಕಾದ್ರೆ ತಗೊಳ್ಳಿ",
+              "options": [
+                "Take it if you want",
+                "Don't touch it",
+                "Give it back",
+                "How much is it?"
+              ],
+              "correctAnswer": "Take it if you want",
+              "explanation": "'Bēku + ādre = bēkādre' (if needed / if you want)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'If it rains, let's take an auto'",
+              "targetScript": "ಮಳೆ ___, ಆಟೋ ತಗೊಳ್ಳೋಣ",
+              "transliteration": "Maḷe ___, āṭō tagōḷḷōṇa",
+              "ttsText": "ಮಳೆ ಬಂದ್ರೆ, ಆಟೋ ತಗೊಳ್ಳೋಣ",
+              "options": [
+                "ಬಂದ್ರೆ",
+                "ಬಂತು",
+                "ಬರಲ್ಲ",
+                "ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ಬಂದ್ರೆ",
+              "explanation": "'Bandre' = if (it) comes. 'Maḷe bandre' = if it rains."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಟೈಮ್ ಇದ್ರೆ ಬನ್ನಿ",
+              "transliteration": "Ṭaim idre banni",
+              "ttsText": "ಟೈಮ್ ಇದ್ರೆ ಬನ್ನಿ",
+              "options": [
+                "Come if you have time",
+                "What time is it?",
+                "I have no time",
+                "Come right now"
+              ],
+              "correctAnswer": "Come if you have time",
+              "explanation": "'Idre' = if there is / if you have."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the '-dre' conditional forms",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಬಂದ್ರೆ",
+                  "right": "If (it) comes"
+                },
+                {
+                  "left": "ಹೋದ್ರೆ",
+                  "right": "If (you) go"
+                },
+                {
+                  "left": "ಇದ್ರೆ",
+                  "right": "If there is"
+                },
+                {
+                  "left": "ಬೇಕಾದ್ರೆ",
+                  "right": "If needed"
+                }
+              ],
+              "correctAnswer": "{\"ಬಂದ್ರೆ\": \"If (it) comes\", \"ಹೋದ್ರೆ\": \"If (you) go\", \"ಇದ್ರೆ\": \"If there is\", \"ಬೇಕಾದ್ರೆ\": \"If needed\"}",
+              "explanation": "Add '-dre' to the past stem of any verb to say 'if ...'!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Comparing & Choosing",
+          "description": "Compare options using -kinta (than) and athavā (or)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಟೀ ಕಿಂತ ಕಾಫಿ ಚೆನ್ನಾಗಿದೆ' mean?",
+              "targetScript": "ಟೀ ಕಿಂತ ಕಾಫಿ ಚೆನ್ನಾಗಿದೆ",
+              "transliteration": "Ṭī kinta kāfi chennāgide",
+              "ttsText": "ಟೀ ಕಿಂತ ಕಾಫಿ ಚೆನ್ನಾಗಿದೆ",
+              "options": [
+                "Coffee is better than tea",
+                "Tea is better than coffee",
+                "Both are hot",
+                "Give me tea and coffee"
+              ],
+              "correctAnswer": "Coffee is better than tea",
+              "explanation": "Use 'kinta' (or 'ginta') after the thing you are comparing against."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Dosa or Idli?'",
+              "targetScript": "ದೋಸೆ ___ ಇಡ್ಲಿ?",
+              "transliteration": "Dōse ___ iḍli?",
+              "ttsText": "ದೋಸೆ ಅಥವಾ ಇಡ್ಲಿ?",
+              "options": [
+                "ಅಥವಾ",
+                "ಯಾಕಂದ್ರೆ",
+                "ಆಮೇಲೆ",
+                "ಕಿಂತ"
+              ],
+              "correctAnswer": "ಅಥವಾ",
+              "explanation": "'Athavā' means 'or' (locals also say 'illā andre')."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'This is better than that'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಅದಕ್ಕಿಂತ ಇದು ಚೆನ್ನಾಗಿದೆ",
+              "options": [
+                "ಅದಕ್ಕಿಂತ",
+                "ಇದು",
+                "ಚೆನ್ನಾಗಿದೆ",
+                "ಬೇಡ"
+              ],
+              "correctAnswer": "ಅದಕ್ಕಿಂತ ಇದು ಚೆನ್ನಾಗಿದೆ",
+              "explanation": "'Adakkinta idu chennāgide' = This is better than that."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MULTIPLE_CHOICE",
+              "promptText": "What does 'ಎರಡೂ ಚೆನ್ನಾಗಿದೆ' mean?",
+              "targetScript": "ಎರಡೂ ಚೆನ್ನಾಗಿದೆ",
+              "transliteration": "Eraḍū chennāgide",
+              "ttsText": "ಎರಡೂ ಚೆನ್ನಾಗಿದೆ",
+              "options": [
+                "Both are good",
+                "Neither is good",
+                "Give me two",
+                "One is enough"
+              ],
+              "correctAnswer": "Both are good",
+              "explanation": "Adding '-ū' to 'eraḍu' (two) makes 'eraḍū' (both)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Unit 15: House, Rent & Home Services",
+      "description": "Talk to landlords, househelp, and technicians with confidence",
+      "colorHex": "#DC2626",
+      "guidebook": {
+        "tip": "Essential vocabulary for living in Bengaluru: bāḍige (rent), nīru (water), kareṇṭ (electricity), kelsa (work/chores), and ripēri (repair).",
+        "phrases": [
+          {
+            "script": "ಬಾಡಿಗೆ ಎಷ್ಟು?",
+            "transliteration": "Bāḍige eṣṭu?",
+            "meaning": "How much is the rent?"
+          },
+          {
+            "script": "ನೀರು ಬರ್ತಾ ಇಲ್ಲ",
+            "transliteration": "Nīru bartā illa",
+            "meaning": "Water is not coming"
+          },
+          {
+            "script": "ಸ್ವಲ್ಪ ಬೇಗ ಬನ್ನಿ",
+            "transliteration": "Svalpa bēga banni",
+            "meaning": "Please come a bit early"
+          },
+          {
+            "script": "ರಿಪೇರಿ ಮಾಡಬೇಕು",
+            "transliteration": "Ripēri māḍabēku",
+            "meaning": "It needs to be repaired"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Talking to Landlords",
+          "description": "Discuss rent, deposit, water, and electricity",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ತಿಂಗಳಿಗೆ ಬಾಡಿಗೆ ಎಷ್ಟು?' mean?",
+              "targetScript": "ತಿಂಗಳಿಗೆ ಬಾಡಿಗೆ ಎಷ್ಟು?",
+              "transliteration": "Tiṅgaḷige bāḍige eṣṭu?",
+              "ttsText": "ತಿಂಗಳಿಗೆ ಬಾಡಿಗೆ ಎಷ್ಟು?",
+              "options": [
+                "How much is the rent per month?",
+                "When is the rent due?",
+                "Is the house empty?",
+                "Where is the key?"
+              ],
+              "correctAnswer": "How much is the rent per month?",
+              "explanation": "'Tiṅgaḷu' = month, 'bāḍige' = rent."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I have sent the rent'",
+              "targetScript": "ನಾನು ___ ಕಳಿಸಿದ್ದೀನಿ",
+              "transliteration": "Nānu ___ kaḷisiddīni",
+              "ttsText": "ನಾನು ಬಾಡಿಗೆ ಕಳಿಸಿದ್ದೀನಿ",
+              "options": [
+                "ಬಾಡಿಗೆ",
+                "ಬಾಗಿಲು",
+                "ಮಳೆ",
+                "ಊಟ"
+              ],
+              "correctAnswer": "ಬಾಡಿಗೆ",
+              "explanation": "'Kaḷisiddīni' = I have sent."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಬೆಳಿಗ್ಗೆ ನೀರು ಬರ್ತಾ ಇಲ್ಲ",
+              "transliteration": "Beḷigge nīru bartā illa",
+              "ttsText": "ಬೆಳಿಗ್ಗೆ ನೀರು ಬರ್ತಾ ಇಲ್ಲ",
+              "options": [
+                "Water is not coming in the morning",
+                "Water is very hot",
+                "Turn on the motor",
+                "Bring drinking water"
+              ],
+              "correctAnswer": "Water is not coming in the morning",
+              "explanation": "'Bartā illa' = is not coming (present continuous negative)."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the house vocabulary",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಬಾಡಿಗೆ",
+                  "right": "Rent"
+                },
+                {
+                  "left": "ಬೀಗ / ಕೀ",
+                  "right": "Lock / Key"
+                },
+                {
+                  "left": "ಬಾಗಿಲು",
+                  "right": "Door"
+                },
+                {
+                  "left": "ಕಿಟಕಿ",
+                  "right": "Window"
+                }
+              ],
+              "correctAnswer": "{\"ಬಾಡಿಗೆ\": \"Rent\", \"ಬೀಗ / ಕೀ\": \"Lock / Key\", \"ಬಾಗಿಲು\": \"Door\", \"ಕಿಟಕಿ\": \"Window\"}",
+              "explanation": "Handy everyday words for any apartment or PG."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Househelp & Daily Chores",
+          "description": "Communicate politely with domestic staff",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನಾಳೆ ರಜೆ ಬೇಕಾ?' mean?",
+              "targetScript": "ನಾಳೆ ರಜೆ ಬೇಕಾ?",
+              "transliteration": "Nāḷe raje bēkā?",
+              "ttsText": "ನಾಳೆ ರಜೆ ಬೇಕಾ?",
+              "options": [
+                "Do you want a holiday tomorrow?",
+                "Come early tomorrow",
+                "Did you clean the floor?",
+                "Where is the broom?"
+              ],
+              "correctAnswer": "Do you want a holiday tomorrow?",
+              "explanation": "'Raje' = holiday / leave."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Please wash the vessels'",
+              "targetScript": "___ ತೊಳೆಯಿರಿ",
+              "transliteration": "___ toḷeyiri",
+              "ttsText": "ಪಾತ್ರೆ ತೊಳೆಯಿರಿ",
+              "options": [
+                "ಪಾತ್ರೆ",
+                "ಬಾಗಿಲು",
+                "ಬಾಡಿಗೆ",
+                "ರಸ್ತೆ"
+              ],
+              "correctAnswer": "ಪಾತ್ರೆ",
+              "explanation": "'Pātre' = vessels/dishes; 'toḷeyiri' = please wash."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Please come a bit early tomorrow'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾಳೆ ಸ್ವಲ್ಪ ಬೇಗ ಬನ್ನಿ",
+              "options": [
+                "ನಾಳೆ",
+                "ಸ್ವಲ್ಪ",
+                "ಬೇಗ",
+                "ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ನಾಳೆ ಸ್ವಲ್ಪ ಬೇಗ ಬನ್ನಿ",
+              "explanation": "'Nāḷe svalpa bēga banni' = Please come a bit early tomorrow."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the home chore words",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಪಾತ್ರೆ",
+                  "right": "Vessels / Dishes"
+                },
+                {
+                  "left": "ಬಟ್ಟೆ",
+                  "right": "Clothes"
+                },
+                {
+                  "left": "ಕಸ",
+                  "right": "Trash / Dust"
+                },
+                {
+                  "left": "ರಜೆ",
+                  "right": "Holiday / Leave"
+                }
+              ],
+              "correctAnswer": "{\"ಪಾತ್ರೆ\": \"Vessels / Dishes\", \"ಬಟ್ಟೆ\": \"Clothes\", \"ಕಸ\": \"Trash / Dust\", \"ರಜೆ\": \"Holiday / Leave\"}",
+              "explanation": "Always keep requests warm with '-iri' or 'dayaviṭṭu'."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Repairs & Technicians",
+          "description": "Explain what is broken to electricians and plumbers",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಫ್ಯಾನ್ ಕೆಲಸ ಮಾಡ್ತಾ ಇಲ್ಲ' mean?",
+              "targetScript": "ಫ್ಯಾನ್ ಕೆಲಸ ಮಾಡ್ತಾ ಇಲ್ಲ",
+              "transliteration": "Phyān kelsa māḍtā illa",
+              "ttsText": "ಫ್ಯಾನ್ ಕೆಲಸ ಮಾಡ್ತಾ ಇಲ್ಲ",
+              "options": [
+                "The fan is not working",
+                "Turn off the fan",
+                "The fan is too fast",
+                "Install a new fan"
+              ],
+              "correctAnswer": "The fan is not working",
+              "explanation": "'Kelsa māḍtā illa' = is not working (works for any appliance!)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Water is leaking from the tap'",
+              "targetScript": "ನಲ್ಲಿಯಿಂದ ನೀರು ___ ಇದೆ",
+              "transliteration": "Nalliyinda nīru ___ ide",
+              "ttsText": "ನಲ್ಲಿಯಿಂದ ನೀರು ಸೋರ್ತಾ ಇದೆ",
+              "options": [
+                "ಸೋರ್ತಾ",
+                "ಬರ್ತೀನಿ",
+                "ಸಾಕು",
+                "ಗೊತ್ತು"
+              ],
+              "correctAnswer": "ಸೋರ್ತಾ",
+              "explanation": "'Nalli' = tap/faucet, 'sōrtā ide' = is leaking."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you ask 'How much will the repair cost?'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ರಿಪೇರಿಗೆ ಎಷ್ಟು ಆಗುತ್ತೆ?",
+              "options": [
+                "ರಿಪೇರಿಗೆ ಎಷ್ಟು ಆಗುತ್ತೆ?",
+                "ನೀರು ಬೇಕು",
+                "ಬಾಗಿಲು ತೆರೆಯಿರಿ",
+                "ಅದು ಚೆನ್ನಾಗಿದೆ"
+              ],
+              "correctAnswer": "ರಿಪೇರಿಗೆ ಎಷ್ಟು ಆಗುತ್ತೆ?",
+              "explanation": "'Eṣṭu āgutte?' = How much will it cost?"
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಇವತ್ತು ಸಂಜೆ ಬರಬಹುದಾ?",
+              "transliteration": "Ivattu sanje barabahudā?",
+              "ttsText": "ಇವತ್ತು ಸಂಜೆ ಬರಬಹುದಾ?",
+              "options": [
+                "Can you come this evening?",
+                "Come yesterday",
+                "I am leaving now",
+                "Call me in the morning"
+              ],
+              "correctAnswer": "Can you come this evening?",
+              "explanation": "'Sanje' = evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 16,
+      "title": "Unit 16: Workplace & Office Small Talk",
+      "description": "Chat naturally with colleagues, teammates, and campus staff",
+      "colorHex": "#2563EB",
+      "guidebook": {
+        "tip": "'Ūṭa āytā?' (Did you have lunch/dinner?) is the warmest way to bond with colleagues in Karnataka.",
+        "phrases": [
+          {
+            "script": "ಊಟ ಆಯ್ತಾ?",
+            "transliteration": "Ūṭa āytā?",
+            "meaning": "Did you have your meal?"
+          },
+          {
+            "script": "ಕಾಫಿ ಕುಡಿಯೋಣ್ವಾ?",
+            "transliteration": "Kāfi kuḍiyōṇvā?",
+            "meaning": "Shall we have coffee?"
+          },
+          {
+            "script": "ಕೆಲಸ ಜಾಸ್ತಿ ಇದೆ",
+            "transliteration": "Kelsa jāsti ide",
+            "meaning": "There is a lot of work"
+          },
+          {
+            "script": "ವೀಕೆಂಡ್ ಪ್ಲಾನ್ ಏನು?",
+            "transliteration": "Vīkeṇḍ plān ēnu?",
+            "meaning": "What's the weekend plan?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Chai Break & Lunch",
+          "description": "Start friendly conversations around meals and coffee",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ತಿಂಡಿ ಆಯ್ತಾ?' mean?",
+              "targetScript": "ತಿಂಡಿ ಆಯ್ತಾ?",
+              "transliteration": "Tiṇḍi āytā?",
+              "ttsText": "ತಿಂಡಿ ಆಯ್ತಾ?",
+              "options": [
+                "Did you have breakfast?",
+                "Are you hungry?",
+                "What is for dinner?",
+                "Where is the canteen?"
+              ],
+              "correctAnswer": "Did you have breakfast?",
+              "explanation": "'Tiṇḍi' = breakfast/snacks; 'ūṭa' = full meal (lunch/dinner)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Shall we go for tea?'",
+              "targetScript": "ಟೀ ಕುಡಿಯೋಕೆ ___?",
+              "transliteration": "Ṭī kuḍiyōke ___?",
+              "ttsText": "ಟೀ ಕುಡಿಯೋಕೆ ಹೋಗೋಣ್ವಾ?",
+              "options": [
+                "ಹೋಗೋಣ್ವಾ",
+                "ಹೋಗಲ್ಲ",
+                "ಬಂದೆ",
+                "ಸಾಕು"
+              ],
+              "correctAnswer": "ಹೋಗೋಣ್ವಾ",
+              "explanation": "'Hōgōṇvā?' = Shall we go?"
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Yes, I already had lunch'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಹೌದು ನನ್ನ ಊಟ ಆಯ್ತು",
+              "options": [
+                "ಹೌದು",
+                "ನನ್ನ",
+                "ಊಟ",
+                "ಆಯ್ತು"
+              ],
+              "correctAnswer": "ಹೌದು ನನ್ನ ಊಟ ಆಯ್ತು",
+              "explanation": "'Haudu, nanna ūṭa āytu' = Yes, my meal is done."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the office break phrases",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ತಿಂಡಿ ಆಯ್ತಾ?",
+                  "right": "Had breakfast?"
+                },
+                {
+                  "left": "ಊಟ ಆಯ್ತಾ?",
+                  "right": "Had lunch/dinner?"
+                },
+                {
+                  "left": "ಹೋಗೋಣ್ವಾ?",
+                  "right": "Shall we go?"
+                },
+                {
+                  "left": "ಇನ್ನೂ ಇಲ್ಲ",
+                  "right": "Not yet"
+                }
+              ],
+              "correctAnswer": "{\"ತಿಂಡಿ ಆಯ್ತಾ?\": \"Had breakfast?\", \"ಊಟ ಆಯ್ತಾ?\": \"Had lunch/dinner?\", \"ಹೋಗೋಣ್ವಾ?\": \"Shall we go?\", \"ಇನ್ನೂ ಇಲ್ಲ\": \"Not yet\"}",
+              "explanation": "'Innū illa' (Not yet) is the standard reply when you haven't eaten yet."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Work, Meetings & Timing",
+          "description": "Talk about workload, meetings, and leaving for the day",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಇವತ್ತು ಕೆಲಸ ಸ್ವಲ್ಪ ಜಾಸ್ತಿ ಇದೆ",
+              "transliteration": "Ivattu kelsa svalpa jāsti ide",
+              "ttsText": "ಇವತ್ತು ಕೆಲಸ ಸ್ವಲ್ಪ ಜಾಸ್ತಿ ಇದೆ",
+              "options": [
+                "Work is a bit heavy today",
+                "I have no work today",
+                "Today is a holiday",
+                "The meeting is cancelled"
+              ],
+              "correctAnswer": "Work is a bit heavy today",
+              "explanation": "'Kelsa' = work, 'jāsti' = a lot / heavy."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I have a meeting at 3 o'clock'",
+              "targetScript": "ಮೂರು ಗಂಟೆಗೆ ___ ಇದೆ",
+              "transliteration": "Mūru gaṇṭege ___ ide",
+              "ttsText": "ಮೂರು ಗಂಟೆಗೆ ಮೀಟಿಂಗ್ ಇದೆ",
+              "options": [
+                "ಮೀಟಿಂಗ್",
+                "ಮಳೆ",
+                "ಬಾಡಿಗೆ",
+                "ತಿಂಡಿ"
+              ],
+              "correctAnswer": "ಮೀಟಿಂಗ್",
+              "explanation": "English office nouns like 'mīṭing', 'kāl', and 'ḍeḍlain' are used naturally in Bengaluru Kannada."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನಾನು ಈಗ ಹೊರಡ್ತೀನಿ' mean?",
+              "targetScript": "ನಾನು ಈಗ ಹೊರಡ್ತೀನಿ",
+              "transliteration": "Nānu īga horaḍtīni",
+              "ttsText": "ನಾನು ಈಗ ಹೊರಡ್ತೀನಿ",
+              "options": [
+                "I am leaving now",
+                "I just arrived",
+                "Wait for me",
+                "Call me tomorrow"
+              ],
+              "correctAnswer": "I am leaving now",
+              "explanation": "'Horaḍtīni' = I am heading out / leaving."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'See you tomorrow'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾಳೆ ಸಿಗೋಣ",
+              "options": [
+                "ನಾಳೆ ಸಿಗೋಣ (Nāḷe sigōṇa)",
+                "ನಿನ್ನೆ ಬಂದೆ (Ninne bande)",
+                "ಇಲ್ಲಿ ಕೂತ್ಕೊಳ್ಳಿ",
+                "ಗೊತ್ತಿಲ್ಲ"
+              ],
+              "correctAnswer": "ನಾಳೆ ಸಿಗೋಣ (Nāḷe sigōṇa)",
+              "explanation": "'Sigōṇa' = Let's meet / See you."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Commute & Weekend Plans",
+          "description": "Talk about traffic, metro, and weekend trips",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಇವತ್ತು ಸಿಕ್ಕಾಪಟ್ಟೆ ಟ್ರಾಫಿಕ್ ಇದೆ' mean?",
+              "targetScript": "ಇವತ್ತು ಸಿಕ್ಕಾಪಟ್ಟೆ ಟ್ರಾಫಿಕ್ ಇದೆ",
+              "transliteration": "Ivattu sikkāpaṭṭe ṭrāfik ide",
+              "ttsText": "ಇವತ್ತು ಸಿಕ್ಕಾಪಟ್ಟೆ ಟ್ರಾಫಿಕ್ ಇದೆ",
+              "options": [
+                "There is crazy/tons of traffic today",
+                "The road is completely empty",
+                "I took the metro",
+                "I work from home"
+              ],
+              "correctAnswer": "There is crazy/tons of traffic today",
+              "explanation": "'Sikkāpaṭṭe' is classic Bengaluru Kannada for 'a huge amount / crazy'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I am going to my hometown this Saturday'",
+              "targetScript": "ಈ ಶನಿವಾರ ನಾನು ___ ಹೋಗ್ತೀನಿ",
+              "transliteration": "Ī shanivāra nānu ___ hōgtīni",
+              "ttsText": "ಈ ಶನಿವಾರ ನಾನು ಊರಿಗೆ ಹೋಗ್ತೀನಿ",
+              "options": [
+                "ಊರಿಗೆ",
+                "ಆಫೀಸ್‌ಗೆ",
+                "ನೀರಿಗೆ",
+                "ಕಸಕ್ಕೆ"
+              ],
+              "correctAnswer": "ಊರಿಗೆ",
+              "explanation": "'Ūrige' = to (my) hometown / village."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I am working from home tomorrow'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾಳೆ ಮನೆಯಿಂದ ಕೆಲಸ ಮಾಡ್ತೀನಿ",
+              "options": [
+                "ನಾಳೆ",
+                "ಮನೆಯಿಂದ",
+                "ಕೆಲಸ",
+                "ಮಾಡ್ತೀನಿ"
+              ],
+              "correctAnswer": "ನಾಳೆ ಮನೆಯಿಂದ ಕೆಲಸ ಮಾಡ್ತೀನಿ",
+              "explanation": "'Maneyinda kelsa māḍtīni' = I'll work from home."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the weekend & commute words",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಶನಿವಾರ",
+                  "right": "Saturday"
+                },
+                {
+                  "left": "ಭಾನುವಾರ",
+                  "right": "Sunday"
+                },
+                {
+                  "left": "ಊರಿಗೆ",
+                  "right": "To hometown"
+                },
+                {
+                  "left": "ಸಿಕ್ಕಾಪಟ್ಟೆ",
+                  "right": "A huge amount / Crazy"
+                }
+              ],
+              "correctAnswer": "{\"ಶನಿವಾರ\": \"Saturday\", \"ಭಾನುವಾರ\": \"Sunday\", \"ಊರಿಗೆ\": \"To hometown\", \"ಸಿಕ್ಕಾಪಟ್ಟೆ\": \"A huge amount / Crazy\"}",
+              "explanation": "Use 'Shanivāra' and 'Bhānuvāra' to chat about weekend plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 17,
+      "title": "Unit 17: Health, Doctor & Pharmacy",
+      "description": "Describe symptoms, visit a clinic, and buy medicines",
+      "colorHex": "#0D9488",
+      "guidebook": {
+        "tip": "Pair any body part with 'nōvu' (pain) to describe symptoms: tale nōvu (headache), hoṭṭe nōvu (stomachache), gantaḷu nōvu (sore throat).",
+        "phrases": [
+          {
+            "script": "ನನಗೆ ಹುಷಾರಿಲ್ಲ",
+            "transliteration": "Nanage huṣārilla",
+            "meaning": "I am not feeling well"
+          },
+          {
+            "script": "ಜ್ವರ ಇದೆ",
+            "transliteration": "Jvara ide",
+            "meaning": "I have a fever"
+          },
+          {
+            "script": "ತಲೆ ನೋವು",
+            "transliteration": "Tale nōvu",
+            "meaning": "Headache"
+          },
+          {
+            "script": "ಊಟದ ನಂತರ",
+            "transliteration": "Ūṭada nantara",
+            "meaning": "After food"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Describing Symptoms",
+          "description": "Say you're unwell and name common symptoms",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನನಗೆ ಸ್ವಲ್ಪ ಹುಷಾರಿಲ್ಲ' mean?",
+              "targetScript": "ನನಗೆ ಸ್ವಲ್ಪ ಹುಷಾರಿಲ್ಲ",
+              "transliteration": "Nanage svalpa huṣārilla",
+              "ttsText": "ನನಗೆ ಸ್ವಲ್ಪ ಹುಷಾರಿಲ್ಲ",
+              "options": [
+                "I am not feeling well",
+                "I am feeling great",
+                "I am very hungry",
+                "I am sleepy"
+              ],
+              "correctAnswer": "I am not feeling well",
+              "explanation": "'Huṣārilla' (not well) is the universal Kannada way to say you're sick."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I have a fever since yesterday'",
+              "targetScript": "ನಿನ್ನೆಯಿಂದ ನನಗೆ ___ ಇದೆ",
+              "transliteration": "Ninneyinda nanage ___ ide",
+              "ttsText": "ನಿನ್ನೆಯಿಂದ ನನಗೆ ಜ್ವರ ಇದೆ",
+              "options": [
+                "ಜ್ವರ",
+                "ಬಾಡಿಗೆ",
+                "ಊಟ",
+                "ರಜೆ"
+              ],
+              "correctAnswer": "ಜ್ವರ",
+              "explanation": "'Jvara' = fever."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the symptoms",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಜ್ವರ",
+                  "right": "Fever"
+                },
+                {
+                  "left": "ತಲೆ ನೋವು",
+                  "right": "Headache"
+                },
+                {
+                  "left": "ಕೆಮ್ಮು",
+                  "right": "Cough"
+                },
+                {
+                  "left": "ನೆಗಡಿ",
+                  "right": "Cold / Runny nose"
+                }
+              ],
+              "correctAnswer": "{\"ಜ್ವರ\": \"Fever\", \"ತಲೆ ನೋವು\": \"Headache\", \"ಕೆಮ್ಮು\": \"Cough\", \"ನೆಗಡಿ\": \"Cold / Runny nose\"}",
+              "explanation": "These four words cover most everyday doctor visits."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Stomachache'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಹೊಟ್ಟೆ ನೋವು",
+              "options": [
+                "ಹೊಟ್ಟೆ ನೋವು (Hoṭṭe nōvu)",
+                "ತಲೆ ನೋವು (Tale nōvu)",
+                "ಕಾಲು ನೋವು (Kālu nōvu)",
+                "ಕೈ ನೋವು (Kai nōvu)"
+              ],
+              "correctAnswer": "ಹೊಟ್ಟೆ ನೋವು (Hoṭṭe nōvu)",
+              "explanation": "'Hoṭṭe' = stomach, 'nōvu' = pain."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "At the Clinic & Doctor",
+          "description": "Understand dosage instructions and doctor questions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಈ ಮಾತ್ರೆ ಊಟದ ನಂತರ ತಗೊಳ್ಳಿ' mean?",
+              "targetScript": "ಈ ಮಾತ್ರೆ ಊಟದ ನಂತರ ತಗೊಳ್ಳಿ",
+              "transliteration": "Ī mātre ūṭada nantara tagōḷḷi",
+              "ttsText": "ಈ ಮಾತ್ರೆ ಊಟದ ನಂತರ ತಗೊಳ್ಳಿ",
+              "options": [
+                "Take this tablet after food",
+                "Take this before breakfast",
+                "Don't eat spicy food",
+                "Drink cold water"
+              ],
+              "correctAnswer": "Take this tablet after food",
+              "explanation": "'Mātre' = tablet/pill, 'ūṭada nantara' = after food."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'How many days should I take this?'",
+              "targetScript": "ಎಷ್ಟು ___ ತಗೋಬೇಕು?",
+              "transliteration": "Eṣṭu ___ tagōbēku?",
+              "ttsText": "ಎಷ್ಟು ದಿನ ತಗೋಬೇಕು?",
+              "options": [
+                "ದಿನ",
+                "ರೂಪಾಯಿ",
+                "ಗಂಟೆ",
+                "ಮನೆ"
+              ],
+              "correctAnswer": "ದಿನ",
+              "explanation": "'Eṣṭu dina' = how many days."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ದಿನಕ್ಕೆ ಎರಡು ಸಲ",
+              "transliteration": "Dinakke eraḍu sala",
+              "ttsText": "ದಿನಕ್ಕೆ ಎರಡು ಸಲ",
+              "options": [
+                "Twice a day",
+                "Once a week",
+                "Every two hours",
+                "At night only"
+              ],
+              "correctAnswer": "Twice a day",
+              "explanation": "'Dinakke' = per day, 'eraḍu sala' = two times."
+            },
+            {
+              "orderIndex": 4,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Take rest for two days'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಎರಡು ದಿನ ವಿಶ್ರಾಂತಿ ತಗೊಳ್ಳಿ",
+              "options": [
+                "ಎರಡು",
+                "ದಿನ",
+                "ವಿಶ್ರಾಂತಿ",
+                "ತಗೊಳ್ಳಿ"
+              ],
+              "correctAnswer": "ಎರಡು ದಿನ ವಿಶ್ರಾಂತಿ ತಗೊಳ್ಳಿ",
+              "explanation": "'Vishrānti' (or 'resṭ') = rest."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "At the Medical Shop",
+          "description": "Ask for medicines, check availability, and get a bill",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಈ ಔಷಧಿ ಇದೆಯಾ?' mean?",
+              "targetScript": "ಈ ಔಷಧಿ ಇದೆಯಾ?",
+              "transliteration": "Ī auṣadhi ideyā?",
+              "ttsText": "ಈ ಔಷಧಿ ಇದೆಯಾ?",
+              "options": [
+                "Do you have this medicine?",
+                "How much is this?",
+                "Where is the hospital?",
+                "When does the shop close?"
+              ],
+              "correctAnswer": "Do you have this medicine?",
+              "explanation": "'Auṣadhi' = medicine; 'ideyā?' = is it available?"
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Give me one strip of tablets'",
+              "targetScript": "ಒಂದು ಶೀಟ್ ___ ಕೊಡಿ",
+              "transliteration": "Ondu shīṭ ___ koḍi",
+              "ttsText": "ಒಂದು ಶೀಟ್ ಮಾತ್ರೆ ಕೊಡಿ",
+              "options": [
+                "ಮಾತ್ರೆ",
+                "ಕಾಫಿ",
+                "ಪಾತ್ರೆ",
+                "ಬಟ್ಟೆ"
+              ],
+              "correctAnswer": "ಮಾತ್ರೆ",
+              "explanation": "'Ondu shīṭ mātre' is how people ask for a strip of tablets in Karnataka."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you ask 'Please give me a bill'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಬಿಲ್ ಕೊಡಿ",
+              "options": [
+                "ಬಿಲ್ ಕೊಡಿ (Bil koḍi)",
+                "ನೀರು ಕೊಡಿ (Nīru koḍi)",
+                "ದಾರಿ ಹೇಳಿ (Dāri hēḷi)",
+                "ಸರಿ ಬಿಡಿ (Sari biḍi)"
+              ],
+              "correctAnswer": "ಬಿಲ್ ಕೊಡಿ (Bil koḍi)",
+              "explanation": "Short, polite, and clear."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಬೇಗ ಗುಣವಾಗಲಿ",
+              "transliteration": "Bēga guṇavāgali",
+              "ttsText": "ಬೇಗ ಗುಣವಾಗಲಿ",
+              "options": [
+                "Get well soon",
+                "Take care of yourself",
+                "Good morning",
+                "See you later"
+              ],
+              "correctAnswer": "Get well soon",
+              "explanation": "A warm phrase to wish someone a speedy recovery!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 18,
+      "title": "Unit 18: Phone Calls, Deliveries & Errands",
+      "description": "Handle delivery calls, give landmarks, and run daily errands",
+      "colorHex": "#9333EA",
+      "guidebook": {
+        "tip": "Delivery partners in Bengaluru love clear, short Kannada directions: 'gēṭ hatra banni' (come near the gate), 'sekūrity ge koḍi' (give to security).",
+        "phrases": [
+          {
+            "script": "ಯಾರು ಮಾತಾಡ್ತಿರೋದು?",
+            "transliteration": "Yāru mātāḍtirōdu?",
+            "meaning": "Who is speaking?"
+          },
+          {
+            "script": "ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಾ ಇಲ್ಲ",
+            "transliteration": "Sariyāgi kēḷistā illa",
+            "meaning": "I can't hear properly"
+          },
+          {
+            "script": "ಗೇಟ್ ಹತ್ರ ಬನ್ನಿ",
+            "transliteration": "Gēṭ hatra banni",
+            "meaning": "Come near the gate"
+          },
+          {
+            "script": "ಸೆಕ್ಯೂರಿಟಿಗೆ ಕೊಡಿ",
+            "transliteration": "Sekyūriṭige koḍi",
+            "meaning": "Give it to security"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Phone Call Essentials",
+          "description": "Answer calls, handle bad signal, and promise a callback",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಹಲೋ, ಯಾರು ಮಾತಾಡ್ತಿರೋದು?' mean?",
+              "targetScript": "ಹಲೋ, ಯಾರು ಮಾತಾಡ್ತಿರೋದು?",
+              "transliteration": "Halō, yāru mātāḍtirōdu?",
+              "ttsText": "ಹಲೋ, ಯಾರು ಮಾತಾಡ್ತಿರೋದು?",
+              "options": [
+                "Hello, who is speaking?",
+                "Where are you calling from?",
+                "Call me back later",
+                "Wrong number"
+              ],
+              "correctAnswer": "Hello, who is speaking?",
+              "explanation": "'Mātāḍtirōdu' = who is speaking right now."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I can't hear you clearly'",
+              "targetScript": "ಸರಿಯಾಗಿ ___ ಇಲ್ಲ",
+              "transliteration": "Sariyāgi ___ illa",
+              "ttsText": "ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಾ ಇಲ್ಲ",
+              "options": [
+                "ಕೇಳಿಸ್ತಾ",
+                "ಬರ್ತೀನಿ",
+                "ಮಾಡ್ತೀನಿ",
+                "ಗೊತ್ತು"
+              ],
+              "correctAnswer": "ಕೇಳಿಸ್ತಾ",
+              "explanation": "'Kēḷistā illa' = not audible / can't hear."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I will call in five minutes'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಐದು ನಿಮಿಷದಲ್ಲಿ ಕಾಲ್ ಮಾಡ್ತೀನಿ",
+              "options": [
+                "ಐದು",
+                "ನಿಮಿಷದಲ್ಲಿ",
+                "ಕಾಲ್",
+                "ಮಾಡ್ತೀನಿ"
+              ],
+              "correctAnswer": "ಐದು ನಿಮಿಷದಲ್ಲಿ ಕಾಲ್ ಮಾಡ್ತೀನಿ",
+              "explanation": "'Aidu nimiṣadalli' = in five minutes."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ತಪ್ಪು ನಂಬರ್",
+              "transliteration": "Tappu nambar",
+              "ttsText": "ತಪ್ಪು ನಂಬರ್",
+              "options": [
+                "Wrong number",
+                "New number",
+                "My number",
+                "Phone is off"
+              ],
+              "correctAnswer": "Wrong number",
+              "explanation": "'Tappu' = wrong/mistake."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Guiding Delivery Partners",
+          "description": "Direct Swiggy, Zomato, and courier deliveries smoothly",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಮೇನ್ ಗೇಟ್ ಹತ್ರ ಬನ್ನಿ, ಕೆಳಗೆ ಬರ್ತೀನಿ' mean?",
+              "targetScript": "ಮೇನ್ ಗೇಟ್ ಹತ್ರ ಬನ್ನಿ, ಕೆಳಗೆ ಬರ್ತೀನಿ",
+              "transliteration": "Mēn gēṭ hatra banni, keḷage bartīni",
+              "ttsText": "ಮೇನ್ ಗೇಟ್ ಹತ್ರ ಬನ್ನಿ, ಕೆಳಗೆ ಬರ್ತೀನಿ",
+              "options": [
+                "Come near the main gate, I'll come down",
+                "Leave it at the door",
+                "Come to the third floor",
+                "I am not at home"
+              ],
+              "correctAnswer": "Come near the main gate, I'll come down",
+              "explanation": "'Hatra' = near, 'keḷage' = downstairs/down."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Please leave it with security'",
+              "targetScript": "ಸೆಕ್ಯೂರಿಟಿ ಹತ್ರ ___",
+              "transliteration": "Sekyūriṭi hatra ___",
+              "ttsText": "ಸೆಕ್ಯೂರಿಟಿ ಹತ್ರ ಕೊಡಿ",
+              "options": [
+                "ಕೊಡಿ",
+                "ಬೇಡ",
+                "ಹೋಗಲ್ಲ",
+                "ತಿನ್ನಿ"
+              ],
+              "correctAnswer": "ಕೊಡಿ",
+              "explanation": "'Sekyūriṭi hatra koḍi' or 'Sekyūriṭige koḍi' = give it to security."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Come straight and take a left'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಸೀದಾ ಬಂದು ಎಡಕ್ಕೆ ತಿರುಗಿ",
+              "options": [
+                "ಸೀದಾ ಬಂದು ಎಡಕ್ಕೆ ತಿರುಗಿ",
+                "ಬಲಕ್ಕೆ ಹೋಗಿ",
+                "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+                "ಮೇಲೆ ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ಸೀದಾ ಬಂದು ಎಡಕ್ಕೆ ತಿರುಗಿ",
+              "explanation": "'Sīdā bandu' = coming straight, 'eḍakke tirugi' = turn left."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the delivery words",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಕೆಳಗೆ",
+                  "right": "Downstairs"
+                },
+                {
+                  "left": "ಮೇಲೆ",
+                  "right": "Upstairs"
+                },
+                {
+                  "left": "ಹತ್ರ",
+                  "right": "Near"
+                },
+                {
+                  "left": "ಎದುರುಗಡೆ",
+                  "right": "Opposite / In front of"
+                }
+              ],
+              "correctAnswer": "{\"ಕೆಳಗೆ\": \"Downstairs\", \"ಮೇಲೆ\": \"Upstairs\", \"ಹತ್ರ\": \"Near\", \"ಎದುರುಗಡೆ\": \"Opposite / In front of\"}",
+              "explanation": "'Edurugaḍe' (opposite) is one of the best landmark words in Bengaluru."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Quick Errands & Payments",
+          "description": "Handle UPI, change, parcels, and signatures",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಯುಪಿಐ / ಫೋನ್‌ಪೇ ಇದೆಯಾ?' mean?",
+              "targetScript": "ಯುಪಿಐ / ಫೋನ್‌ಪೇ ಇದೆಯಾ?",
+              "transliteration": "Yūpi-ai / PhōnPē ideyā?",
+              "ttsText": "ಯುಪಿಐ ಇದೆಯಾ?",
+              "options": [
+                "Do you accept UPI / PhonePe?",
+                "Give me cash",
+                "Where is the ATM?",
+                "My phone died"
+              ],
+              "correctAnswer": "Do you accept UPI / PhonePe?",
+              "explanation": "You'll use this at every auto, darshini, and kirana store."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'I don't have change'",
+              "targetScript": "ನನ್ನ ಹತ್ರ ___ ಇಲ್ಲ",
+              "transliteration": "Nanna hatra ___ illa",
+              "ttsText": "ನನ್ನ ಹತ್ರ ಚಿಲ್ಲರೆ ಇಲ್ಲ",
+              "options": [
+                "ಚಿಲ್ಲರೆ",
+                "ನೀರು",
+                "ಮನೆ",
+                "ರಜೆ"
+              ],
+              "correctAnswer": "ಚಿಲ್ಲರೆ",
+              "explanation": "'Chillare' = loose change."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಇಲ್ಲಿ ಸಹಿ ಹಾಕಿ",
+              "transliteration": "Illi sahi hāki",
+              "ttsText": "ಇಲ್ಲಿ ಸಹಿ ಹಾಕಿ",
+              "options": [
+                "Please sign here",
+                "Write your name",
+                "Show your ID",
+                "Pay here"
+              ],
+              "correctAnswer": "Please sign here",
+              "explanation": "'Sahi hāki' = put a signature."
+            },
+            {
+              "orderIndex": 4,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'I have paid online'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾನು ಆನ್‌ಲೈನ್ ಪೇ ಮಾಡಿದ್ದೀನಿ",
+              "options": [
+                "ನಾನು",
+                "ಆನ್‌ಲೈನ್",
+                "ಪೇ",
+                "ಮಾಡಿದ್ದೀನಿ"
+              ],
+              "correctAnswer": "ನಾನು ಆನ್‌ಲೈನ್ ಪೇ ಮಾಡಿದ್ದೀನಿ",
+              "explanation": "'Pē māḍiddīni' = I have paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 19,
+      "title": "Unit 19: Friends, Plans & Bengaluru Slang",
+      "description": "Sound warm, fun, and genuinely local with friends",
+      "colorHex": "#EA580C",
+      "guidebook": {
+        "tip": "Bengaluru Kannada has iconic warm expressions: 'sakkath' (awesome), 'guru / machā' (bro/buddy), 'svalpa adjust māḍkōḷi' (please adjust a little), and 'haudā?' (really?).",
+        "phrases": [
+          {
+            "script": "ಸಖತ್ ಆಗಿದೆ!",
+            "transliteration": "Sakhat āgide!",
+            "meaning": "It's awesome!"
+          },
+          {
+            "script": "ಹೌದಾ?",
+            "transliteration": "Haudā?",
+            "meaning": "Oh really?"
+          },
+          {
+            "script": "ಸ್ವಲ್ಪ ಅಡ್ಜಸ್ಟ್ ಮಾಡ್ಕೊಳ್ಳಿ",
+            "transliteration": "Svalpa aḍjasṭ māḍkōḷḷi",
+            "meaning": "Please adjust a little"
+          },
+          {
+            "script": "ಏನ್ ಸಮಾಚಾರ?",
+            "transliteration": "Ēn samāchāra?",
+            "meaning": "What's the news? / What's up?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Making Plans with Friends",
+          "description": "Hang out, suggest places, and coordinate timings",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಏನ್ ಸಮಾಚಾರ, ಮಚಾ?' mean?",
+              "targetScript": "ಏನ್ ಸಮಾಚಾರ, ಮಚಾ?",
+              "transliteration": "Ēn samāchāra, machā?",
+              "ttsText": "ಏನ್ ಸಮಾಚಾರ, ಮಚಾ?",
+              "options": [
+                "What's up, buddy?",
+                "Where are you going?",
+                "Are you busy?",
+                "Goodbye friend"
+              ],
+              "correctAnswer": "What's up, buddy?",
+              "explanation": "'Ēn samāchāra?' literally means 'What's the news?' — the classic Kannada 'What's up?'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Let's all meet this evening'",
+              "targetScript": "ಇವತ್ತು ಸಂಜೆ ಎಲ್ಲರೂ ___",
+              "transliteration": "Ivattu sanje ellarū ___",
+              "ttsText": "ಇವತ್ತು ಸಂಜೆ ಎಲ್ಲರೂ ಸೇರೋಣ",
+              "options": [
+                "ಸೇರೋಣ",
+                "ಹೋಗಲ್ಲ",
+                "ಬೇಡ",
+                "ಗೊತ್ತಿಲ್ಲ"
+              ],
+              "correctAnswer": "ಸೇರೋಣ",
+              "explanation": "'Ellarū sērōṇa' = Let's all gather/meet up."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'Where shall we go today?'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ಇವತ್ತು ಎಲ್ಲಿಗೆ ಹೋಗೋಣ",
+              "options": [
+                "ಇವತ್ತು",
+                "ಎಲ್ಲಿಗೆ",
+                "ಹೋಗೋಣ",
+                "ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ಇವತ್ತು ಎಲ್ಲಿಗೆ ಹೋಗೋಣ",
+              "explanation": "'Ellige hōgōṇa?' = Where shall we go?"
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ನಾನು ರೆಡಿ ಇದ್ದೀನಿ",
+              "transliteration": "Nānu reḍi iddīni",
+              "ttsText": "ನಾನು ರೆಡಿ ಇದ್ದೀನಿ",
+              "options": [
+                "I am ready",
+                "I am late",
+                "Wait five minutes",
+                "I am tired"
+              ],
+              "correctAnswer": "I am ready",
+              "explanation": "Simple, natural, and everyday."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Iconic Bengaluru Expressions",
+          "description": "Understand and use sakkath, guru, and adjust māḍkōḷḷi",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ದೋಸೆ ಸಖತ್ ಆಗಿದೆ!' mean?",
+              "targetScript": "ದೋಸೆ ಸಖತ್ ಆಗಿದೆ!",
+              "transliteration": "Dōse sakhat āgide!",
+              "ttsText": "ದೋಸೆ ಸಖತ್ ಆಗಿದೆ!",
+              "options": [
+                "The dosa is awesome!",
+                "The dosa is too spicy",
+                "I want one dosa",
+                "The dosa is cold"
+              ],
+              "correctAnswer": "The dosa is awesome!",
+              "explanation": "'Sakhat' (often pronounced 'sakkath') is the ultimate Bengaluru compliment."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಸ್ವಲ್ಪ ಅಡ್ಜಸ್ಟ್ ಮಾಡ್ಕೊಳ್ಳಿ' mean?",
+              "targetScript": "ಸ್ವಲ್ಪ ಅಡ್ಜಸ್ಟ್ ಮಾಡ್ಕೊಳ್ಳಿ",
+              "transliteration": "Svalpa aḍjasṭ māḍkōḷḷi",
+              "ttsText": "ಸ್ವಲ್ಪ ಅಡ್ಜಸ್ಟ್ ಮಾಡ್ಕೊಳ್ಳಿ",
+              "options": [
+                "Please adjust a little",
+                "Please get off here",
+                "Pay the exact fare",
+                "Move your car"
+              ],
+              "correctAnswer": "Please adjust a little",
+              "explanation": "The unofficial motto of Bengaluru — heard on buses, autos, and with friends!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Relax, don't worry!'",
+              "targetScript": "___ ಮಾಡ್ಕೋಬೇಡಿ",
+              "transliteration": "___ māḍkōbēḍi",
+              "ttsText": "ಟೆನ್ಷನ್ ಮಾಡ್ಕೋಬೇಡಿ",
+              "options": [
+                "ಟೆನ್ಷನ್",
+                "ಊಟ",
+                "ಬಾಡಿಗೆ",
+                "ಮಳೆ"
+              ],
+              "correctAnswer": "ಟೆನ್ಷನ್",
+              "explanation": "'Ṭenṣan māḍkōbēḍi' = Don't stress / Don't worry."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the Bengaluru slang & expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಸಖತ್",
+                  "right": "Awesome / Super"
+                },
+                {
+                  "left": "ಗುರು / ಮಚಾ",
+                  "right": "Bro / Buddy"
+                },
+                {
+                  "left": "ಹೌದಾ?",
+                  "right": "Really?"
+                },
+                {
+                  "left": "ಏನ್ ಸಮಾಚಾರ?",
+                  "right": "What's up?"
+                }
+              ],
+              "correctAnswer": "{\"ಸಖತ್\": \"Awesome / Super\", \"ಗುರು / ಮಚಾ\": \"Bro / Buddy\", \"ಹೌದಾ?\": \"Really?\", \"ಏನ್ ಸಮಾಚಾರ?\": \"What's up?\"}",
+              "explanation": "Use 'guru/machā' with peers and friends, and 'sir/mēḍam/aṇṇa/akka' for polite respect."
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Warm Reactions & Politeness",
+          "description": "Keep conversations friendly with natural reactions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ತೊಂದರೆ ಇಲ್ಲ, ಬಿಡಿ' mean?",
+              "targetScript": "ತೊಂದರೆ ಇಲ್ಲ, ಬಿಡಿ",
+              "transliteration": "Tondare illa, biḍi",
+              "ttsText": "ತೊಂದರೆ ಇಲ್ಲ, ಬಿಡಿ",
+              "options": [
+                "No trouble at all, leave it",
+                "There is a big problem",
+                "Please help me",
+                "Wait outside"
+              ],
+              "correctAnswer": "No trouble at all, leave it",
+              "explanation": "'Tondare illa' = no trouble / no problem."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'You speak Kannada very well!'",
+              "targetScript": "ನೀವು ಕನ್ನಡ ತುಂಬಾ ___ ಮಾತಾಡ್ತೀರಾ",
+              "transliteration": "Nīvu Kannaḍa tumbā ___ mātāḍtīrā",
+              "ttsText": "ನೀವು ಕನ್ನಡ ತುಂಬಾ ಚೆನ್ನಾಗಿ ಮಾತಾಡ್ತೀರಾ",
+              "options": [
+                "ಚೆನ್ನಾಗಿ",
+                "ಬೇಡ",
+                "ಕಡಿಮೆ",
+                "ಗೊತ್ತಿಲ್ಲ"
+              ],
+              "correctAnswer": "ಚೆನ್ನಾಗಿ",
+              "explanation": "Wait until someone says this to you — you've earned it!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Nice meeting you'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಿಮ್ಮನ್ನ ಭೇಟಿ ಮಾಡಿ ಖುಷಿ ಆಯ್ತು",
+              "options": [
+                "ನಿಮ್ಮನ್ನ ಭೇಟಿ ಮಾಡಿ ಖುಷಿ ಆಯ್ತು",
+                "ನಾನು ಹೋಗ್ತೀನಿ",
+                "ಏನಾಯ್ತು?",
+                "ನಾಳೆ ಬನ್ನಿ"
+              ],
+              "correctAnswer": "ನಿಮ್ಮನ್ನ ಭೇಟಿ ಮಾಡಿ ಖುಷಿ ಆಯ್ತು",
+              "explanation": "'Bhēṭi māḍi khuṣi āytu' = Happy to have met you."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ಖಂಡಿತ ಬರ್ತೀನಿ",
+              "transliteration": "Khaṇḍita bartīni",
+              "ttsText": "ಖಂಡಿತ ಬರ್ತೀನಿ",
+              "options": [
+                "I will definitely come",
+                "Maybe I'll come",
+                "I can't come",
+                "I forgot"
+              ],
+              "correctAnswer": "I will definitely come",
+              "explanation": "'Khaṇḍita' = definitely / for sure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 20,
+      "title": "Unit 20: Real Conversations & Fluency Capstone",
+      "description": "Share opinions, tell stories, and celebrate Karnataka culture",
+      "colorHex": "#16A34A",
+      "guidebook": {
+        "tip": "You've reached the capstone! Practice sharing opinions ('nanna prakāra'), narrating past events, and using Karnataka cultural greetings.",
+        "phrases": [
+          {
+            "script": "ನನ್ನ ಪ್ರಕಾರ",
+            "transliteration": "Nanna prakāra",
+            "meaning": "In my opinion"
+          },
+          {
+            "script": "ಒಳ್ಳೆ ಯೋಚನೆ",
+            "transliteration": "Oḷḷe yōchane",
+            "meaning": "Good idea"
+          },
+          {
+            "script": "ನಿನ್ನೆ ಏನಾಯ್ತು ಗೊತ್ತಾ?",
+            "transliteration": "Ninne ēnāytu gottā?",
+            "meaning": "Do you know what happened yesterday?"
+          },
+          {
+            "script": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು",
+            "transliteration": "Kannaḍa Rājyōtsavada shubhāshayagaḷu",
+            "meaning": "Happy Kannada Rajyotsava!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Sharing Opinions & Advice",
+          "description": "Express your thoughts politely in discussions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನನ್ನ ಪ್ರಕಾರ ಇದು ಒಳ್ಳೆ ಯೋಚನೆ' mean?",
+              "targetScript": "ನನ್ನ ಪ್ರಕಾರ ಇದು ಒಳ್ಳೆ ಯೋಚನೆ",
+              "transliteration": "Nanna prakāra idu oḷḷe yōchane",
+              "ttsText": "ನನ್ನ ಪ್ರಕಾರ ಇದು ಒಳ್ಳೆ ಯೋಚನೆ",
+              "options": [
+                "In my opinion, this is a good idea",
+                "I disagree with you",
+                "Who told you this?",
+                "Let's think later"
+              ],
+              "correctAnswer": "In my opinion, this is a good idea",
+              "explanation": "'Nanna prakāra' = according to me / in my opinion."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'What do you think?'",
+              "targetScript": "ನಿಮಗೆ ಏನು ___?",
+              "transliteration": "Nimage ēnu ___?",
+              "ttsText": "ನಿಮಗೆ ಏನು ಅನ್ನಿಸುತ್ತೆ?",
+              "options": [
+                "ಅನ್ನಿಸುತ್ತೆ",
+                "ಬೇಡ",
+                "ಆಯ್ತು",
+                "ಗೊತ್ತಿಲ್ಲ"
+              ],
+              "correctAnswer": "ಅನ್ನಿಸುತ್ತೆ",
+              "explanation": "'Annisutte' (spoken 'ansutte') = seems / feels / thinks."
+            },
+            {
+              "orderIndex": 3,
+              "type": "WORD_BANK",
+              "promptText": "Build: 'We should try once'",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನಾವು ಒಂದ್ಸಲ ಟ್ರೈ ಮಾಡಬೇಕು",
+              "options": [
+                "ನಾವು",
+                "ಒಂದ್ಸಲ",
+                "ಟ್ರೈ",
+                "ಮಾಡಬೇಕು"
+              ],
+              "correctAnswer": "ನಾವು ಒಂದ್ಸಲ ಟ್ರೈ ಮಾಡಬೇಕು",
+              "explanation": "'Ondsala' = once; 'māḍabēku' = should do."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ನೀವು ಹೇಳಿದ್ದು ಸರಿ ಇದೆ",
+              "transliteration": "Nīvu hēḷiddu sari ide",
+              "ttsText": "ನೀವು ಹೇಳಿದ್ದು ಸರಿ ಇದೆ",
+              "options": [
+                "What you said is right",
+                "Please repeat that",
+                "I didn't hear you",
+                "That is wrong"
+              ],
+              "correctAnswer": "What you said is right",
+              "explanation": "'Hēḷiddu' = what (you) said."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Telling a Short Story",
+          "description": "Narrate what happened using past tense and transitions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ನಿನ್ನೆ ಏನಾಯ್ತು ಗೊತ್ತಾ?' mean?",
+              "targetScript": "ನಿನ್ನೆ ಏನಾಯ್ತು ಗೊತ್ತಾ?",
+              "transliteration": "Ninne ēnāytu gottā?",
+              "ttsText": "ನಿನ್ನೆ ಏನಾಯ್ತು ಗೊತ್ತಾ?",
+              "options": [
+                "Do you know what happened yesterday?",
+                "What will happen tomorrow?",
+                "Where were you yesterday?",
+                "Why are you laughing?"
+              ],
+              "correctAnswer": "Do you know what happened yesterday?",
+              "explanation": "The classic way to kick off a story with friends!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'First we went to Lalbagh, then we had breakfast'",
+              "targetScript": "ಮೊದಲು ಲಾಲ್‌ಬಾಗ್‌ಗೆ ಹೋದ್ವಿ, ___ ತಿಂಡಿ ತಿಂದ್ವಿ",
+              "transliteration": "Modalu Lālbāg-ge hōdvi, ___ tiṇḍi tindvi",
+              "ttsText": "ಮೊದಲು ಲಾಲ್‌ಬಾಗ್‌ಗೆ ಹೋದ್ವಿ, ಆಮೇಲೆ ತಿಂಡಿ ತಿಂದ್ವಿ",
+              "options": [
+                "ಆಮೇಲೆ",
+                "ಬೇಡ",
+                "ಯಾಕಂದ್ರೆ",
+                "ಕಿಂತ"
+              ],
+              "correctAnswer": "ಆಮೇಲೆ",
+              "explanation": "'-vi' at the end of past verbs ('hōdvi', 'tindvi') means 'we did'!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate:",
+              "targetScript": "ತುಂಬಾ ಮಜಾ ಬಂತು!",
+              "transliteration": "Tumbā majā bantu!",
+              "ttsText": "ತುಂಬಾ ಮಜಾ ಬಂತು!",
+              "options": [
+                "It was so much fun!",
+                "It was boring",
+                "It started raining",
+                "We got lost"
+              ],
+              "correctAnswer": "It was so much fun!",
+              "explanation": "'Majā bantu' = had a blast / great fun."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the storytelling verbs ('we ...')",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ಹೋದ್ವಿ",
+                  "right": "We went"
+                },
+                {
+                  "left": "ಬಂದ್ವಿ",
+                  "right": "We came"
+                },
+                {
+                  "left": "ತಿಂದ್ವಿ",
+                  "right": "We ate"
+                },
+                {
+                  "left": "ನೋಡಿದ್ವಿ",
+                  "right": "We saw"
+                }
+              ],
+              "correctAnswer": "{\"ಹೋದ್ವಿ\": \"We went\", \"ಬಂದ್ವಿ\": \"We came\", \"ತಿಂದ್ವಿ\": \"We ate\", \"ನೋಡಿದ್ವಿ\": \"We saw\"}",
+              "explanation": "In spoken Kannada, past tense 'we' ends in '-dvi'!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 3,
+          "title": "Karnataka Culture & Festivals",
+          "description": "Greet people warmly on Ugadi, Dasara, and Rajyotsava",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does 'ಯುಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು!' mean?",
+              "targetScript": "ಯುಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು!",
+              "transliteration": "Yugādi habbada shubhāshayagaḷu!",
+              "ttsText": "ಯುಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು!",
+              "options": [
+                "Happy Ugadi festival!",
+                "When is Ugadi?",
+                "Come to our house",
+                "Happy Birthday!"
+              ],
+              "correctAnswer": "Happy Ugadi festival!",
+              "explanation": "'Habba' = festival, 'shubhāshayagaḷu' = warm wishes."
+            },
+            {
+              "orderIndex": 2,
+              "type": "FILL_IN_BLANK",
+              "promptText": "Complete: 'Happy Birthday!'",
+              "targetScript": "ಹುಟ್ಟುಹಬ್ಬದ ___!",
+              "transliteration": "Huṭṭuhabbada ___!",
+              "ttsText": "ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು!",
+              "options": [
+                "ಶುಭಾಶಯಗಳು",
+                "ಧನ್ಯವಾದಗಳು",
+                "ಬಾಡಿಗೆ",
+                "ಸಮಾಚಾರ"
+              ],
+              "correctAnswer": "ಶುಭಾಶಯಗಳು",
+              "explanation": "'Huṭṭuhabba' = birthday."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I love Bengaluru'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ನನಗೆ ಬೆಂಗಳೂರು ತುಂಬಾ ಇಷ್ಟ",
+              "options": [
+                "ನನಗೆ ಬೆಂಗಳೂರು ತುಂಬಾ ಇಷ್ಟ",
+                "ನಾನು ಬೆಂಗಳೂರಿಗೆ ಹೋಗ್ತೀನಿ",
+                "ಬೆಂಗಳೂರು ದೊಡ್ಡದು",
+                "ಇದು ಬೆಂಗಳೂರು"
+              ],
+              "correctAnswer": "ನನಗೆ ಬೆಂಗಳೂರು ತುಂಬಾ ಇಷ್ಟ",
+              "explanation": "'Nanage ... tumbā iṣṭa' = I really like / love ..."
+            },
+            {
+              "orderIndex": 4,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Capstone! What does 'ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ!' mean?",
+              "targetScript": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ!",
+              "transliteration": "Sirigannaḍaṁ gelge!",
+              "ttsText": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ!",
+              "options": [
+                "May prosperous Kannada triumph!",
+                "Welcome to Karnataka",
+                "Good night everyone",
+                "Thank you very much"
+              ],
+              "correctAnswer": "May prosperous Kannada triumph!",
+              "explanation": "A beloved cultural motto celebrating the beauty of Kannada. Congrats on completing all 20 units!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "languageCode": "kn",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Filter Coffee in Bengaluru",
+      "nativeTitle": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಫಿಲ್ಟರ್ ಕಾಫಿ",
+      "subtitle": "Order coffee, ask the price, and chat politely at a local darshini.",
+      "emoji": "☕",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Asha",
+          "avatar": "👩🏽",
+          "script": "ನಮಸ್ಕಾರ ಅಣ್ಣ!",
+          "transliteration": "Namaskāra aṇṇa!",
+          "translation": "Hello brother!"
+        },
+        {
+          "speaker": "Server",
+          "avatar": "👨🏽‍🍳",
+          "script": "ನಮಸ್ಕಾರ ಮೇಡಂ, ಏನು ಬೇಕು?",
+          "transliteration": "Namaskāra mēḍaṁ, ēnu bēku?",
+          "translation": "Hello madam, what would you like?"
+        },
+        {
+          "speaker": "Asha",
+          "avatar": "👩🏽",
+          "script": "ಒಂದು ಫಿಲ್ಟರ್ ಕಾಫಿ ಕೊಡಿ, ಸಕ್ಕರೆ ಕಡಿಮೆ.",
+          "transliteration": "Ondu philṭar kāphi koḍi, sakkare kaḍime.",
+          "translation": "Please give one filter coffee, less sugar.",
+          "question": {
+            "prompt": "How did Asha ask for her coffee?",
+            "options": [
+              "With less sugar",
+              "With extra ice",
+              "Two cups of tea"
+            ],
+            "correctAnswer": "With less sugar"
+          }
+        },
+        {
+          "speaker": "Server",
+          "avatar": "👨🏽‍🍳",
+          "script": "ಸರಿ ಮೇಡಂ, ತಗೊಳ್ಳಿ ಬಿಸಿ ಕಾಫಿ.",
+          "transliteration": "Sari mēḍaṁ, tagoḷḷi bisi kāphi.",
+          "translation": "Okay madam, please take this hot coffee."
+        },
+        {
+          "speaker": "Asha",
+          "avatar": "👩🏽",
+          "script": "ಇದು ಎಷ್ಟು? ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ!",
+          "transliteration": "Idu eṣṭu? Tumbā cennāgide!",
+          "translation": "How much is this? It is very good!",
+          "question": {
+            "prompt": "What does 'ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ' mean?",
+            "options": [
+              "It is very good",
+              "It is too cold",
+              "Where is the exit?"
+            ],
+            "correctAnswer": "It is very good"
+          }
+        },
+        {
+          "speaker": "Server",
+          "avatar": "👨🏽‍🍳",
+          "script": "ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಮೇಡಂ. ಧನ್ಯವಾದಗಳು!",
+          "transliteration": "Ippattu rūpāyi mēḍaṁ. Dhanyavādagaḷu!",
+          "translation": "Twenty rupees madam. Thank you!"
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto Ride to MG Road",
+      "nativeTitle": "ಎಂ.ಜಿ. ರೋಡ್‌ಗೆ ಆಟೋ",
+      "subtitle": "Ask for a ride, give simple directions, and stop at your destination.",
+      "emoji": "🛺",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Ravi",
+          "avatar": "👨🏽",
+          "script": "ಅಣ್ಣ, ಎಂ.ಜಿ. ರೋಡ್ ಬರ್ತೀರಾ?",
+          "transliteration": "Aṇṇa, M.G. Rōḍ bartīrā?",
+          "translation": "Brother, will you come to MG Road?"
+        },
+        {
+          "speaker": "Auto Driver",
+          "avatar": "🧑🏽‍✈️",
+          "script": "ಹೌದು ಸರ್, ಬನ್ನಿ ಕೂತ್ಕೊಳ್ಳಿ.",
+          "transliteration": "Haudu sar, banni kūtkōḷḷi.",
+          "translation": "Yes sir, please come and sit."
+        },
+        {
+          "speaker": "Ravi",
+          "avatar": "👨🏽",
+          "script": "ಮುಂದೆ ಬಲಕ್ಕೆ ತಿರುಗಿ.",
+          "transliteration": "Munde balakke tirugi.",
+          "translation": "Turn right ahead.",
+          "question": {
+            "prompt": "Which way did Ravi ask the driver to turn?",
+            "options": [
+              "Right (ಬಲಕ್ಕೆ)",
+              "Left (ಎಡಕ್ಕೆ)",
+              "Go back"
+            ],
+            "correctAnswer": "Right (ಬಲಕ್ಕೆ)"
+          }
+        },
+        {
+          "speaker": "Auto Driver",
+          "avatar": "🧑🏽‍✈️",
+          "script": "ಸರಿ ಸರ್. ಎಲ್ಲಿ ನಿಲ್ಲಿಸಬೇಕು?",
+          "transliteration": "Sari sar. Elli nillisabēku?",
+          "translation": "Okay sir. Where should I stop?"
+        },
+        {
+          "speaker": "Ravi",
+          "avatar": "👨🏽",
+          "script": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ. ಧನ್ಯವಾದಗಳು ಅಣ್ಣ!",
+          "transliteration": "Illi nillisi. Dhanyavādagaḷu aṇṇa!",
+          "translation": "Stop here. Thank you brother!",
+          "question": {
+            "prompt": "How do you say 'Stop here' in Kannada?",
+            "options": [
+              "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ (Illi nillisi)",
+              "ಬನ್ನಿ (Banni)",
+              "ಹೌದು (Haudu)"
+            ],
+            "correctAnswer": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ (Illi nillisi)"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Shopping at Commercial Street",
+      "nativeTitle": "ಕಮರ್ಷಿಯಲ್ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿ ಶಾಪಿಂಗ್",
+      "subtitle": "Ask to see other options, bargain politely, and pay with change.",
+      "emoji": "🛍️",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ಅಕ್ಕ, ಈ ಬ್ಯಾಗ್ ಎಷ್ಟು?",
+          "transliteration": "Akka, ī byāg eṣṭu?",
+          "translation": "Sister, how much is this bag?"
+        },
+        {
+          "speaker": "Shopkeeper",
+          "avatar": "👩🏽‍💼",
+          "script": "ಐನೂರು ರೂಪಾಯಿ ಮೇಡಂ. ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.",
+          "transliteration": "Ainūru rūpāyi mēḍaṁ. Tumbā cennāgide.",
+          "translation": "Five hundred rupees madam. It is very nice."
+        },
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ ಅಕ್ಕ.",
+          "transliteration": "Svalpa kaḍime māḍi akka.",
+          "translation": "Please reduce the price a little, sister.",
+          "question": {
+            "prompt": "What is Meera asking?",
+            "options": [
+              "For a small discount",
+              "For water",
+              "For the exit"
+            ],
+            "correctAnswer": "For a small discount"
+          }
+        },
+        {
+          "speaker": "Shopkeeper",
+          "avatar": "👩🏽‍💼",
+          "script": "ಸರಿ, ನಾನೂರು ರೂಪಾಯಿ ಕೊಡಿ.",
+          "transliteration": "Sari, nānūru rūpāyi koḍi.",
+          "translation": "Okay, give four hundred rupees."
+        },
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ಧನ್ಯವಾದಗಳು! ನಿಮ್ಮ ಹತ್ತಿರ ಚಿಲ್ಲರೆ ಇದೆಯಾ?",
+          "transliteration": "Dhanyavādagaḷu! Nimma hattira cillare ideyā?",
+          "translation": "Thank you! Do you have change?",
+          "question": {
+            "prompt": "What does 'ಚಿಲ್ಲರೆ' (cillare) mean?",
+            "options": [
+              "Loose change",
+              "A receipt",
+              "A larger bag"
+            ],
+            "correctAnswer": "Loose change"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Sudden Bengaluru Rain",
+      "nativeTitle": "ಬೆಂಗಳೂರಿನ ದಿಢೀರ್ ಮಳೆ",
+      "subtitle": "Chat with a colleague about evening rain and hot bajjis.",
+      "emoji": "🌧️",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽‍💻",
+          "script": "ನೋಡಿ, ಹೊರಗೆ ಜೋರಾಗಿ ಮಳೆ ಬರ್ತಾ ಇದೆ!",
+          "transliteration": "Nōḍi, horage jōrāgi maḷe bartā ide!",
+          "translation": "Look, it is raining heavily outside!"
+        },
+        {
+          "speaker": "Divya",
+          "avatar": "👩🏽‍💻",
+          "script": "ಹೌದು! ಈಗ ತುಂಬಾ ಚಳಿ ಆಗ್ತಾ ಇದೆ.",
+          "transliteration": "Haudu! Īga tumbā caḷi āgtā ide.",
+          "translation": "Yes! It is getting very cold now."
+        },
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽‍💻",
+          "script": "ಬನ್ನಿ, ಬಿಸಿ ಚಹಾ ಕುಡಿಯೋಣ!",
+          "transliteration": "Banni, bisi cahā kuḍiyōṇa!",
+          "translation": "Come, let's drink hot tea!",
+          "question": {
+            "prompt": "What does Karthik suggest?",
+            "options": [
+              "Drinking hot tea",
+              "Going for a swim",
+              "Calling a cab"
+            ],
+            "correctAnswer": "Drinking hot tea"
+          }
+        },
+        {
+          "speaker": "Divya",
+          "avatar": "👩🏽‍💻",
+          "script": "ಸೂಪರ್ ಐಡಿಯಾ! ಹೋಗೋಣ.",
+          "transliteration": "Sūpar aiḍiyā! Hōgōṇa.",
+          "translation": "Super idea! Let's go."
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Meeting a New Neighbor",
+      "nativeTitle": "ಹೊಸ ನೆರೆಯವರ ಪರಿಚಯ",
+      "subtitle": "Greet your neighbor warmly and share that you're learning Kannada.",
+      "emoji": "🏠",
+      "xpReward": 45,
+      "dialogue": [
+        {
+          "speaker": "Neighbor",
+          "avatar": "👴🏽",
+          "script": "ನಮಸ್ಕಾರ! ನೀವು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀರಾ?",
+          "transliteration": "Namaskāra! Nīvu hosadāgi bandiddīrā?",
+          "translation": "Hello! Have you newly moved in?"
+        },
+        {
+          "speaker": "You",
+          "avatar": "😊",
+          "script": "ಹೌದು ಸರ್! ನಾನು ಕನ್ನಡ ಕಲಿತಾ ಇದ್ದೀನಿ.",
+          "transliteration": "Haudu sar! Nānu Kannaḍa kalitā iddīni.",
+          "translation": "Yes sir! I am learning Kannada."
+        },
+        {
+          "speaker": "Neighbor",
+          "avatar": "👴🏽",
+          "script": "ತುಂಬಾ ಖುಷಿ ಆಯ್ತು! ಊಟ ಆಯ್ತಾ?",
+          "transliteration": "Tumbā khuṣi āytu! Ūṭa āytā?",
+          "translation": "Very happy to hear that! Have you eaten?",
+          "question": {
+            "prompt": "How did the neighbor react?",
+            "options": [
+              "He was very happy (ತುಂಬಾ ಖುಷಿ)",
+              "He was busy",
+              "He asked for directions"
+            ],
+            "correctAnswer": "He was very happy (ತುಂಬಾ ಖುಷಿ)"
+          }
+        },
+        {
+          "speaker": "You",
+          "avatar": "😊",
+          "script": "ಆಯ್ತು ಸರ್. ಮತ್ತೆ ಸಿಗೋಣ!",
+          "transliteration": "Āytu sar. Matte sigōṇa!",
+          "translation": "Yes sir, I have. See you again!"
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Office Chai & Standup",
+      "nativeTitle": "ಆಫೀಸ್ ಚಹಾ ಬ್ರೇಕ್",
+      "subtitle": "Chat with a colleague about work, traffic, and coffee",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽",
+          "script": "ಹೇ, ತಿಂಡಿ ಆಯ್ತಾ?",
+          "transliteration": "Hē, tiṇḍi āytā?",
+          "translation": "Hey, did you have breakfast?"
+        },
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ಇನ್ನೂ ಇಲ್ಲ! ಇವತ್ತು ಸಿಕ್ಕಾಪಟ್ಟೆ ಟ್ರಾಫಿಕ್ ಇತ್ತು.",
+          "transliteration": "Innū illa! Ivattu sikkāpaṭṭe ṭrāfik ittu.",
+          "translation": "Not yet! There was crazy traffic today.",
+          "question": {
+            "prompt": "Why hasn't Meera eaten breakfast yet?",
+            "options": [
+              "Heavy traffic made her late",
+              "The canteen was closed",
+              "She is fasting"
+            ],
+            "correctAnswer": "Heavy traffic made her late"
+          }
+        },
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽",
+          "script": "ಸರಿ, ಮೀಟಿಂಗ್ ಆದ್ಮೇಲೆ ಕಾಫಿ ಕುಡಿಯೋಕೆ ಹೋಗೋಣ್ವಾ?",
+          "transliteration": "Sari, mīṭing ādmele kāfi kuḍiyōke hōgōṇvā?",
+          "translation": "Okay, after the meeting shall we go for coffee?"
+        },
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ಖಂಡಿತ! ಹನ್ನೊಂದು ಗಂಟೆಗೆ ಸಿಗೋಣ.",
+          "transliteration": "Khaṇḍita! Hannondu gaṇṭege sigōṇa.",
+          "translation": "Definitely! Let's meet at 11 o'clock.",
+          "question": {
+            "prompt": "When will they meet for coffee?",
+            "options": [
+              "At 11 o'clock after the meeting",
+              "Tomorrow morning",
+              "Right now"
+            ],
+            "correctAnswer": "At 11 o'clock after the meeting"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "House Hunting in Indiranagar",
+      "nativeTitle": "ಇಂದಿರಾನಗರದಲ್ಲಿ ಮನೆ",
+      "subtitle": "Ask a landlord about rent, water, and metro distance",
+      "emoji": "🏠",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Arjun",
+          "avatar": "👨🏽",
+          "script": "ನಮಸ್ಕಾರ ಅಂಕಲ್, ಈ ಮನೆ ಬಾಡಿಗೆಗೆ ಇದೆಯಾ?",
+          "transliteration": "Namaskāra aṅkal, ī mane bāḍigege ideyā?",
+          "translation": "Hello uncle, is this house available for rent?"
+        },
+        {
+          "speaker": "Owner",
+          "avatar": "🧑🏽",
+          "script": "ಹೌದು, ಒಳಗೆ ಬಂದು ನೋಡಿ. ಮೆಟ್ರೋ ಹತ್ರ ಇದೆ.",
+          "transliteration": "Haudu, oḷage bandu nōḍi. Meṭrō hatra ide.",
+          "translation": "Yes, come inside and take a look. The metro is nearby.",
+          "question": {
+            "prompt": "What convenience does the owner mention?",
+            "options": [
+              "The metro is nearby",
+              "Free Wi-Fi",
+              "A swimming pool"
+            ],
+            "correctAnswer": "The metro is nearby"
+          }
+        },
+        {
+          "speaker": "Arjun",
+          "avatar": "👨🏽",
+          "script": "ಮನೆ ಚೆನ್ನಾಗಿದೆ! ತಿಂಗಳಿಗೆ ಬಾಡಿಗೆ ಎಷ್ಟು?",
+          "transliteration": "Mane chennāgide! Tiṅgaḷige bāḍige eṣṭu?",
+          "translation": "The house is nice! How much is the rent per month?"
+        },
+        {
+          "speaker": "Owner",
+          "avatar": "🧑🏽",
+          "script": "ಇಪ್ಪತ್ತು ಸಾವಿರ. ನೀರು ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆ ಬರುತ್ತೆ.",
+          "transliteration": "Ippattu sāvira. Nīru ippatnālku gaṇṭe barutte.",
+          "translation": "Twenty thousand. Water comes 24 hours.",
+          "question": {
+            "prompt": "What does the owner say about water?",
+            "options": [
+              "Water is available 24 hours",
+              "Water only comes in the morning",
+              "Tenants buy tankers"
+            ],
+            "correctAnswer": "Water is available 24 hours"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Visiting a Bengaluru Clinic",
+      "nativeTitle": "ಕ್ಲಿನಿಕ್ ಭೇಟಿ",
+      "subtitle": "Explain fever and throat pain to a friendly doctor",
+      "emoji": "🩺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Doctor",
+          "avatar": "👩🏽‍⚕️",
+          "script": "ಬನ್ನಿ ಕೂತ್ಕೊಳ್ಳಿ, ಏನಾಗ್ತಿದೆ?",
+          "transliteration": "Banni kūtkōḷḷi, ēnāgtide?",
+          "translation": "Come sit down, what's going on?"
+        },
+        {
+          "speaker": "Priya",
+          "avatar": "👩🏽",
+          "script": "ನಿನ್ನೆಯಿಂದ ನನಗೆ ಜ್ವರ ಮತ್ತು ಗಂಟಲು ನೋವು ಇದೆ.",
+          "transliteration": "Ninneyinda nanage jvara mattu gaṇṭalu nōvu ide.",
+          "translation": "Since yesterday I have a fever and sore throat.",
+          "question": {
+            "prompt": "What symptoms does Priya have?",
+            "options": [
+              "Fever and sore throat",
+              "Stomachache only",
+              "Back pain"
+            ],
+            "correctAnswer": "Fever and sore throat"
+          }
+        },
+        {
+          "speaker": "Doctor",
+          "avatar": "👩🏽‍⚕️",
+          "script": "ಭಯ ಬೇಡ. ಈ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಲ ಊಟದ ನಂತರ ತಗೊಳ್ಳಿ.",
+          "transliteration": "Bhaya bēḍa. Ī mātre dinakke eraḍu sala ūṭada nantara tagōḷḷi.",
+          "translation": "Don't worry. Take this tablet twice a day after food."
+        },
+        {
+          "speaker": "Priya",
+          "avatar": "👩🏽",
+          "script": "ಸರಿ ಡಾಕ್ಟರ್, ಧನ್ಯವಾದಗಳು.",
+          "transliteration": "Sari ḍākṭar, dhanyavādagaḷu.",
+          "translation": "Okay doctor, thank you.",
+          "question": {
+            "prompt": "How should Priya take the tablet?",
+            "options": [
+              "Twice a day after food",
+              "Once before breakfast",
+              "Only at midnight"
+            ],
+            "correctAnswer": "Twice a day after food"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Delivery at the Apartment Gate",
+      "nativeTitle": "ಗೇಟ್ ಹತ್ರ ಡೆಲಿವರಿ",
+      "subtitle": "Guide a food delivery partner over a quick phone call",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Delivery",
+          "avatar": "👨🏽",
+          "script": "ಹಲೋ ಸರ್, ನಾನು ನಿಮ್ಮ ಬಿಲ್ಡಿಂಗ್ ಹತ್ರ ಬಂದಿದ್ದೀನಿ.",
+          "transliteration": "Halō sar, nānu nimma bilḍiṅg hatra bandiddīni.",
+          "translation": "Hello sir, I have reached near your building."
+        },
+        {
+          "speaker": "Rohan",
+          "avatar": "🧑🏽",
+          "script": "ಸೀದಾ ಬಂದು ಎಡಕ್ಕೆ ತಿರುಗಿ, ಮೇನ್ ಗೇಟ್ ಕಾಣಿಸುತ್ತೆ.",
+          "transliteration": "Sīdā bandu eḍakke tirugi, mēn gēṭ kāṇisutte.",
+          "translation": "Come straight and turn left, you'll see the main gate.",
+          "question": {
+            "prompt": "Which direction does Rohan tell the delivery partner to turn?",
+            "options": [
+              "Turn left",
+              "Turn right",
+              "Go back"
+            ],
+            "correctAnswer": "Turn left"
+          }
+        },
+        {
+          "speaker": "Delivery",
+          "avatar": "👨🏽",
+          "script": "ಆಯ್ತು ಸರ್, ಮೇನ್ ಗೇಟ್ ಹತ್ರ ಇದ್ದೀನಿ.",
+          "transliteration": "Āytu sar, mēn gēṭ hatra iddīni.",
+          "translation": "Done sir, I am at the main gate."
+        },
+        {
+          "speaker": "Rohan",
+          "avatar": "🧑🏽",
+          "script": "ಆನ್‌ಲೈನ್ ಪೇ ಮಾಡಿದ್ದೀನಿ. ಸೆಕ್ಯೂರಿಟಿಗೆ ಕೊಡಿ, ಥ್ಯಾಂಕ್ಸ್!",
+          "transliteration": "Ān-lain pē māḍiddīni. Sekyūriṭige koḍi, thyāṅks!",
+          "translation": "I've paid online. Please give it to security, thanks!",
+          "question": {
+            "prompt": "Where should the delivery partner leave the order?",
+            "options": [
+              "With security",
+              "On the terrace",
+              "At the shop"
+            ],
+            "correctAnswer": "With security"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Rajyotsava Dinner with Friends",
+      "nativeTitle": "ರಾಜ್ಯೋತ್ಸವ ಊಟ",
+      "subtitle": "Celebrate Kannada Rajyotsava and speak full Kannada with friends",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Ananya",
+          "avatar": "👩🏽",
+          "script": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು! ಏನ್ ಸಮಾಚಾರ?",
+          "transliteration": "Kannaḍa Rājyōtsavada shubhāshayagaḷu! Ēn samāchāra?",
+          "translation": "Happy Kannada Rajyotsava! What's up?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "ನಿಮಗೂ ಶುಭಾಶಯಗಳು! ಇವತ್ತು ಸಂಜೆ ಎಲ್ಲರೂ ಊಟಕ್ಕೆ ಸೇರೋಣ್ವಾ?",
+          "transliteration": "Nimagū shubhāshayagaḷu! Ivattu sanje ellarū ūṭakke sērōṇvā?",
+          "translation": "Happy wishes to you too! Shall we all meet for dinner this evening?",
+          "question": {
+            "prompt": "What does Venkat suggest for the evening?",
+            "options": [
+              "Everyone meeting for dinner",
+              "Going to the airport",
+              "Working overtime"
+            ],
+            "correctAnswer": "Everyone meeting for dinner"
+          }
+        },
+        {
+          "speaker": "Ananya",
+          "avatar": "👩🏽",
+          "script": "ಒಳ್ಳೆ ಯೋಚನೆ! ನೀವು ಕನ್ನಡ ತುಂಬಾ ಚೆನ್ನಾಗಿ ಮಾತಾಡ್ತೀರಾ!",
+          "transliteration": "Oḷḷe yōchane! Nīvu Kannaḍa tumbā chennāgi mātāḍtīrā!",
+          "translation": "Great idea! You speak Kannada really well!"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "ಧನ್ಯವಾದಗಳು! ನನಗೆ ಬೆಂಗಳೂರು ಮತ್ತು ಕನ್ನಡ ತುಂಬಾ ಇಷ್ಟ.",
+          "transliteration": "Dhanyavādagaḷu! Nanage Beṅgaḷūru mattu Kannaḍa tumbā iṣṭa.",
+          "translation": "Thank you! I really love Bengaluru and Kannada.",
+          "question": {
+            "prompt": "What compliment does Ananya give?",
+            "options": [
+              "You speak Kannada really well",
+              "You cook great dosa",
+              "You arrived early"
+            ],
+            "correctAnswer": "You speak Kannada really well"
+          }
+        }
+      ]
+    }
+  ]
+}

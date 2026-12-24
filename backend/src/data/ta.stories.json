@@ -1,0 +1,249 @@
+{
+  "languageCode": "ta",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Filter Kaapi in Mylapore",
+      "nativeTitle": "மயிலாப்பூர் ஃபில்டர் காபி",
+      "subtitle": "Order classic Chennai coffee and tiffin",
+      "emoji": "☕",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽",
+          "script": "வணக்கம்! ஒரு ஃபில்டர் காபி கொடுங்க.",
+          "transliteration": "Vaṇakkam! Oru filṭar kāpi koḍuṅga.",
+          "translation": "Hello! Give me one filter coffee."
+        },
+        {
+          "speaker": "Vendor",
+          "avatar": "🧑🏽‍🍳",
+          "script": "சர்க்கரை கம்மியா போடட்டுமா?",
+          "transliteration": "Sarkarai kammiyā pōḍaṭṭumā?",
+          "translation": "Shall I add less sugar?",
+          "question": {
+            "prompt": "What does the vendor ask?",
+            "options": [
+              "About sugar level",
+              "About spice level",
+              "About water"
+            ],
+            "correctAnswer": "About sugar level"
+          }
+        },
+        {
+          "speaker": "Karthik",
+          "avatar": "👨🏽",
+          "script": "ஆமா அண்ணா, நன்றி!",
+          "transliteration": "Āmā aṇṇā, naṉṟi!",
+          "translation": "Yes brother, thank you!",
+          "question": {
+            "prompt": "How does Karthik reply?",
+            "options": [
+              "Yes, thank you",
+              "No thanks",
+              "Stop here"
+            ],
+            "correctAnswer": "Yes, thank you"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto to T. Nagar",
+      "nativeTitle": "டி. நகர் ஆட்டோ",
+      "subtitle": "Give clear directions in Tamil",
+      "emoji": "🛺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Divya",
+          "avatar": "👩🏽",
+          "script": "அண்ணா, டி. நகர் எவ்வளவு?",
+          "transliteration": "Aṇṇā, Ṭi. Nagar evvaḷavu?",
+          "translation": "Brother, how much to T. Nagar?"
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "நூறு ரூபாய் ஆகும்மா.",
+          "transliteration": "Nūṟu rūbāy āgummā.",
+          "translation": "It'll be hundred rupees.",
+          "question": {
+            "prompt": "How much is the ride?",
+            "options": [
+              "100 rupees",
+              "40 rupees",
+              "250 rupees"
+            ],
+            "correctAnswer": "100 rupees"
+          }
+        },
+        {
+          "speaker": "Divya",
+          "avatar": "👩🏽",
+          "script": "நேரா போய் வலது பக்கம் திரும்புங்க.",
+          "transliteration": "Nērā pōy valadu pakkam tirumbuṅga.",
+          "translation": "Go straight and turn right.",
+          "question": {
+            "prompt": "Which turn does Divya ask for?",
+            "options": [
+              "Right",
+              "Left",
+              "U-turn"
+            ],
+            "correctAnswer": "Right"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Tea Break at Office",
+      "nativeTitle": "ஆபீஸ் டீ பிரேக்",
+      "subtitle": "Small talk with a Chennai colleague",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Arun",
+          "avatar": "👨🏽",
+          "script": "சாப்பிட்டீங்களா?",
+          "transliteration": "Sāppiṭṭīṅgaḷā?",
+          "translation": "Did you eat?"
+        },
+        {
+          "speaker": "Meena",
+          "avatar": "🧑🏽",
+          "script": "இன்னும் இல்ல, டீ குடிக்கலாமா?",
+          "transliteration": "Iṉṉum illa, ṭī kuḍikkalāmā?",
+          "translation": "Not yet, shall we have tea?",
+          "question": {
+            "prompt": "What does Meena suggest?",
+            "options": [
+              "Having tea",
+              "Going home",
+              "Skipping work"
+            ],
+            "correctAnswer": "Having tea"
+          }
+        },
+        {
+          "speaker": "Arun",
+          "avatar": "👨🏽",
+          "script": "கண்டிப்பா வாங்க, போலாம்!",
+          "transliteration": "Kaṇḍippā vāṅga, pōlām!",
+          "translation": "Definitely, let's go!",
+          "question": {
+            "prompt": "Does Arun agree?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Delivery at the Main Gate",
+      "nativeTitle": "மெயின் கேட் டெலிவரி",
+      "subtitle": "Direct a rider smoothly on a call",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "சார், நான் கேட் கிட்ட இருக்கேன்.",
+          "transliteration": "Sār, nāṉ gēṭ kiṭṭa irukkēṉ.",
+          "translation": "Sir, I am near the gate."
+        },
+        {
+          "speaker": "Suresh",
+          "avatar": "🧑🏽",
+          "script": "செக்யூரிட்டிகி கொடுங்க, ஆன்லைன் பே பண்ணிட்டேன்.",
+          "transliteration": "Sekyūriṭṭiki koḍuṅga, āṉlaiṉ pē paṇṇiṭṭēṉ.",
+          "translation": "Give to security, I paid online.",
+          "question": {
+            "prompt": "How did Suresh pay?",
+            "options": [
+              "Online",
+              "Cash on delivery",
+              "Not paid"
+            ],
+            "correctAnswer": "Online"
+          }
+        },
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "சரி சார், நன்றி!",
+          "transliteration": "Sari sār, naṉṟi!",
+          "translation": "Okay sir, thank you!",
+          "question": {
+            "prompt": "Who receives the order?",
+            "options": [
+              "Security",
+              "Neighbor",
+              "Driver"
+            ],
+            "correctAnswer": "Security"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Pongal Wishes",
+      "nativeTitle": "பொங்கல் வாழ்த்துக்கள்",
+      "subtitle": "Celebrate Pongal with friends in Tamil",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Nisha",
+          "avatar": "👩🏽",
+          "script": "பொங்கல் வாழ்த்துக்கள்! என்ன விஷயம்?",
+          "transliteration": "Poṅgal vāḻttukkaḷ! Eṉṉa viṣayam?",
+          "translation": "Happy Pongal! What's up?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "உங்களுக்கும் வாழ்த்துக்கள்! சாப்பாடு செம்மயா இருக்கு!",
+          "transliteration": "Uṅgaḷukkum vāḻttukkaḷ! Sāppāḍu semmayā irukku!",
+          "translation": "Happy wishes to you too! The food is awesome!",
+          "question": {
+            "prompt": "What does Venkat compliment?",
+            "options": [
+              "The food",
+              "The weather",
+              "The traffic"
+            ],
+            "correctAnswer": "The food"
+          }
+        },
+        {
+          "speaker": "Nisha",
+          "avatar": "👩🏽",
+          "script": "நீங்க தமிழ் நல்லா பேசுறீங்க!",
+          "transliteration": "Nīṅga Tamiḻ nallā pēsuṟīṅga!",
+          "translation": "You speak Tamil really well!",
+          "question": {
+            "prompt": "What does Nisha say about Venkat's Tamil?",
+            "options": [
+              "He speaks well",
+              "He needs help",
+              "He forgot it"
+            ],
+            "correctAnswer": "He speaks well"
+          }
+        }
+      ]
+    }
+  ]
+}

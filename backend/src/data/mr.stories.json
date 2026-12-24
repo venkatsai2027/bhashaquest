@@ -1,0 +1,240 @@
+{
+  "languageCode": "mr",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Vada Pav & Chaha in Pune",
+      "nativeTitle": "पुण्याची चहा",
+      "subtitle": "Order snacks with a friend",
+      "emoji": "☕",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Sahil",
+          "avatar": "👨🏽",
+          "script": "नमस्कार! एक चहा द्या.",
+          "transliteration": "Namaskār! Ek chahā dyā.",
+          "translation": "Hello! Please give one tea."
+        },
+        {
+          "speaker": "Vendor",
+          "avatar": "🧑🏽‍🍳",
+          "script": "कमी साखर टाकू का?",
+          "transliteration": "Kami sākhar ṭākū kā?",
+          "translation": "Shall I add less sugar?",
+          "question": {
+            "prompt": "What does the vendor ask?",
+            "options": [
+              "Sugar level",
+              "Ice"
+            ],
+            "correctAnswer": "Sugar level"
+          }
+        },
+        {
+          "speaker": "Sahil",
+          "avatar": "👨🏽",
+          "script": "होय दादा, धन्यवाद!",
+          "transliteration": "Hoy dādā, dhanyavād!",
+          "translation": "Yes brother, thank you!",
+          "question": {
+            "prompt": "How does Sahil reply?",
+            "options": [
+              "Yes, thank you",
+              "No"
+            ],
+            "correctAnswer": "Yes, thank you"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto to FC Road",
+      "nativeTitle": "एफसी रोड ऑटो",
+      "subtitle": "Direct your auto driver in Marathi",
+      "emoji": "🛺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Pooja",
+          "avatar": "👩🏽",
+          "script": "दादा, सरळ चला आणि उजवीकडे वळा.",
+          "transliteration": "Dādā, saraḷ chalā āṇi ujavīkaḍe vaḷā.",
+          "translation": "Brother, go straight and turn right."
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "ठीक आहे ताई, इथे थांबू का?",
+          "transliteration": "Ṭhīk āhe tāī, ithē thāmbū kā?",
+          "translation": "Okay sister, stop here?",
+          "question": {
+            "prompt": "Which turn does Pooja say?",
+            "options": [
+              "Right",
+              "Left"
+            ],
+            "correctAnswer": "Right"
+          }
+        },
+        {
+          "speaker": "Pooja",
+          "avatar": "👩🏽",
+          "script": "होय, धन्यवाद!",
+          "transliteration": "Hoy, dhanyavād!",
+          "translation": "Yes, thank you!",
+          "question": {
+            "prompt": "Was Pooja polite?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Office Break",
+      "nativeTitle": "ऑफिस चहा ब्रेक",
+      "subtitle": "Small talk with a Pune teammate",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Omkar",
+          "avatar": "👨🏽",
+          "script": "जेवण झालं का?",
+          "transliteration": "Jēvaṇ jhālaṁ kā?",
+          "translation": "Did you eat?"
+        },
+        {
+          "speaker": "Sneha",
+          "avatar": "👩🏽",
+          "script": "नाही, चहा प्यायला जाऊया?",
+          "transliteration": "Nāhī, chahā pyāylā jāūyā?",
+          "translation": "No, shall we go for tea?",
+          "question": {
+            "prompt": "What does Sneha ask?",
+            "options": [
+              "To go for tea",
+              "To go home"
+            ],
+            "correctAnswer": "To go for tea"
+          }
+        },
+        {
+          "speaker": "Omkar",
+          "avatar": "👨🏽",
+          "script": "नक्कीच!",
+          "transliteration": "Nakkīch!",
+          "translation": "Definitely!",
+          "question": {
+            "prompt": "Does Omkar agree?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Delivery at the Gate",
+      "nativeTitle": "गेटजवळ डिलिव्हरी",
+      "subtitle": "Handle a delivery smoothly",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "सर, मी गेटजवळ आहे.",
+          "transliteration": "Sar, mī geṭjavaḷ āhe.",
+          "translation": "Sir, I am near the gate."
+        },
+        {
+          "speaker": "Rohan",
+          "avatar": "🧑🏽",
+          "script": "सिक्युरिटीकडे द्या, ऑनलाइन पे केलंय.",
+          "transliteration": "Sikyōriṭīkaḍe dyā, ōn-lāin pe kelaṁy.",
+          "translation": "Give to security, I paid online.",
+          "question": {
+            "prompt": "How did Rohan pay?",
+            "options": [
+              "Online",
+              "Cash"
+            ],
+            "correctAnswer": "Online"
+          }
+        },
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "ठीक आहे सर, धन्यवाद!",
+          "transliteration": "Ṭhīk āhe sar, dhanyavād!",
+          "translation": "Okay sir, thank you!",
+          "question": {
+            "prompt": "Who gets the order?",
+            "options": [
+              "Security",
+              "Neighbor"
+            ],
+            "correctAnswer": "Security"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Gudi Padwa Wishes",
+      "nativeTitle": "गुढीपाडव्याच्या शुभेच्छा",
+      "subtitle": "Celebrate in fluent Marathi",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Tanvi",
+          "avatar": "👨🏽",
+          "script": "गुढीपाडव्याच्या शुभेच्छा! काय चाललंय?",
+          "transliteration": "Guḍhīpāḍvyāchyā śubhēchchhā! Kāy chālalaṁy?",
+          "translation": "Happy Gudi Padwa! What's up?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "तुम्हालाही शुभेच्छा! जेवण खूप भारी आहे!",
+          "transliteration": "Tumhālāhi śubhēchchhā! Jēvaṇ khūp bhārī āhe!",
+          "translation": "Same to you! The food is awesome!",
+          "question": {
+            "prompt": "What does Venkat compliment?",
+            "options": [
+              "The food",
+              "The traffic"
+            ],
+            "correctAnswer": "The food"
+          }
+        },
+        {
+          "speaker": "Tanvi",
+          "avatar": "👨🏽",
+          "script": "तुम्ही मराठी खूप छान बोलता!",
+          "transliteration": "Tumhī Marāṭhī khūp chhān boltā!",
+          "translation": "You speak Marathi very well!",
+          "question": {
+            "prompt": "What does Tanvi say?",
+            "options": [
+              "You speak Marathi well",
+              "You are late"
+            ],
+            "correctAnswer": "You speak Marathi well"
+          }
+        }
+      ]
+    }
+  ]
+}

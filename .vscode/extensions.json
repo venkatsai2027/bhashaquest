@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "Prisma.prisma",
+    "expo.vscode-expo-tools",
+    "ms-azuretools.vscode-docker",
+    "usernamehw.errorlens"
+  ]
+}

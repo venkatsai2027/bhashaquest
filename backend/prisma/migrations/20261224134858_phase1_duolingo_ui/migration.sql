@@ -1,0 +1,8 @@
+-- AlterTable
+ALTER TABLE "Unit" ADD COLUMN     "guidebookJson" JSONB;
+
+-- AlterTable
+ALTER TABLE "User" ADD COLUMN     "dailyXpDate" TIMESTAMP(3),
+ADD COLUMN     "dailyXpEarned" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "dailyXpGoal" INTEGER NOT NULL DEFAULT 50,
+ADD COLUMN     "gems" INTEGER NOT NULL DEFAULT 50;

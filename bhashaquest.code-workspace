@@ -1,0 +1,10 @@
+{
+  "folders": [
+    { "name": "Root & Docs", "path": "." },
+    { "name": "Backend API (Node + Prisma)", "path": "backend" },
+    { "name": "Mobile App (React Native / Expo)", "path": "mobile" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true
+  }
+}

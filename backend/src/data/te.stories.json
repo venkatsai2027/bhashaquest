@@ -1,0 +1,263 @@
+{
+  "languageCode": "te",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Irani Chai in Hyderabad",
+      "nativeTitle": "హైదరాబాద్ ఛాయ్",
+      "subtitle": "Order chai and samosa with a friend",
+      "emoji": "☕",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Ravi",
+          "avatar": "👨🏽",
+          "script": "నమస్కారం! ఛాయ్ తాగుదామా?",
+          "transliteration": "Namaskāram! Chāy tāgudāmā?",
+          "translation": "Hello! Shall we drink chai?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "తప్పకుండా! నాకు చక్కెర తక్కువ కావాలి.",
+          "transliteration": "Tappakuṇḍā! Nāku chakkera takkuva kāvāli.",
+          "translation": "Definitely! I want less sugar.",
+          "question": {
+            "prompt": "How does Venkat want his chai?",
+            "options": [
+              "With less sugar",
+              "Iced",
+              "With extra sugar"
+            ],
+            "correctAnswer": "With less sugar"
+          }
+        },
+        {
+          "speaker": "Ravi",
+          "avatar": "👨🏽",
+          "script": "బిల్లు ఎంత అండి?",
+          "transliteration": "Billu enta aṇḍi?",
+          "translation": "How much is the bill?"
+        },
+        {
+          "speaker": "Vendor",
+          "avatar": "🧑🏽‍🍳",
+          "script": "ముప్పై రూపాయలు అండి.",
+          "transliteration": "Muppai rūpāyalu aṇḍi.",
+          "translation": "Thirty rupees.",
+          "question": {
+            "prompt": "What is the total bill?",
+            "options": [
+              "30 rupees",
+              "10 rupees",
+              "100 rupees"
+            ],
+            "correctAnswer": "30 rupees"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto Ride to HITEC City",
+      "nativeTitle": "హైటెక్ సిటీకి ఆటో",
+      "subtitle": "Negotiate a ride and give directions",
+      "emoji": "🛺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Sita",
+          "avatar": "👩🏽",
+          "script": "అన్న, హైటెక్ సిటీకి ఎంత?",
+          "transliteration": "Anna, Haiṭek Siṭīki enta?",
+          "translation": "Brother, how much to HITEC City?"
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "వంద రూపాయలు అమ్మా.",
+          "transliteration": "Vanda rūpāyalu ammā.",
+          "translation": "Hundred rupees.",
+          "question": {
+            "prompt": "What fare does the driver quote?",
+            "options": [
+              "100 rupees",
+              "50 rupees",
+              "200 rupees"
+            ],
+            "correctAnswer": "100 rupees"
+          }
+        },
+        {
+          "speaker": "Sita",
+          "avatar": "👩🏽",
+          "script": "నేరుగా వెళ్ళి ఎడమ వైపు తిప్పండి.",
+          "transliteration": "Nērugā veḷḷi eḍama vaipu tippaṇḍi.",
+          "translation": "Go straight and turn left."
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "సరే అమ్మా!",
+          "transliteration": "Sarē ammā!",
+          "translation": "Okay!",
+          "question": {
+            "prompt": "Which way should the driver turn?",
+            "options": [
+              "Left",
+              "Right",
+              "Back"
+            ],
+            "correctAnswer": "Left"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Office Lunch Break",
+      "nativeTitle": "ఆఫీస్ భోజనం",
+      "subtitle": "Chat with a teammate about lunch and work",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Anil",
+          "avatar": "👨🏽",
+          "script": "భోజనం అయిందా?",
+          "transliteration": "Bhōjanaṁ ayindā?",
+          "translation": "Did you have lunch?"
+        },
+        {
+          "speaker": "Priya",
+          "avatar": "👩🏽",
+          "script": "ఇంకా లేదు, మీటింగ్ తర్వాత తింటాను.",
+          "transliteration": "Iṅkā lēdu, mīṭiṅg tarvāta tiṇṭānu.",
+          "translation": "Not yet, I'll eat after the meeting.",
+          "question": {
+            "prompt": "When will Priya eat?",
+            "options": [
+              "After the meeting",
+              "Right now",
+              "Tomorrow"
+            ],
+            "correctAnswer": "After the meeting"
+          }
+        },
+        {
+          "speaker": "Anil",
+          "avatar": "👨🏽",
+          "script": "సరే, కలిసి వెళ్దాం!",
+          "transliteration": "Sarē, kalisi veḷdāṁ!",
+          "translation": "Okay, let's go together!",
+          "question": {
+            "prompt": "What does Anil suggest?",
+            "options": [
+              "Going together",
+              "Working alone",
+              "Going home"
+            ],
+            "correctAnswer": "Going together"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Delivery at the Gate",
+      "nativeTitle": "గేట్ దగ్గర డెలివరీ",
+      "subtitle": "Guide a rider over a phone call",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "సార్, నేను బిల్డింగ్ దగ్గర ఉన్నాను.",
+          "transliteration": "Sār, nēnu bilḍiṅg daggara unnānu.",
+          "translation": "Sir, I am near the building."
+        },
+        {
+          "speaker": "Kiran",
+          "avatar": "🧑🏽",
+          "script": "మెయిన్ గేట్ దగ్గర రండి, సెక్యూరిటీకి ఇవ్వండి.",
+          "transliteration": "Mēn gēṭ daggara raṇḍi, sekyūriṭīki ivvaṇḍi.",
+          "translation": "Come near the main gate, give to security.",
+          "question": {
+            "prompt": "Where should the rider leave the order?",
+            "options": [
+              "With security",
+              "On the roof",
+              "At the shop"
+            ],
+            "correctAnswer": "With security"
+          }
+        },
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "సరే సార్, థ్యాంక్స్!",
+          "transliteration": "Sarē sār, thyāṅks!",
+          "translation": "Okay sir, thanks!",
+          "question": {
+            "prompt": "Did the rider understand?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Ugadi Wishes with Friends",
+      "nativeTitle": "ఉగాది శుభాకాంక్షలు",
+      "subtitle": "Celebrate Ugadi in fluent Telugu",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Lakshmi",
+          "avatar": "👩🏽",
+          "script": "ఉగాది శుభాకాంక్షలు! ఏంటి సంగతి?",
+          "transliteration": "Ugādi śubhākāṅkṣalu! Ēṇṭi saṅgati?",
+          "translation": "Happy Ugadi! What's up?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "మీకూ శుభాకాంక్షలు! సాయంత్రం కలుద్దాం.",
+          "transliteration": "Mīkū śubhākāṅkṣalu! Sāyantraṁ kaluddāṁ.",
+          "translation": "Same to you! Let's meet this evening.",
+          "question": {
+            "prompt": "When do they plan to meet?",
+            "options": [
+              "This evening",
+              "Last week",
+              "Next month"
+            ],
+            "correctAnswer": "This evening"
+          }
+        },
+        {
+          "speaker": "Lakshmi",
+          "avatar": "👩🏽",
+          "script": "మీరు తెలుగు బాగా మాట్లాడుతున్నారు!",
+          "transliteration": "Mīru Telugu bāgā māṭlāḍutunnāru!",
+          "translation": "You speak Telugu really well!",
+          "question": {
+            "prompt": "What compliment does Lakshmi give?",
+            "options": [
+              "You speak Telugu well",
+              "You arrived late",
+              "Nice car"
+            ],
+            "correctAnswer": "You speak Telugu well"
+          }
+        }
+      ]
+    }
+  ]
+}

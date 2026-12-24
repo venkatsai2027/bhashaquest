@@ -1,0 +1,3705 @@
+{
+  "code": "mr",
+  "name": "Marathi",
+  "nativeName": "मराठी",
+  "ttsLocale": "mr-IN",
+  "isActive": true,
+  "sortOrder": 6,
+  "units": [
+    {
+      "orderIndex": 1,
+      "title": "Unit 1: Greetings & Introductions",
+      "description": "Warm Marathi greetings, names, and polite welcomes",
+      "colorHex": "#0284C7",
+      "guidebook": {
+        "tip": "'Namaskār' is respectful everywhere. 'Kasē āhāt?' (How are you?) earns instant warmth.",
+        "phrases": [
+          {
+            "script": "नमस्कार",
+            "transliteration": "Namaskār",
+            "meaning": "Hello / Greetings"
+          },
+          {
+            "script": "कसे आहात?",
+            "transliteration": "Kasē āhāt?",
+            "meaning": "How are you?"
+          },
+          {
+            "script": "धन्यवाद",
+            "transliteration": "Dhanyavād",
+            "meaning": "Thank you"
+          },
+          {
+            "script": "तुमचं नाव काय आहे?",
+            "transliteration": "Tumchaṁ nāv kāy āhe?",
+            "meaning": "What is your name?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Warm Greetings",
+          "description": "Core expressions for greetings & introductions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "नमस्कार",
+              "transliteration": "Namaskār",
+              "ttsText": "नमस्कार",
+              "options": [
+                "Hello / Greetings",
+                "How are you? (polite)",
+                "I am doing well",
+                "What is your name?"
+              ],
+              "correctAnswer": "Hello / Greetings",
+              "explanation": "Polite at any time."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'How are you? (polite)'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "तुम्ही कसे आहात?",
+              "options": [
+                "तुम्ही कसे आहात? (Tumhī kasē āhāt?)",
+                "नमस्कार (Namaskār)",
+                "मी ठीक आहे (Mī ṭhīk āhe)",
+                "माझं नाव वेंकट आहे (Mājhaṁ nāv Veṅkaṭ āhe)"
+              ],
+              "correctAnswer": "तुम्ही कसे आहात? (Tumhī kasē āhāt?)",
+              "explanation": "Use 'tumhī' for respect."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "नमस्कार",
+                  "right": "Hello / Greetings"
+                },
+                {
+                  "left": "तुम्ही कसे आहात?",
+                  "right": "How are you? (polite)"
+                },
+                {
+                  "left": "मी ठीक आहे",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "तुमचं नाव काय आहे?",
+                  "right": "What is your name?"
+                }
+              ],
+              "correctAnswer": "{\"नमस्कार\": \"Hello / Greetings\", \"तुम्ही कसे आहात?\": \"How are you? (polite)\", \"मी ठीक आहे\": \"I am doing well\", \"तुमचं नाव काय आहे?\": \"What is your name?\"}",
+              "explanation": "'Namaskār' is respectful everywhere. 'Kasē āhāt?' (How are you?) earns instant warmth."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Introducing Yourself",
+          "description": "Real-life practice for greetings & introductions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "मी ठीक आहे",
+              "transliteration": "Mī ṭhīk āhe",
+              "ttsText": "मी ठीक आहे",
+              "options": [
+                "I am doing well",
+                "What is your name?",
+                "My name is Venkat",
+                "Thank you"
+              ],
+              "correctAnswer": "I am doing well",
+              "explanation": "Everyday warm reply."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "माझं नाव वेंकट आहे",
+              "transliteration": "Mājhaṁ nāv Veṅkaṭ āhe",
+              "ttsText": "माझं नाव वेंकट आहे",
+              "options": [
+                "My name is Venkat",
+                "Thank you",
+                "Hello / Greetings",
+                "How are you? (polite)"
+              ],
+              "correctAnswer": "My name is Venkat",
+              "explanation": "Swap in your name."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Thank you':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "धन्यवाद",
+              "options": [
+                "धन्यवाद (Dhanyavād)",
+                "तुमचं नाव काय आहे? (Tumchaṁ nāv kāy āhe?)",
+                "तुम्ही कसे आहात? (Tumhī kasē āhāt?)",
+                "नमस्कार (Namaskār)"
+              ],
+              "correctAnswer": "धन्यवाद (Dhanyavād)",
+              "explanation": "Polite thanks."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी ठीक आहे",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "तुमचं नाव काय आहे?",
+                  "right": "What is your name?"
+                },
+                {
+                  "left": "माझं नाव वेंकट आहे",
+                  "right": "My name is Venkat"
+                },
+                {
+                  "left": "धन्यवाद",
+                  "right": "Thank you"
+                }
+              ],
+              "correctAnswer": "{\"मी ठीक आहे\": \"I am doing well\", \"तुमचं नाव काय आहे?\": \"What is your name?\", \"माझं नाव वेंकट आहे\": \"My name is Venkat\", \"धन्यवाद\": \"Thank you\"}",
+              "explanation": "Great work mastering Unit 1!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Unit 2: Marathi Vowels (स्वर)",
+      "description": "Read Devanagari vowels as used in Marathi",
+      "colorHex": "#7C3AED",
+      "guidebook": {
+        "tip": "Marathi uses Devanagari script with a crisp horizontal bar across the top.",
+        "phrases": [
+          {
+            "script": "अ आ इ ई",
+            "transliteration": "a ā i ī",
+            "meaning": "First four vowels"
+          },
+          {
+            "script": "उ ऊ ए ऐ",
+            "transliteration": "u ū e ai",
+            "meaning": "Middle vowels"
+          },
+          {
+            "script": "ओ औ अं",
+            "transliteration": "o au aṁ",
+            "meaning": "Closing vowels"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Vowels अ–ई",
+          "description": "Core expressions for marathi vowels (स्वर)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "अ",
+              "transliteration": "a",
+              "ttsText": "अ",
+              "options": [
+                "Short vowel 'a'",
+                "Long vowel 'ā'",
+                "Short vowel 'i'",
+                "Long vowel 'ī'"
+              ],
+              "correctAnswer": "Short vowel 'a'",
+              "explanation": "Base short sound."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Long vowel 'ā''?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "आ",
+              "options": [
+                "आ (ā)",
+                "अ (a)",
+                "इ (i)",
+                "उ (u)"
+              ],
+              "correctAnswer": "आ (ā)",
+              "explanation": "As in 'father'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "अ",
+                  "right": "Short vowel 'a'"
+                },
+                {
+                  "left": "आ",
+                  "right": "Long vowel 'ā'"
+                },
+                {
+                  "left": "इ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ई",
+                  "right": "Long vowel 'ī'"
+                }
+              ],
+              "correctAnswer": "{\"अ\": \"Short vowel 'a'\", \"आ\": \"Long vowel 'ā'\", \"इ\": \"Short vowel 'i'\", \"ई\": \"Long vowel 'ī'\"}",
+              "explanation": "Marathi uses Devanagari script with a crisp horizontal bar across the top."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Vowels उ–ओ",
+          "description": "Real-life practice for marathi vowels (स्वर)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "इ",
+              "transliteration": "i",
+              "ttsText": "इ",
+              "options": [
+                "Short vowel 'i'",
+                "Long vowel 'ī'",
+                "Short vowel 'u'",
+                "Long vowel 'o'"
+              ],
+              "correctAnswer": "Short vowel 'i'",
+              "explanation": "As in 'sit'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "उ",
+              "transliteration": "u",
+              "ttsText": "उ",
+              "options": [
+                "Short vowel 'u'",
+                "Long vowel 'o'",
+                "Short vowel 'a'",
+                "Long vowel 'ā'"
+              ],
+              "correctAnswer": "Short vowel 'u'",
+              "explanation": "As in 'put'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Long vowel 'o'':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ओ",
+              "options": [
+                "ओ (o)",
+                "ई (ī)",
+                "आ (ā)",
+                "अ (a)"
+              ],
+              "correctAnswer": "ओ (o)",
+              "explanation": "As in 'go'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "इ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ई",
+                  "right": "Long vowel 'ī'"
+                },
+                {
+                  "left": "उ",
+                  "right": "Short vowel 'u'"
+                },
+                {
+                  "left": "ओ",
+                  "right": "Long vowel 'o'"
+                }
+              ],
+              "correctAnswer": "{\"इ\": \"Short vowel 'i'\", \"ई\": \"Long vowel 'ī'\", \"उ\": \"Short vowel 'u'\", \"ओ\": \"Long vowel 'o'\"}",
+              "explanation": "Great work mastering Unit 2!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Unit 3: Core Words & Script",
+      "description": "Recognize everyday Marathi words quickly",
+      "colorHex": "#059669",
+      "guidebook": {
+        "tip": "Spot these words on Pune and Mumbai boards, stations, and cafes.",
+        "phrases": [
+          {
+            "script": "आई",
+            "transliteration": "Āī",
+            "meaning": "Mother"
+          },
+          {
+            "script": "घर",
+            "transliteration": "Ghar",
+            "meaning": "House"
+          },
+          {
+            "script": "पाणी",
+            "transliteration": "Pāṇī",
+            "meaning": "Water"
+          },
+          {
+            "script": "चांगला",
+            "transliteration": "Chāṅglā",
+            "meaning": "Good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "First Nouns",
+          "description": "Core expressions for core words & script",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "आई",
+              "transliteration": "Āī",
+              "ttsText": "आई",
+              "options": [
+                "Mother",
+                "Father",
+                "House / Home",
+                "Water"
+              ],
+              "correctAnswer": "Mother",
+              "explanation": "Beloved Marathi word for Mom."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Father'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "बाबा",
+              "options": [
+                "बाबा (Bābā)",
+                "आई (Āī)",
+                "घर (Ghar)",
+                "मित्र (Mitra)"
+              ],
+              "correctAnswer": "बाबा (Bābā)",
+              "explanation": "Warm word for Dad."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "आई",
+                  "right": "Mother"
+                },
+                {
+                  "left": "बाबा",
+                  "right": "Father"
+                },
+                {
+                  "left": "घर",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "पाणी",
+                  "right": "Water"
+                }
+              ],
+              "correctAnswer": "{\"आई\": \"Mother\", \"बाबा\": \"Father\", \"घर\": \"House / Home\", \"पाणी\": \"Water\"}",
+              "explanation": "Spot these words on Pune and Mumbai boards, stations, and cafes."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Daily Essentials",
+          "description": "Real-life practice for core words & script",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "घर",
+              "transliteration": "Ghar",
+              "ttsText": "घर",
+              "options": [
+                "House / Home",
+                "Water",
+                "Friend",
+                "Nice / Lovely"
+              ],
+              "correctAnswer": "House / Home",
+              "explanation": "Everyday word."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "मित्र",
+              "transliteration": "Mitra",
+              "ttsText": "मित्र",
+              "options": [
+                "Friend",
+                "Nice / Lovely",
+                "Mother",
+                "Father"
+              ],
+              "correctAnswer": "Friend",
+              "explanation": "Spoken warmly everywhere."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Nice / Lovely':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "छान",
+              "options": [
+                "छान (Chhān)",
+                "पाणी (Pāṇī)",
+                "बाबा (Bābā)",
+                "आई (Āī)"
+              ],
+              "correctAnswer": "छान (Chhān)",
+              "explanation": "Marathi favorite compliment!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "घर",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "पाणी",
+                  "right": "Water"
+                },
+                {
+                  "left": "मित्र",
+                  "right": "Friend"
+                },
+                {
+                  "left": "छान",
+                  "right": "Nice / Lovely"
+                }
+              ],
+              "correctAnswer": "{\"घर\": \"House / Home\", \"पाणी\": \"Water\", \"मित्र\": \"Friend\", \"छान\": \"Nice / Lovely\"}",
+              "explanation": "Great work mastering Unit 3!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Unit 4: Numbers, Time & Money",
+      "description": "Count key numbers, rupees, and days",
+      "colorHex": "#D97706",
+      "guidebook": {
+        "tip": "Ask 'kitī jhālē?' (how much is it?) at shops and autos.",
+        "phrases": [
+          {
+            "script": "एक",
+            "transliteration": "Ek",
+            "meaning": "One"
+          },
+          {
+            "script": "दोन",
+            "transliteration": "Don",
+            "meaning": "Two"
+          },
+          {
+            "script": "पाच",
+            "transliteration": "Pāch",
+            "meaning": "Five"
+          },
+          {
+            "script": "किती झाले?",
+            "transliteration": "Kitī jhālē?",
+            "meaning": "How much is it?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Counting",
+          "description": "Core expressions for numbers, time & money",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "एक",
+              "transliteration": "Ek",
+              "ttsText": "एक",
+              "options": [
+                "One",
+                "Two",
+                "Five",
+                "Ten"
+              ],
+              "correctAnswer": "One",
+              "explanation": "e.g., 'ek chahā' = one tea."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Two'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "दोन",
+              "options": [
+                "दोन (Don)",
+                "एक (Ek)",
+                "पाच (Pāch)",
+                "आज (Āj)"
+              ],
+              "correctAnswer": "दोन (Don)",
+              "explanation": "e.g., 'don vaḍā pāv'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "एक",
+                  "right": "One"
+                },
+                {
+                  "left": "दोन",
+                  "right": "Two"
+                },
+                {
+                  "left": "पाच",
+                  "right": "Five"
+                },
+                {
+                  "left": "दहा",
+                  "right": "Ten"
+                }
+              ],
+              "correctAnswer": "{\"एक\": \"One\", \"दोन\": \"Two\", \"पाच\": \"Five\", \"दहा\": \"Ten\"}",
+              "explanation": "Ask 'kitī jhālē?' (how much is it?) at shops and autos."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Days & Rupees",
+          "description": "Real-life practice for numbers, time & money",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "पाच",
+              "transliteration": "Pāch",
+              "ttsText": "पाच",
+              "options": [
+                "Five",
+                "Ten",
+                "Today",
+                "Tomorrow"
+              ],
+              "correctAnswer": "Five",
+              "explanation": "Also ₹5."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "आज",
+              "transliteration": "Āj",
+              "ttsText": "आज",
+              "options": [
+                "Today",
+                "Tomorrow",
+                "One",
+                "Two"
+              ],
+              "correctAnswer": "Today",
+              "explanation": "Common daily word."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "उद्या",
+              "options": [
+                "उद्या (Udyā)",
+                "दहा (Dahā)",
+                "दोन (Don)",
+                "एक (Ek)"
+              ],
+              "correctAnswer": "उद्या (Udyā)",
+              "explanation": "Clear unlike Hindi 'kal'!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "पाच",
+                  "right": "Five"
+                },
+                {
+                  "left": "दहा",
+                  "right": "Ten"
+                },
+                {
+                  "left": "आज",
+                  "right": "Today"
+                },
+                {
+                  "left": "उद्या",
+                  "right": "Tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"पाच\": \"Five\", \"दहा\": \"Ten\", \"आज\": \"Today\", \"उद्या\": \"Tomorrow\"}",
+              "explanation": "Great work mastering Unit 4!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Unit 5: Family, People & Respect",
+      "description": "Use dada, tai, and respectful pronouns",
+      "colorHex": "#E11D48",
+      "guidebook": {
+        "tip": "Calling someone 'dādā' (brother) or 'tāī' (sister) is classic polite Maharashtra etiquette.",
+        "phrases": [
+          {
+            "script": "दादा",
+            "transliteration": "Dādā",
+            "meaning": "Elder brother"
+          },
+          {
+            "script": "ताई",
+            "transliteration": "Tāī",
+            "meaning": "Elder sister"
+          },
+          {
+            "script": "कुटुंब",
+            "transliteration": "Kuṭumba",
+            "meaning": "Family"
+          },
+          {
+            "script": "तुम्ही",
+            "transliteration": "Tumhī",
+            "meaning": "You (respectful)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Family Words",
+          "description": "Core expressions for family, people & respect",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "दादा",
+              "transliteration": "Dādā",
+              "ttsText": "दादा",
+              "options": [
+                "Elder brother (polite)",
+                "Elder sister (polite)",
+                "Brother",
+                "Sister"
+              ],
+              "correctAnswer": "Elder brother (polite)",
+              "explanation": "Used with drivers & vendors."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Elder sister (polite)'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ताई",
+              "options": [
+                "ताई (Tāī)",
+                "दादा (Dādā)",
+                "भाऊ (Bhāū)",
+                "कुटुंब (Kuṭumba)"
+              ],
+              "correctAnswer": "ताई (Tāī)",
+              "explanation": "Warm everyday address."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "दादा",
+                  "right": "Elder brother (polite)"
+                },
+                {
+                  "left": "ताई",
+                  "right": "Elder sister (polite)"
+                },
+                {
+                  "left": "भाऊ",
+                  "right": "Brother"
+                },
+                {
+                  "left": "बहीण",
+                  "right": "Sister"
+                }
+              ],
+              "correctAnswer": "{\"दादा\": \"Elder brother (polite)\", \"ताई\": \"Elder sister (polite)\", \"भाऊ\": \"Brother\", \"बहीण\": \"Sister\"}",
+              "explanation": "Calling someone 'dādā' (brother) or 'tāī' (sister) is classic polite Maharashtra etiquette."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Polite Titles",
+          "description": "Real-life practice for family, people & respect",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "भाऊ",
+              "transliteration": "Bhāū",
+              "ttsText": "भाऊ",
+              "options": [
+                "Brother",
+                "Sister",
+                "Family",
+                "Help"
+              ],
+              "correctAnswer": "Brother",
+              "explanation": "Friendly casual address."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "कुटुंब",
+              "transliteration": "Kuṭumba",
+              "ttsText": "कुटुंब",
+              "options": [
+                "Family",
+                "Help",
+                "Elder brother (polite)",
+                "Elder sister (polite)"
+              ],
+              "correctAnswer": "Family",
+              "explanation": "Household."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Help':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मदत",
+              "options": [
+                "मदत (Madat)",
+                "बहीण (Bahīṇ)",
+                "ताई (Tāī)",
+                "दादा (Dādā)"
+              ],
+              "correctAnswer": "मदत (Madat)",
+              "explanation": "e.g., 'madat karā'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "भाऊ",
+                  "right": "Brother"
+                },
+                {
+                  "left": "बहीण",
+                  "right": "Sister"
+                },
+                {
+                  "left": "कुटुंब",
+                  "right": "Family"
+                },
+                {
+                  "left": "मदत",
+                  "right": "Help"
+                }
+              ],
+              "correctAnswer": "{\"भाऊ\": \"Brother\", \"बहीण\": \"Sister\", \"कुटुंब\": \"Family\", \"मदत\": \"Help\"}",
+              "explanation": "Great work mastering Unit 5!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Unit 6: Food, Chaha & Snacks",
+      "description": "Order vada pav, poha, misal, and chai",
+      "colorHex": "#EA580C",
+      "guidebook": {
+        "tip": "Say 'kami tikhaṭ' (less spicy) or 'kami sākhar' (less sugar) when ordering!",
+        "phrases": [
+          {
+            "script": "चहा",
+            "transliteration": "Chahā",
+            "meaning": "Tea"
+          },
+          {
+            "script": "जेवण",
+            "transliteration": "Jēvaṇ",
+            "meaning": "Meal"
+          },
+          {
+            "script": "कमी तिखट",
+            "transliteration": "Kami tikhaṭ",
+            "meaning": "Less spicy"
+          },
+          {
+            "script": "खूप छान आहे",
+            "transliteration": "Khūp chhān āhe",
+            "meaning": "It's very good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Ordering Food",
+          "description": "Core expressions for food, chaha & snacks",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "एक चहा द्या",
+              "transliteration": "Ek chahā dyā",
+              "ttsText": "एक चहा द्या",
+              "options": [
+                "Please give one tea",
+                "Did you have your meal?",
+                "Please make it less spicy",
+                "It is very delicious"
+              ],
+              "correctAnswer": "Please give one tea",
+              "explanation": "'Dyā' = please give."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Did you have your meal?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "जेवण झालं का?",
+              "options": [
+                "जेवण झालं का? (Jēvaṇ jhālaṁ kā?)",
+                "एक चहा द्या (Ek chahā dyā)",
+                "कमी तिखट करा (Kami tikhaṭ karā)",
+                "बिल द्या (Bil dyā)"
+              ],
+              "correctAnswer": "जेवण झालं का? (Jēvaṇ jhālaṁ kā?)",
+              "explanation": "Warmest Marathi greeting!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "एक चहा द्या",
+                  "right": "Please give one tea"
+                },
+                {
+                  "left": "जेवण झालं का?",
+                  "right": "Did you have your meal?"
+                },
+                {
+                  "left": "कमी तिखट करा",
+                  "right": "Please make it less spicy"
+                },
+                {
+                  "left": "खूप चविष्ट आहे",
+                  "right": "It is very delicious"
+                }
+              ],
+              "correctAnswer": "{\"एक चहा द्या\": \"Please give one tea\", \"जेवण झालं का?\": \"Did you have your meal?\", \"कमी तिखट करा\": \"Please make it less spicy\", \"खूप चविष्ट आहे\": \"It is very delicious\"}",
+              "explanation": "Say 'kami tikhaṭ' (less spicy) or 'kami sākhar' (less sugar) when ordering!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Compliments",
+          "description": "Real-life practice for food, chaha & snacks",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "कमी तिखट करा",
+              "transliteration": "Kami tikhaṭ karā",
+              "ttsText": "कमी तिखट करा",
+              "options": [
+                "Please make it less spicy",
+                "It is very delicious",
+                "Please give the bill",
+                "Please give drinking water"
+              ],
+              "correctAnswer": "Please make it less spicy",
+              "explanation": "Very handy at hotels."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "बिल द्या",
+              "transliteration": "Bil dyā",
+              "ttsText": "बिल द्या",
+              "options": [
+                "Please give the bill",
+                "Please give drinking water",
+                "Please give one tea",
+                "Did you have your meal?"
+              ],
+              "correctAnswer": "Please give the bill",
+              "explanation": "Short & polite."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please give drinking water':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "पिण्याचं पाणी द्या",
+              "options": [
+                "पिण्याचं पाणी द्या (Piṇyāchaṁ pāṇī dyā)",
+                "खूप चविष्ट आहे (Khūp chaviṣṭa āhe)",
+                "जेवण झालं का? (Jēvaṇ jhālaṁ kā?)",
+                "एक चहा द्या (Ek chahā dyā)"
+              ],
+              "correctAnswer": "पिण्याचं पाणी द्या (Piṇyāchaṁ pāṇī dyā)",
+              "explanation": "Clear & polite."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "कमी तिखट करा",
+                  "right": "Please make it less spicy"
+                },
+                {
+                  "left": "खूप चविष्ट आहे",
+                  "right": "It is very delicious"
+                },
+                {
+                  "left": "बिल द्या",
+                  "right": "Please give the bill"
+                },
+                {
+                  "left": "पिण्याचं पाणी द्या",
+                  "right": "Please give drinking water"
+                }
+              ],
+              "correctAnswer": "{\"कमी तिखट करा\": \"Please make it less spicy\", \"खूप चविष्ट आहे\": \"It is very delicious\", \"बिल द्या\": \"Please give the bill\", \"पिण्याचं पाणी द्या\": \"Please give drinking water\"}",
+              "explanation": "Great work mastering Unit 6!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Unit 7: Getting Around & Autos",
+      "description": "Navigate Pune & Mumbai autos and streets",
+      "colorHex": "#0D9488",
+      "guidebook": {
+        "tip": "Directions: saraḷ (straight), ḍāvīkaḍe (left), ujavīkaḍe (right), ithē thāmbā (stop here).",
+        "phrases": [
+          {
+            "script": "सरळ चला",
+            "transliteration": "Saraḷ chalā",
+            "meaning": "Go straight"
+          },
+          {
+            "script": "डावीकडे वळा",
+            "transliteration": "Ḍāvīkaḍe vaḷā",
+            "meaning": "Turn left"
+          },
+          {
+            "script": "उजवीकडे वळा",
+            "transliteration": "Ujavīkaḍe vaḷā",
+            "meaning": "Turn right"
+          },
+          {
+            "script": "इथे थांबा",
+            "transliteration": "Ithē thāmbā",
+            "meaning": "Stop here"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Directions",
+          "description": "Core expressions for getting around & autos",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "सरळ चला",
+              "transliteration": "Saraḷ chalā",
+              "ttsText": "सरळ चला",
+              "options": [
+                "Go straight",
+                "Turn left",
+                "Turn right",
+                "Please stop here"
+              ],
+              "correctAnswer": "Go straight",
+              "explanation": "'Saraḷ' = straight."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Turn left'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "डावीकडे वळा",
+              "options": [
+                "डावीकडे वळा (Ḍāvīkaḍe vaḷā)",
+                "सरळ चला (Saraḷ chalā)",
+                "उजवीकडे वळा (Ujavīkaḍe vaḷā)",
+                "किती लांब आहे? (Kitī lāmb āhe?)"
+              ],
+              "correctAnswer": "डावीकडे वळा (Ḍāvīkaḍe vaḷā)",
+              "explanation": "'Ḍāvīkaḍe' = to the left."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "सरळ चला",
+                  "right": "Go straight"
+                },
+                {
+                  "left": "डावीकडे वळा",
+                  "right": "Turn left"
+                },
+                {
+                  "left": "उजवीकडे वळा",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "इथे थांबा दादा",
+                  "right": "Please stop here"
+                }
+              ],
+              "correctAnswer": "{\"सरळ चला\": \"Go straight\", \"डावीकडे वळा\": \"Turn left\", \"उजवीकडे वळा\": \"Turn right\", \"इथे थांबा दादा\": \"Please stop here\"}",
+              "explanation": "Directions: saraḷ (straight), ḍāvīkaḍe (left), ujavīkaḍe (right), ithē thāmbā (stop here)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Auto & Cab",
+          "description": "Real-life practice for getting around & autos",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "उजवीकडे वळा",
+              "transliteration": "Ujavīkaḍe vaḷā",
+              "ttsText": "उजवीकडे वळा",
+              "options": [
+                "Turn right",
+                "Please stop here",
+                "How far is it?",
+                "Please go a bit fast"
+              ],
+              "correctAnswer": "Turn right",
+              "explanation": "'Ujavīkaḍe' = to the right."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "किती लांब आहे?",
+              "transliteration": "Kitī lāmb āhe?",
+              "ttsText": "किती लांब आहे?",
+              "options": [
+                "How far is it?",
+                "Please go a bit fast",
+                "Go straight",
+                "Turn left"
+              ],
+              "correctAnswer": "How far is it?",
+              "explanation": "'Lāmb' = far."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please go a bit fast':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "थोडं लवकर चला",
+              "options": [
+                "थोडं लवकर चला (Thoḍaṁ lavkar chalā)",
+                "इथे थांबा दादा (Ithē thāmbā dādā)",
+                "डावीकडे वळा (Ḍāvīkaḍe vaḷā)",
+                "सरळ चला (Saraḷ chalā)"
+              ],
+              "correctAnswer": "थोडं लवकर चला (Thoḍaṁ lavkar chalā)",
+              "explanation": "'Lavkar' = quickly."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "उजवीकडे वळा",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "इथे थांबा दादा",
+                  "right": "Please stop here"
+                },
+                {
+                  "left": "किती लांब आहे?",
+                  "right": "How far is it?"
+                },
+                {
+                  "left": "थोडं लवकर चला",
+                  "right": "Please go a bit fast"
+                }
+              ],
+              "correctAnswer": "{\"उजवीकडे वळा\": \"Turn right\", \"इथे थांबा दादा\": \"Please stop here\", \"किती लांब आहे?\": \"How far is it?\", \"थोडं लवकर चला\": \"Please go a bit fast\"}",
+              "explanation": "Great work mastering Unit 7!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Unit 8: Everyday Action Verbs",
+      "description": "Polite requests and present continuous",
+      "colorHex": "#2563EB",
+      "guidebook": {
+        "tip": "Use '-ā' endings for polite requests: yā (come), basā (sit), sāṅgā (tell), aikā (listen).",
+        "phrases": [
+          {
+            "script": "या",
+            "transliteration": "Yā",
+            "meaning": "Please come"
+          },
+          {
+            "script": "बसा",
+            "transliteration": "Basā",
+            "meaning": "Please sit"
+          },
+          {
+            "script": "सांगा",
+            "transliteration": "Sāṅgā",
+            "meaning": "Please tell me"
+          },
+          {
+            "script": "ऐका",
+            "transliteration": "Aikā",
+            "meaning": "Please listen"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Polite Verbs",
+          "description": "Core expressions for everyday action verbs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "आत या",
+              "transliteration": "Āt yā",
+              "ttsText": "आत या",
+              "options": [
+                "Please come inside",
+                "Please sit here",
+                "I am studying",
+                "I am going"
+              ],
+              "correctAnswer": "Please come inside",
+              "explanation": "'Āt' = inside."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please sit here'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "इथे बसा",
+              "options": [
+                "इथे बसा (Ithē basā)",
+                "आत या (Āt yā)",
+                "मी अभ्यास करतोय (Mī abhyās kartoy)",
+                "मी येतोय (Mī yetoy)"
+              ],
+              "correctAnswer": "इथे बसा (Ithē basā)",
+              "explanation": "Warm welcome."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "आत या",
+                  "right": "Please come inside"
+                },
+                {
+                  "left": "इथे बसा",
+                  "right": "Please sit here"
+                },
+                {
+                  "left": "मी अभ्यास करतोय",
+                  "right": "I am studying"
+                },
+                {
+                  "left": "मी जातोय",
+                  "right": "I am going"
+                }
+              ],
+              "correctAnswer": "{\"आत या\": \"Please come inside\", \"इथे बसा\": \"Please sit here\", \"मी अभ्यास करतोय\": \"I am studying\", \"मी जातोय\": \"I am going\"}",
+              "explanation": "Use '-ā' endings for polite requests: yā (come), basā (sit), sāṅgā (tell), aikā (listen)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Present Actions",
+          "description": "Real-life practice for everyday action verbs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "मी अभ्यास करतोय",
+              "transliteration": "Mī abhyās kartoy",
+              "ttsText": "मी अभ्यास करतोय",
+              "options": [
+                "I am studying",
+                "I am going",
+                "I am coming",
+                "Please wait a bit"
+              ],
+              "correctAnswer": "I am studying",
+              "explanation": "Spoken '-toy' (m) / '-tey' (f)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "मी येतोय",
+              "transliteration": "Mī yetoy",
+              "ttsText": "मी येतोय",
+              "options": [
+                "I am coming",
+                "Please wait a bit",
+                "Please come inside",
+                "Please sit here"
+              ],
+              "correctAnswer": "I am coming",
+              "explanation": "Quick reply on calls."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please wait a bit':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "थोडं थांबा",
+              "options": [
+                "थोडं थांबा (Thoḍaṁ thāmbā)",
+                "मी जातोय (Mī jātoy)",
+                "इथे बसा (Ithē basā)",
+                "आत या (Āt yā)"
+              ],
+              "correctAnswer": "थोडं थांबा (Thoḍaṁ thāmbā)",
+              "explanation": "'Thāmbā' = wait."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी अभ्यास करतोय",
+                  "right": "I am studying"
+                },
+                {
+                  "left": "मी जातोय",
+                  "right": "I am going"
+                },
+                {
+                  "left": "मी येतोय",
+                  "right": "I am coming"
+                },
+                {
+                  "left": "थोडं थांबा",
+                  "right": "Please wait a bit"
+                }
+              ],
+              "correctAnswer": "{\"मी अभ्यास करतोय\": \"I am studying\", \"मी जातोय\": \"I am going\", \"मी येतोय\": \"I am coming\", \"थोडं थांबा\": \"Please wait a bit\"}",
+              "explanation": "Great work mastering Unit 8!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Unit 9: Past, Future & Negatives",
+      "description": "Talk about yesterday, tomorrow, and negatives",
+      "colorHex": "#9333EA",
+      "guidebook": {
+        "tip": "'Māhīt nāhī' (don't know) and 'samajlaṁ nāhī' (didn't understand) are essential.",
+        "phrases": [
+          {
+            "script": "काल",
+            "transliteration": "Kāl",
+            "meaning": "Yesterday"
+          },
+          {
+            "script": "आलो",
+            "transliteration": "Ālo",
+            "meaning": "I came"
+          },
+          {
+            "script": "माहित नाही",
+            "transliteration": "Māhīt nāhī",
+            "meaning": "Don't know"
+          },
+          {
+            "script": "समजलं नाही",
+            "transliteration": "Samajlaṁ nāhī",
+            "meaning": "Didn't understand"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Past & Future",
+          "description": "Core expressions for past, future & negatives",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "मी काल आलो",
+              "transliteration": "Mī kāl ālo",
+              "ttsText": "मी काल आलो",
+              "options": [
+                "I came yesterday",
+                "I will come tomorrow",
+                "I haven't eaten yet",
+                "I don't know"
+              ],
+              "correctAnswer": "I came yesterday",
+              "explanation": "Marathi 'kāl' always means yesterday!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I will come tomorrow'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मी उद्या येईन",
+              "options": [
+                "मी उद्या येईन (Mī udyā yeīn)",
+                "मी काल आलो (Mī kāl ālo)",
+                "मी अजून जेवलो नाही (Mī ajūn jevlo nāhī)",
+                "मला समजलं नाही (Malā samajlaṁ nāhī)"
+              ],
+              "correctAnswer": "मी उद्या येईन (Mī udyā yeīn)",
+              "explanation": "Easy future '-īn'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी काल आलो",
+                  "right": "I came yesterday"
+                },
+                {
+                  "left": "मी उद्या येईन",
+                  "right": "I will come tomorrow"
+                },
+                {
+                  "left": "मी अजून जेवलो नाही",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "मला माहित नाही",
+                  "right": "I don't know"
+                }
+              ],
+              "correctAnswer": "{\"मी काल आलो\": \"I came yesterday\", \"मी उद्या येईन\": \"I will come tomorrow\", \"मी अजून जेवलो नाही\": \"I haven't eaten yet\", \"मला माहित नाही\": \"I don't know\"}",
+              "explanation": "'Māhīt nāhī' (don't know) and 'samajlaṁ nāhī' (didn't understand) are essential."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Negatives",
+          "description": "Real-life practice for past, future & negatives",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "मी अजून जेवलो नाही",
+              "transliteration": "Mī ajūn jevlo nāhī",
+              "ttsText": "मी अजून जेवलो नाही",
+              "options": [
+                "I haven't eaten yet",
+                "I don't know",
+                "I didn't understand",
+                "No problem / It's okay"
+              ],
+              "correctAnswer": "I haven't eaten yet",
+              "explanation": "'Ajūn' = yet/still."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "मला समजलं नाही",
+              "transliteration": "Malā samajlaṁ nāhī",
+              "ttsText": "मला समजलं नाही",
+              "options": [
+                "I didn't understand",
+                "No problem / It's okay",
+                "I came yesterday",
+                "I will come tomorrow"
+              ],
+              "correctAnswer": "I didn't understand",
+              "explanation": "Ask them to repeat."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'No problem / It's okay':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "काही हरकत नाही",
+              "options": [
+                "काही हरकत नाही (Kāhī harkat nāhī)",
+                "मला माहित नाही (Malā māhīt nāhī)",
+                "मी उद्या येईन (Mī udyā yeīn)",
+                "मी काल आलो (Mī kāl ālo)"
+              ],
+              "correctAnswer": "काही हरकत नाही (Kāhī harkat nāhī)",
+              "explanation": "Warm reassurance."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी अजून जेवलो नाही",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "मला माहित नाही",
+                  "right": "I don't know"
+                },
+                {
+                  "left": "मला समजलं नाही",
+                  "right": "I didn't understand"
+                },
+                {
+                  "left": "काही हरकत नाही",
+                  "right": "No problem / It's okay"
+                }
+              ],
+              "correctAnswer": "{\"मी अजून जेवलो नाही\": \"I haven't eaten yet\", \"मला माहित नाही\": \"I don't know\", \"मला समजलं नाही\": \"I didn't understand\", \"काही हरकत नाही\": \"No problem / It's okay\"}",
+              "explanation": "Great work mastering Unit 9!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Unit 10: Shopping & Bargaining",
+      "description": "Ask prices and negotiate politely",
+      "colorHex": "#16A34A",
+      "guidebook": {
+        "tip": "Say 'thoḍaṁ kami karā' (please reduce a little) at local shops.",
+        "phrases": [
+          {
+            "script": "किती आहे?",
+            "transliteration": "Kitī āhe?",
+            "meaning": "How much is it?"
+          },
+          {
+            "script": "कमी करा",
+            "transliteration": "Kami karā",
+            "meaning": "Please reduce it"
+          },
+          {
+            "script": "खूप महाग आहे",
+            "transliteration": "Khūp mahāg āhe",
+            "meaning": "Too expensive"
+          },
+          {
+            "script": "सुट्टे नाहीत",
+            "transliteration": "Suṭṭe nāhīt",
+            "meaning": "No change"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Prices",
+          "description": "Core expressions for shopping & bargaining",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "हे कितीला आहे?",
+              "transliteration": "He kitīlā āhe?",
+              "ttsText": "हे कितीला आहे?",
+              "options": [
+                "How much is this?",
+                "Please reduce a little",
+                "Is another color available?",
+                "This is very expensive"
+              ],
+              "correctAnswer": "How much is this?",
+              "explanation": "Handy for any item."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please reduce a little'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "थोडं कमी करा दादा",
+              "options": [
+                "थोडं कमी करा दादा (Thoḍaṁ kami karā dādā)",
+                "हे कितीला आहे? (He kitīlā āhe?)",
+                "दुसरा कलर आहे का? (Dusrā kalar āhe kā?)",
+                "यूपीआय चालेल का? (Yūpī-āī chālel kā?)"
+              ],
+              "correctAnswer": "थोडं कमी करा दादा (Thoḍaṁ kami karā dādā)",
+              "explanation": "Friendly market line."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "हे कितीला आहे?",
+                  "right": "How much is this?"
+                },
+                {
+                  "left": "थोडं कमी करा दादा",
+                  "right": "Please reduce a little"
+                },
+                {
+                  "left": "दुसरा कलर आहे का?",
+                  "right": "Is another color available?"
+                },
+                {
+                  "left": "हे खूप महाग आहे",
+                  "right": "This is very expensive"
+                }
+              ],
+              "correctAnswer": "{\"हे कितीला आहे?\": \"How much is this?\", \"थोडं कमी करा दादा\": \"Please reduce a little\", \"दुसरा कलर आहे का?\": \"Is another color available?\", \"हे खूप महाग आहे\": \"This is very expensive\"}",
+              "explanation": "Say 'thoḍaṁ kami karā' (please reduce a little) at local shops."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Bargaining",
+          "description": "Real-life practice for shopping & bargaining",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "दुसरा कलर आहे का?",
+              "transliteration": "Dusrā kalar āhe kā?",
+              "ttsText": "दुसरा कलर आहे का?",
+              "options": [
+                "Is another color available?",
+                "This is very expensive",
+                "Will UPI work?",
+                "I don't have change"
+              ],
+              "correctAnswer": "Is another color available?",
+              "explanation": "For clothes shopping."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "यूपीआय चालेल का?",
+              "transliteration": "Yūpī-āī chālel kā?",
+              "ttsText": "यूपीआय चालेल का?",
+              "options": [
+                "Will UPI work?",
+                "I don't have change",
+                "How much is this?",
+                "Please reduce a little"
+              ],
+              "correctAnswer": "Will UPI work?",
+              "explanation": "Super practical."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I don't have change':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "माझ्याकडे सुट्टे नाहीत",
+              "options": [
+                "माझ्याकडे सुट्टे नाहीत (Mājhyākaḍe suṭṭe nāhīt)",
+                "हे खूप महाग आहे (He khūp mahāg āhe)",
+                "थोडं कमी करा दादा (Thoḍaṁ kami karā dādā)",
+                "हे कितीला आहे? (He kitīlā āhe?)"
+              ],
+              "correctAnswer": "माझ्याकडे सुट्टे नाहीत (Mājhyākaḍe suṭṭe nāhīt)",
+              "explanation": "'Suṭṭe' = loose change."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "दुसरा कलर आहे का?",
+                  "right": "Is another color available?"
+                },
+                {
+                  "left": "हे खूप महाग आहे",
+                  "right": "This is very expensive"
+                },
+                {
+                  "left": "यूपीआय चालेल का?",
+                  "right": "Will UPI work?"
+                },
+                {
+                  "left": "माझ्याकडे सुट्टे नाहीत",
+                  "right": "I don't have change"
+                }
+              ],
+              "correctAnswer": "{\"दुसरा कलर आहे का?\": \"Is another color available?\", \"हे खूप महाग आहे\": \"This is very expensive\", \"यूपीआय चालेल का?\": \"Will UPI work?\", \"माझ्याकडे सुट्टे नाहीत\": \"I don't have change\"}",
+              "explanation": "Great work mastering Unit 10!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Unit 11: Natural Spoken Marathi",
+      "description": "Sound like a local in Pune & Mumbai",
+      "colorHex": "#6366F1",
+      "guidebook": {
+        "tip": "Brisk, warm Marathi relies on 'jhālaṁ' (done), 'chālel' (works/okay), and 'kharach?' (really?).",
+        "phrases": [
+          {
+            "script": "झालं",
+            "transliteration": "Jhālaṁ",
+            "meaning": "It's done"
+          },
+          {
+            "script": "चालेल",
+            "transliteration": "Chālel",
+            "meaning": "Okay / Works"
+          },
+          {
+            "script": "खरंच?",
+            "transliteration": "Kharach?",
+            "meaning": "Really?"
+          },
+          {
+            "script": "होय",
+            "transliteration": "Hoy",
+            "meaning": "Yes"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Quick Replies",
+          "description": "Core expressions for natural spoken marathi",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "काम झालं",
+              "transliteration": "Kām jhālaṁ",
+              "ttsText": "काम झालं",
+              "options": [
+                "The work is done",
+                "That's not possible",
+                "Alright, okay",
+                "Really? Nice!"
+              ],
+              "correctAnswer": "The work is done",
+              "explanation": "Status update."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'That's not possible'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ते शक्य नाही",
+              "options": [
+                "ते शक्य नाही (Te śakya nāhī)",
+                "काम झालं (Kām jhālaṁ)",
+                "बरं, ठीक आहे (Baraṁ, ṭhīk āhe)",
+                "बघूया (Baghūyā)"
+              ],
+              "correctAnswer": "ते शक्य नाही (Te śakya nāhī)",
+              "explanation": "Polite refusal."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "काम झालं",
+                  "right": "The work is done"
+                },
+                {
+                  "left": "ते शक्य नाही",
+                  "right": "That's not possible"
+                },
+                {
+                  "left": "बरं, ठीक आहे",
+                  "right": "Alright, okay"
+                },
+                {
+                  "left": "खरंच? छान!",
+                  "right": "Really? Nice!"
+                }
+              ],
+              "correctAnswer": "{\"काम झालं\": \"The work is done\", \"ते शक्य नाही\": \"That's not possible\", \"बरं, ठीक आहे\": \"Alright, okay\", \"खरंच? छान!\": \"Really? Nice!\"}",
+              "explanation": "Brisk, warm Marathi relies on 'jhālaṁ' (done), 'chālel' (works/okay), and 'kharach?' (really?)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Natural Flow",
+          "description": "Real-life practice for natural spoken marathi",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "बरं, ठीक आहे",
+              "transliteration": "Baraṁ, ṭhīk āhe",
+              "ttsText": "बरं, ठीक आहे",
+              "options": [
+                "Alright, okay",
+                "Really? Nice!",
+                "Let's see",
+                "What's going on?"
+              ],
+              "correctAnswer": "Alright, okay",
+              "explanation": "Heard constantly."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "बघूया",
+              "transliteration": "Baghūyā",
+              "ttsText": "बघूया",
+              "options": [
+                "Let's see",
+                "What's going on?",
+                "The work is done",
+                "That's not possible"
+              ],
+              "correctAnswer": "Let's see",
+              "explanation": "Very natural."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'What's going on?':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "काय चाललंय?",
+              "options": [
+                "काय चाललंय? (Kāy chālalaṁy?)",
+                "खरंच? छान! (Kharach? Chhān!)",
+                "ते शक्य नाही (Te śakya nāhī)",
+                "काम झालं (Kām jhālaṁ)"
+              ],
+              "correctAnswer": "काय चाललंय? (Kāy chālalaṁy?)",
+              "explanation": "Casual catch-up."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "बरं, ठीक आहे",
+                  "right": "Alright, okay"
+                },
+                {
+                  "left": "खरंच? छान!",
+                  "right": "Really? Nice!"
+                },
+                {
+                  "left": "बघूया",
+                  "right": "Let's see"
+                },
+                {
+                  "left": "काय चाललंय?",
+                  "right": "What's going on?"
+                }
+              ],
+              "correctAnswer": "{\"बरं, ठीक आहे\": \"Alright, okay\", \"खरंच? छान!\": \"Really? Nice!\", \"बघूया\": \"Let's see\", \"काय चाललंय?\": \"What's going on?\"}",
+              "explanation": "Great work mastering Unit 11!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Unit 12: Grammar Glue (Case Endings)",
+      "description": "Use -madhe (in), -lā (to), -pāsūn (from), and -sāṭhī (for)",
+      "colorHex": "#0EA5E9",
+      "guidebook": {
+        "tip": "Attach endings smoothly: gharāt (at home), ōfislā (to office), gharāpāsūn (from home).",
+        "phrases": [
+          {
+            "script": "घरात",
+            "transliteration": "Gharāt",
+            "meaning": "At home"
+          },
+          {
+            "script": "ऑफिसला",
+            "transliteration": "Ōfislā",
+            "meaning": "To the office"
+          },
+          {
+            "script": "घरापासून",
+            "transliteration": "Gharāpāsūn",
+            "meaning": "From home"
+          },
+          {
+            "script": "माझ्यासाठी",
+            "transliteration": "Mājhyāsāṭhī",
+            "meaning": "For me"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "In & To",
+          "description": "Core expressions for grammar glue (case endings)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "मी घरात आहे",
+              "transliteration": "Mī gharāt āhe",
+              "ttsText": "मी घरात आहे",
+              "options": [
+                "I am at home",
+                "I am going to the office",
+                "I came from Pune",
+                "Wait for me"
+              ],
+              "correctAnswer": "I am at home",
+              "explanation": "'-āt' = inside/at."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I am going to the office'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मी ऑफिसला जातोय",
+              "options": [
+                "मी ऑफिसला जातोय (Mī ōfislā jātoy)",
+                "मी घरात आहे (Mī gharāt āhe)",
+                "मी पुण्याहून आलो (Mī Puṇyāhūn ālo)",
+                "सकाळपासून (Sakāḷpāsūn)"
+              ],
+              "correctAnswer": "मी ऑफिसला जातोय (Mī ōfislā jātoy)",
+              "explanation": "'-lā' = to."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी घरात आहे",
+                  "right": "I am at home"
+                },
+                {
+                  "left": "मी ऑफिसला जातोय",
+                  "right": "I am going to the office"
+                },
+                {
+                  "left": "मी पुण्याहून आलो",
+                  "right": "I came from Pune"
+                },
+                {
+                  "left": "माझ्यासाठी थांबा",
+                  "right": "Wait for me"
+                }
+              ],
+              "correctAnswer": "{\"मी घरात आहे\": \"I am at home\", \"मी ऑफिसला जातोय\": \"I am going to the office\", \"मी पुण्याहून आलो\": \"I came from Pune\", \"माझ्यासाठी थांबा\": \"Wait for me\"}",
+              "explanation": "Attach endings smoothly: gharāt (at home), ōfislā (to office), gharāpāsūn (from home)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "From & For",
+          "description": "Real-life practice for grammar glue (case endings)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "मी पुण्याहून आलो",
+              "transliteration": "Mī Puṇyāhūn ālo",
+              "ttsText": "मी पुण्याहून आलो",
+              "options": [
+                "I came from Pune",
+                "Wait for me",
+                "Since morning",
+                "With friends"
+              ],
+              "correctAnswer": "I came from Pune",
+              "explanation": "'-hūn/-pāsūn' = from."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "सकाळपासून",
+              "transliteration": "Sakāḷpāsūn",
+              "ttsText": "सकाळपासून",
+              "options": [
+                "Since morning",
+                "With friends",
+                "I am at home",
+                "I am going to the office"
+              ],
+              "correctAnswer": "Since morning",
+              "explanation": "Works for time words."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'With friends':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मित्रांसोबत",
+              "options": [
+                "मित्रांसोबत (Mitrāṁsōbat)",
+                "माझ्यासाठी थांबा (Mājhyāsāṭhī thāmbā)",
+                "मी ऑफिसला जातोय (Mī ōfislā jātoy)",
+                "मी घरात आहे (Mī gharāt āhe)"
+              ],
+              "correctAnswer": "मित्रांसोबत (Mitrāṁsōbat)",
+              "explanation": "'Sōbat' = with."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी पुण्याहून आलो",
+                  "right": "I came from Pune"
+                },
+                {
+                  "left": "माझ्यासाठी थांबा",
+                  "right": "Wait for me"
+                },
+                {
+                  "left": "सकाळपासून",
+                  "right": "Since morning"
+                },
+                {
+                  "left": "मित्रांसोबत",
+                  "right": "With friends"
+                }
+              ],
+              "correctAnswer": "{\"मी पुण्याहून आलो\": \"I came from Pune\", \"माझ्यासाठी थांबा\": \"Wait for me\", \"सकाळपासून\": \"Since morning\", \"मित्रांसोबत\": \"With friends\"}",
+              "explanation": "Great work mastering Unit 12!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Unit 13: Modals: Want, Can & Know",
+      "description": "Use pāhije (want), nako (don't want), purē (enough)",
+      "colorHex": "#10B981",
+      "guidebook": {
+        "tip": "Remember: 'malā ... pāhije' (I want) and 'nako' (no thanks/don't want).",
+        "phrases": [
+          {
+            "script": "पाहिजे",
+            "transliteration": "Pāhije",
+            "meaning": "Want / Need"
+          },
+          {
+            "script": "नको",
+            "transliteration": "Nako",
+            "meaning": "Don't want"
+          },
+          {
+            "script": "पुरे",
+            "transliteration": "Purē",
+            "meaning": "Enough"
+          },
+          {
+            "script": "समजलं",
+            "transliteration": "Samajlaṁ",
+            "meaning": "Understood"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Want & Enough",
+          "description": "Core expressions for modals: want, can & know",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "मला पाणी पाहिजे",
+              "transliteration": "Malā pāṇī pāhije",
+              "ttsText": "मला पाणी पाहिजे",
+              "options": [
+                "I want water",
+                "I don't want sugar",
+                "This much is enough",
+                "May I come inside?"
+              ],
+              "correctAnswer": "I want water",
+              "explanation": "Essential daily phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I don't want sugar'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मला साखर नको",
+              "options": [
+                "मला साखर नको (Malā sākhar nako)",
+                "मला पाणी पाहिजे (Malā pāṇī pāhije)",
+                "एवढं पुरे (Ēvḍhaṁ purē)",
+                "मला थोडं मराठी येतं (Malā thoḍaṁ Marāṭhī yetaṁ)"
+              ],
+              "correctAnswer": "मला साखर नको (Malā sākhar nako)",
+              "explanation": "'Nako' = don't want."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मला पाणी पाहिजे",
+                  "right": "I want water"
+                },
+                {
+                  "left": "मला साखर नको",
+                  "right": "I don't want sugar"
+                },
+                {
+                  "left": "एवढं पुरे",
+                  "right": "This much is enough"
+                },
+                {
+                  "left": "मी आत येऊ का?",
+                  "right": "May I come inside?"
+                }
+              ],
+              "correctAnswer": "{\"मला पाणी पाहिजे\": \"I want water\", \"मला साखर नको\": \"I don't want sugar\", \"एवढं पुरे\": \"This much is enough\", \"मी आत येऊ का?\": \"May I come inside?\"}",
+              "explanation": "Remember: 'malā ... pāhije' (I want) and 'nako' (no thanks/don't want)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Can & Know",
+          "description": "Real-life practice for modals: want, can & know",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "एवढं पुरे",
+              "transliteration": "Ēvḍhaṁ purē",
+              "ttsText": "एवढं पुरे",
+              "options": [
+                "This much is enough",
+                "May I come inside?",
+                "I know a little Marathi",
+                "Now I understood"
+              ],
+              "correctAnswer": "This much is enough",
+              "explanation": "Handy while eating."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "मला थोडं मराठी येतं",
+              "transliteration": "Malā thoḍaṁ Marāṭhī yetaṁ",
+              "ttsText": "मला थोडं मराठी येतं",
+              "options": [
+                "I know a little Marathi",
+                "Now I understood",
+                "I want water",
+                "I don't want sugar"
+              ],
+              "correctAnswer": "I know a little Marathi",
+              "explanation": "Always wins smiles!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Now I understood':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "आता समजलं",
+              "options": [
+                "आता समजलं (Ātā samajlaṁ)",
+                "मी आत येऊ का? (Mī āt yeū kā?)",
+                "मला साखर नको (Malā sākhar nako)",
+                "मला पाणी पाहिजे (Malā pāṇī pāhije)"
+              ],
+              "correctAnswer": "आता समजलं (Ātā samajlaṁ)",
+              "explanation": "Natural reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "एवढं पुरे",
+                  "right": "This much is enough"
+                },
+                {
+                  "left": "मी आत येऊ का?",
+                  "right": "May I come inside?"
+                },
+                {
+                  "left": "मला थोडं मराठी येतं",
+                  "right": "I know a little Marathi"
+                },
+                {
+                  "left": "आता समजलं",
+                  "right": "Now I understood"
+                }
+              ],
+              "correctAnswer": "{\"एवढं पुरे\": \"This much is enough\", \"मी आत येऊ का?\": \"May I come inside?\", \"मला थोडं मराठी येतं\": \"I know a little Marathi\", \"आता समजलं\": \"Now I understood\"}",
+              "explanation": "Great work mastering Unit 13!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Unit 14: Connectors & 'If' Clauses",
+      "description": "Join ideas with paṇ (but), kāraṇ (because), jar (if)",
+      "colorHex": "#F59E0B",
+      "guidebook": {
+        "tip": "Connect sentences smoothly using 'paṇ' (but) and 'jar ... tar' (if ... then).",
+        "phrases": [
+          {
+            "script": "पण",
+            "transliteration": "Paṇ",
+            "meaning": "But"
+          },
+          {
+            "script": "कारण",
+            "transliteration": "Kāraṇ",
+            "meaning": "Because"
+          },
+          {
+            "script": "नंतर",
+            "transliteration": "Nantar",
+            "meaning": "Later / Then"
+          },
+          {
+            "script": "जर",
+            "transliteration": "Jar",
+            "meaning": "If"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Linking Ideas",
+          "description": "Core expressions for connectors & 'if' clauses",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "मी येईन, पण उशीर होईल",
+              "transliteration": "Mī yeīn, paṇ uśīr hoīl",
+              "ttsText": "मी येईन, पण उशीर होईल",
+              "options": [
+                "I'll come, but I'll be late",
+                "I'll call later",
+                "Because traffic is heavy",
+                "Come if you get time"
+              ],
+              "correctAnswer": "I'll come, but I'll be late",
+              "explanation": "'Paṇ' = but."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I'll call later'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "नंतर कॉल करतो",
+              "options": [
+                "नंतर कॉल करतो (Nantar kāl karto)",
+                "मी येईन, पण उशीर होईल (Mī yeīn, paṇ uśīr hoīl)",
+                "कारण ट्रॅफिक जास्त आहे (Kāraṇ ṭrāfik jāsta āhe)",
+                "पाऊस आला तर (Pāūs ālā tar)"
+              ],
+              "correctAnswer": "नंतर कॉल करतो (Nantar kāl karto)",
+              "explanation": "'Nantar' = later."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी येईन, पण उशीर होईल",
+                  "right": "I'll come, but I'll be late"
+                },
+                {
+                  "left": "नंतर कॉल करतो",
+                  "right": "I'll call later"
+                },
+                {
+                  "left": "कारण ट्रॅफिक जास्त आहे",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "वेळ मिळाला तर या",
+                  "right": "Come if you get time"
+                }
+              ],
+              "correctAnswer": "{\"मी येईन, पण उशीर होईल\": \"I'll come, but I'll be late\", \"नंतर कॉल करतो\": \"I'll call later\", \"कारण ट्रॅफिक जास्त आहे\": \"Because traffic is heavy\", \"वेळ मिळाला तर या\": \"Come if you get time\"}",
+              "explanation": "Connect sentences smoothly using 'paṇ' (but) and 'jar ... tar' (if ... then)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "'If' Sentences",
+          "description": "Real-life practice for connectors & 'if' clauses",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "कारण ट्रॅफिक जास्त आहे",
+              "transliteration": "Kāraṇ ṭrāfik jāsta āhe",
+              "ttsText": "कारण ट्रॅफिक जास्त आहे",
+              "options": [
+                "Because traffic is heavy",
+                "Come if you get time",
+                "If it rains",
+                "Tell me if needed"
+              ],
+              "correctAnswer": "Because traffic is heavy",
+              "explanation": "'Kāraṇ' = because."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "पाऊस आला तर",
+              "transliteration": "Pāūs ālā tar",
+              "ttsText": "पाऊस आला तर",
+              "options": [
+                "If it rains",
+                "Tell me if needed",
+                "I'll come, but I'll be late",
+                "I'll call later"
+              ],
+              "correctAnswer": "If it rains",
+              "explanation": "'Pāūs' = rain."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Tell me if needed':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "गरज असेल तर सांगा",
+              "options": [
+                "गरज असेल तर सांगा (Garaj asēl tar sāṅgā)",
+                "वेळ मिळाला तर या (Vēḷ miḷālā tar yā)",
+                "नंतर कॉल करतो (Nantar kāl karto)",
+                "मी येईन, पण उशीर होईल (Mī yeīn, paṇ uśīr hoīl)"
+              ],
+              "correctAnswer": "गरज असेल तर सांगा (Garaj asēl tar sāṅgā)",
+              "explanation": "Helpful offer."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "कारण ट्रॅफिक जास्त आहे",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "वेळ मिळाला तर या",
+                  "right": "Come if you get time"
+                },
+                {
+                  "left": "पाऊस आला तर",
+                  "right": "If it rains"
+                },
+                {
+                  "left": "गरज असेल तर सांगा",
+                  "right": "Tell me if needed"
+                }
+              ],
+              "correctAnswer": "{\"कारण ट्रॅफिक जास्त आहे\": \"Because traffic is heavy\", \"वेळ मिळाला तर या\": \"Come if you get time\", \"पाऊस आला तर\": \"If it rains\", \"गरज असेल तर सांगा\": \"Tell me if needed\"}",
+              "explanation": "Great work mastering Unit 14!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Unit 15: House, Rent & Repairs",
+      "description": "Speak with landlords, helpers, and technicians",
+      "colorHex": "#EF4444",
+      "guidebook": {
+        "tip": "Core terms: bhāḍaṁ (rent), pāṇī (water), lāīṭ (electricity), chāvī (key).",
+        "phrases": [
+          {
+            "script": "भाडं किती?",
+            "transliteration": "Bhāḍaṁ kitī?",
+            "meaning": "How much is rent?"
+          },
+          {
+            "script": "पाणी येत नाही",
+            "transliteration": "Pāṇī yet nāhī",
+            "meaning": "Water isn't coming"
+          },
+          {
+            "script": "चालत नाही",
+            "transliteration": "Chālat nāhī",
+            "meaning": "Not working"
+          },
+          {
+            "script": "चावी",
+            "transliteration": "Chāvī",
+            "meaning": "Key"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Rent & Utilities",
+          "description": "Core expressions for house, rent & repairs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "महिन्याचं भाडं किती?",
+              "transliteration": "Mahinyāchaṁ bhāḍaṁ kitī?",
+              "ttsText": "महिन्याचं भाडं किती?",
+              "options": [
+                "How much is monthly rent?",
+                "The fan is not working",
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow"
+              ],
+              "correctAnswer": "How much is monthly rent?",
+              "explanation": "'Mahinā' = month."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'The fan is not working'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "फॅन चालत नाहीये",
+              "options": [
+                "फॅन चालत नाहीये (Fyān chālat nāhīye)",
+                "महिन्याचं भाडं किती? (Mahinyāchaṁ bhāḍaṁ kitī?)",
+                "नळातून पाणी गळतंय (Naḷātūn pāṇī gaḷtaṁy)",
+                "रिपेअरला किती लागेल? (Ripeyarlā kitī lāgēl?)"
+              ],
+              "correctAnswer": "फॅन चालत नाहीये (Fyān chālat nāhīye)",
+              "explanation": "Works for any appliance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "महिन्याचं भाडं किती?",
+                  "right": "How much is monthly rent?"
+                },
+                {
+                  "left": "फॅन चालत नाहीये",
+                  "right": "The fan is not working"
+                },
+                {
+                  "left": "नळातून पाणी गळतंय",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "उद्या थोडं लवकर या",
+                  "right": "Come a bit early tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"महिन्याचं भाडं किती?\": \"How much is monthly rent?\", \"फॅन चालत नाहीये\": \"The fan is not working\", \"नळातून पाणी गळतंय\": \"Water is leaking from the tap\", \"उद्या थोडं लवकर या\": \"Come a bit early tomorrow\"}",
+              "explanation": "Core terms: bhāḍaṁ (rent), pāṇī (water), lāīṭ (electricity), chāvī (key)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Repairs",
+          "description": "Real-life practice for house, rent & repairs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "नळातून पाणी गळतंय",
+              "transliteration": "Naḷātūn pāṇī gaḷtaṁy",
+              "ttsText": "नळातून पाणी गळतंय",
+              "options": [
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow",
+                "How much will repair cost?",
+                "I have sent the rent"
+              ],
+              "correctAnswer": "Water is leaking from the tap",
+              "explanation": "'Gaḷtaṁy' = leaking."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "रिपेअरला किती लागेल?",
+              "transliteration": "Ripeyarlā kitī lāgēl?",
+              "ttsText": "रिपेअरला किती लागेल?",
+              "options": [
+                "How much will repair cost?",
+                "I have sent the rent",
+                "How much is monthly rent?",
+                "The fan is not working"
+              ],
+              "correctAnswer": "How much will repair cost?",
+              "explanation": "Clear question."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have sent the rent':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "भाडं पाठवलं आहे",
+              "options": [
+                "भाडं पाठवलं आहे (Bhāḍaṁ pāṭhavlaṁ āhe)",
+                "उद्या थोडं लवकर या (Udyā thoḍaṁ lavkar yā)",
+                "फॅन चालत नाहीये (Fyān chālat nāhīye)",
+                "महिन्याचं भाडं किती? (Mahinyāchaṁ bhāḍaṁ kitī?)"
+              ],
+              "correctAnswer": "भाडं पाठवलं आहे (Bhāḍaṁ pāṭhavlaṁ āhe)",
+              "explanation": "'Pāṭhavlaṁ' = sent."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "नळातून पाणी गळतंय",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "उद्या थोडं लवकर या",
+                  "right": "Come a bit early tomorrow"
+                },
+                {
+                  "left": "रिपेअरला किती लागेल?",
+                  "right": "How much will repair cost?"
+                },
+                {
+                  "left": "भाडं पाठवलं आहे",
+                  "right": "I have sent the rent"
+                }
+              ],
+              "correctAnswer": "{\"नळातून पाणी गळतंय\": \"Water is leaking from the tap\", \"उद्या थोडं लवकर या\": \"Come a bit early tomorrow\", \"रिपेअरला किती लागेल?\": \"How much will repair cost?\", \"भाडं पाठवलं आहे\": \"I have sent the rent\"}",
+              "explanation": "Great work mastering Unit 15!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 16,
+      "title": "Unit 16: Workplace & Office Talk",
+      "description": "Chat with colleagues about tea, meetings, and WFH",
+      "colorHex": "#3B82F6",
+      "guidebook": {
+        "tip": "Ask 'chahā ghyāychā kā?' to invite teammates for a quick break.",
+        "phrases": [
+          {
+            "script": "चहा प्यायला जाऊया?",
+            "transliteration": "Chahā pyāylā jāūyā?",
+            "meaning": "Shall we go for tea?"
+          },
+          {
+            "script": "काम जास्त आहे",
+            "transliteration": "Kām jāsta āhe",
+            "meaning": "Heavy work"
+          },
+          {
+            "script": "मी निघतोय",
+            "transliteration": "Mī nightoy",
+            "meaning": "I am leaving"
+          },
+          {
+            "script": "उद्या भेटू",
+            "transliteration": "Udyā bhēṭū",
+            "meaning": "See you tomorrow"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Tea & Work",
+          "description": "Core expressions for workplace & office talk",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "चहा प्यायला जाऊया?",
+              "transliteration": "Chahā pyāylā jāūyā?",
+              "ttsText": "चहा प्यायला जाऊया?",
+              "options": [
+                "Shall we go for tea?",
+                "Work is very heavy today",
+                "I have a meeting at 3",
+                "I'll work from home tomorrow"
+              ],
+              "correctAnswer": "Shall we go for tea?",
+              "explanation": "Friendly invite."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Work is very heavy today'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "आज काम खूप जास्त आहे",
+              "options": [
+                "आज काम खूप जास्त आहे (Āj kām khūp jāsta āhe)",
+                "चहा प्यायला जाऊया? (Chahā pyāylā jāūyā?)",
+                "तीन वाजता मीटिंग आहे (Tīn vājatā mīṭiṅg āhe)",
+                "मी आता निघतोय (Mī ātā nightoy)"
+              ],
+              "correctAnswer": "आज काम खूप जास्त आहे (Āj kām khūp jāsta āhe)",
+              "explanation": "'Kām' = work."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "चहा प्यायला जाऊया?",
+                  "right": "Shall we go for tea?"
+                },
+                {
+                  "left": "आज काम खूप जास्त आहे",
+                  "right": "Work is very heavy today"
+                },
+                {
+                  "left": "तीन वाजता मीटिंग आहे",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "उद्या घरून काम करेन",
+                  "right": "I'll work from home tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"चहा प्यायला जाऊया?\": \"Shall we go for tea?\", \"आज काम खूप जास्त आहे\": \"Work is very heavy today\", \"तीन वाजता मीटिंग आहे\": \"I have a meeting at 3\", \"उद्या घरून काम करेन\": \"I'll work from home tomorrow\"}",
+              "explanation": "Ask 'chahā ghyāychā kā?' to invite teammates for a quick break."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Meetings & Exit",
+          "description": "Real-life practice for workplace & office talk",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "तीन वाजता मीटिंग आहे",
+              "transliteration": "Tīn vājatā mīṭiṅg āhe",
+              "ttsText": "तीन वाजता मीटिंग आहे",
+              "options": [
+                "I have a meeting at 3",
+                "I'll work from home tomorrow",
+                "I am leaving now",
+                "See you tomorrow"
+              ],
+              "correctAnswer": "I have a meeting at 3",
+              "explanation": "'Vājatā' = o'clock."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "मी आता निघतोय",
+              "transliteration": "Mī ātā nightoy",
+              "ttsText": "मी आता निघतोय",
+              "options": [
+                "I am leaving now",
+                "See you tomorrow",
+                "Shall we go for tea?",
+                "Work is very heavy today"
+              ],
+              "correctAnswer": "I am leaving now",
+              "explanation": "Natural exit."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'See you tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "उद्या भेटू",
+              "options": [
+                "उद्या भेटू (Udyā bhēṭū)",
+                "उद्या घरून काम करेन (Udyā gharūn kām karēn)",
+                "आज काम खूप जास्त आहे (Āj kām khūp jāsta āhe)",
+                "चहा प्यायला जाऊया? (Chahā pyāylā jāūyā?)"
+              ],
+              "correctAnswer": "उद्या भेटू (Udyā bhēṭū)",
+              "explanation": "'Bhēṭū' = let's meet."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "तीन वाजता मीटिंग आहे",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "उद्या घरून काम करेन",
+                  "right": "I'll work from home tomorrow"
+                },
+                {
+                  "left": "मी आता निघतोय",
+                  "right": "I am leaving now"
+                },
+                {
+                  "left": "उद्या भेटू",
+                  "right": "See you tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"तीन वाजता मीटिंग आहे\": \"I have a meeting at 3\", \"उद्या घरून काम करेन\": \"I'll work from home tomorrow\", \"मी आता निघतोय\": \"I am leaving now\", \"उद्या भेटू\": \"See you tomorrow\"}",
+              "explanation": "Great work mastering Unit 16!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 17,
+      "title": "Unit 17: Health, Doctor & Pharmacy",
+      "description": "Describe symptoms and ask for medicines",
+      "colorHex": "#14B8A6",
+      "guidebook": {
+        "tip": "Use 'dukhtaṁy' (hurts): ḍōkaṁ dukhtaṁy (headache), pōṭ dukhtaṁy (stomachache).",
+        "phrases": [
+          {
+            "script": "तब्येत बरी नाही",
+            "transliteration": "Tabyēt barī nāhī",
+            "meaning": "I'm not feeling well"
+          },
+          {
+            "script": "ताप आहे",
+            "transliteration": "Tāp āhe",
+            "meaning": "I have a fever"
+          },
+          {
+            "script": "डोकं दुखतंय",
+            "transliteration": "Ḍōkaṁ dukhtaṁy",
+            "meaning": "Headache"
+          },
+          {
+            "script": "जेवणानंतर",
+            "transliteration": "Jēvaṇānantar",
+            "meaning": "After food"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Symptoms",
+          "description": "Core expressions for health, doctor & pharmacy",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "माझी तब्येत बरी नाही",
+              "transliteration": "Mājhī tabyēt barī nāhī",
+              "ttsText": "माझी तब्येत बरी नाही",
+              "options": [
+                "I am not feeling well",
+                "I have fever since yesterday",
+                "My head hurts a lot",
+                "Twice a day"
+              ],
+              "correctAnswer": "I am not feeling well",
+              "explanation": "Universal phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I have fever since yesterday'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "कालपासून ताप आहे",
+              "options": [
+                "कालपासून ताप आहे (Kālpāsūn tāp āhe)",
+                "माझी तब्येत बरी नाही (Mājhī tabyēt barī nāhī)",
+                "खूप डोकं दुखतंय (Khūp ḍōkaṁ dukhtaṁy)",
+                "हे औषध आहे का? (He auṣadh āhe kā?)"
+              ],
+              "correctAnswer": "कालपासून ताप आहे (Kālpāsūn tāp āhe)",
+              "explanation": "'Tāp' = fever."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "माझी तब्येत बरी नाही",
+                  "right": "I am not feeling well"
+                },
+                {
+                  "left": "कालपासून ताप आहे",
+                  "right": "I have fever since yesterday"
+                },
+                {
+                  "left": "खूप डोकं दुखतंय",
+                  "right": "My head hurts a lot"
+                },
+                {
+                  "left": "दिवसातून दोन वेळा",
+                  "right": "Twice a day"
+                }
+              ],
+              "correctAnswer": "{\"माझी तब्येत बरी नाही\": \"I am not feeling well\", \"कालपासून ताप आहे\": \"I have fever since yesterday\", \"खूप डोकं दुखतंय\": \"My head hurts a lot\", \"दिवसातून दोन वेळा\": \"Twice a day\"}",
+              "explanation": "Use 'dukhtaṁy' (hurts): ḍōkaṁ dukhtaṁy (headache), pōṭ dukhtaṁy (stomachache)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Doctor & Pharmacy",
+          "description": "Real-life practice for health, doctor & pharmacy",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "खूप डोकं दुखतंय",
+              "transliteration": "Khūp ḍōkaṁ dukhtaṁy",
+              "ttsText": "खूप डोकं दुखतंय",
+              "options": [
+                "My head hurts a lot",
+                "Twice a day",
+                "Do you have this medicine?",
+                "Get well soon"
+              ],
+              "correctAnswer": "My head hurts a lot",
+              "explanation": "'Dukhtaṁy' = hurts."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "हे औषध आहे का?",
+              "transliteration": "He auṣadh āhe kā?",
+              "ttsText": "हे औषध आहे का?",
+              "options": [
+                "Do you have this medicine?",
+                "Get well soon",
+                "I am not feeling well",
+                "I have fever since yesterday"
+              ],
+              "correctAnswer": "Do you have this medicine?",
+              "explanation": "'Auṣadh' = medicine."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Get well soon':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "लवकर बरे व्हा",
+              "options": [
+                "लवकर बरे व्हा (Lavkar barē vhā)",
+                "दिवसातून दोन वेळा (Divasātūn don vēḷā)",
+                "कालपासून ताप आहे (Kālpāsūn tāp āhe)",
+                "माझी तब्येत बरी नाही (Mājhī tabyēt barī nāhī)"
+              ],
+              "correctAnswer": "लवकर बरे व्हा (Lavkar barē vhā)",
+              "explanation": "Warm wish."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "खूप डोकं दुखतंय",
+                  "right": "My head hurts a lot"
+                },
+                {
+                  "left": "दिवसातून दोन वेळा",
+                  "right": "Twice a day"
+                },
+                {
+                  "left": "हे औषध आहे का?",
+                  "right": "Do you have this medicine?"
+                },
+                {
+                  "left": "लवकर बरे व्हा",
+                  "right": "Get well soon"
+                }
+              ],
+              "correctAnswer": "{\"खूप डोकं दुखतंय\": \"My head hurts a lot\", \"दिवसातून दोन वेळा\": \"Twice a day\", \"हे औषध आहे का?\": \"Do you have this medicine?\", \"लवकर बरे व्हा\": \"Get well soon\"}",
+              "explanation": "Great work mastering Unit 17!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 18,
+      "title": "Unit 18: Phone Calls & Deliveries",
+      "description": "Answer calls and guide delivery riders cleanly",
+      "colorHex": "#A855F7",
+      "guidebook": {
+        "tip": "Simple phrases: gēṭjavaḷ yā (come near the gate), sekyūriṭīkaḍe dyā (give to security).",
+        "phrases": [
+          {
+            "script": "कोण बोलतंय?",
+            "transliteration": "Kōṇ bōltaṁy?",
+            "meaning": "Who is speaking?"
+          },
+          {
+            "script": "आवाज येत नाहीये",
+            "transliteration": "Āvāj yet nāhīye",
+            "meaning": "Can't hear you"
+          },
+          {
+            "script": "गेटजवळ या",
+            "transliteration": "Geṭjavaḷ yā",
+            "meaning": "Come near the gate"
+          },
+          {
+            "script": "खाली येतोय",
+            "transliteration": "Khālī yetoy",
+            "meaning": "Coming down"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Phone Calls",
+          "description": "Core expressions for phone calls & deliveries",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "हॅलो, कोण बोलतंय?",
+              "transliteration": "Hǎlo, kōṇ bōltaṁy?",
+              "ttsText": "हॅलो, कोण बोलतंय?",
+              "options": [
+                "Hello, who is speaking?",
+                "I can't hear properly",
+                "I'll call in 5 minutes",
+                "Come near the main gate"
+              ],
+              "correctAnswer": "Hello, who is speaking?",
+              "explanation": "Polite opener."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I can't hear properly'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "नीट ऐकू येत नाहीये",
+              "options": [
+                "नीट ऐकू येत नाहीये (Nīṭ aikū yet nāhīye)",
+                "हॅलो, कोण बोलतंय? (Hǎlo, kōṇ bōltaṁy?)",
+                "पाच मिनिटांत कॉल करतो (Pāch miniṭānt kāl karto)",
+                "सिक्युरिटीकडे द्या (Sikyōriṭīkaḍe dyā)"
+              ],
+              "correctAnswer": "नीट ऐकू येत नाहीये (Nīṭ aikū yet nāhīye)",
+              "explanation": "Bad network helper."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "हॅलो, कोण बोलतंय?",
+                  "right": "Hello, who is speaking?"
+                },
+                {
+                  "left": "नीट ऐकू येत नाहीये",
+                  "right": "I can't hear properly"
+                },
+                {
+                  "left": "पाच मिनिटांत कॉल करतो",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "मेन गेटजवळ या",
+                  "right": "Come near the main gate"
+                }
+              ],
+              "correctAnswer": "{\"हॅलो, कोण बोलतंय?\": \"Hello, who is speaking?\", \"नीट ऐकू येत नाहीये\": \"I can't hear properly\", \"पाच मिनिटांत कॉल करतो\": \"I'll call in 5 minutes\", \"मेन गेटजवळ या\": \"Come near the main gate\"}",
+              "explanation": "Simple phrases: gēṭjavaḷ yā (come near the gate), sekyūriṭīkaḍe dyā (give to security)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Deliveries",
+          "description": "Real-life practice for phone calls & deliveries",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "पाच मिनिटांत कॉल करतो",
+              "transliteration": "Pāch miniṭānt kāl karto",
+              "ttsText": "पाच मिनिटांत कॉल करतो",
+              "options": [
+                "I'll call in 5 minutes",
+                "Come near the main gate",
+                "Please give it to security",
+                "I have paid online"
+              ],
+              "correctAnswer": "I'll call in 5 minutes",
+              "explanation": "Quick callback."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "सिक्युरिटीकडे द्या",
+              "transliteration": "Sikyōriṭīkaḍe dyā",
+              "ttsText": "सिक्युरिटीकडे द्या",
+              "options": [
+                "Please give it to security",
+                "I have paid online",
+                "Hello, who is speaking?",
+                "I can't hear properly"
+              ],
+              "correctAnswer": "Please give it to security",
+              "explanation": "Easy drop-off."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have paid online':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ऑनलाइन पे केलंय",
+              "options": [
+                "ऑनलाइन पे केलंय (Ōn-lāin pe kelaṁy)",
+                "मेन गेटजवळ या (Men geṭjavaḷ yā)",
+                "नीट ऐकू येत नाहीये (Nīṭ aikū yet nāhīye)",
+                "हॅलो, कोण बोलतंय? (Hǎlo, kōṇ bōltaṁy?)"
+              ],
+              "correctAnswer": "ऑनलाइन पे केलंय (Ōn-lāin pe kelaṁy)",
+              "explanation": "Clear confirmation."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "पाच मिनिटांत कॉल करतो",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "मेन गेटजवळ या",
+                  "right": "Come near the main gate"
+                },
+                {
+                  "left": "सिक्युरिटीकडे द्या",
+                  "right": "Please give it to security"
+                },
+                {
+                  "left": "ऑनलाइन पे केलंय",
+                  "right": "I have paid online"
+                }
+              ],
+              "correctAnswer": "{\"पाच मिनिटांत कॉल करतो\": \"I'll call in 5 minutes\", \"मेन गेटजवळ या\": \"Come near the main gate\", \"सिक्युरिटीकडे द्या\": \"Please give it to security\", \"ऑनलाइन पे केलंय\": \"I have paid online\"}",
+              "explanation": "Great work mastering Unit 18!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 19,
+      "title": "Unit 19: Friends & Pune/Mumbai Vibe",
+      "description": "Warm everyday Marathi slang and friendship",
+      "colorHex": "#F97316",
+      "guidebook": {
+        "tip": "Classic friendly Marathi: 'ekdam kaḍak!' / 'bhārī!' (awesome), 'mitrā' (buddy), 'kāḷjī nako' (don't worry).",
+        "phrases": [
+          {
+            "script": "भारी आहे!",
+            "transliteration": "Bhārī āhe!",
+            "meaning": "It's awesome!"
+          },
+          {
+            "script": "काय चाललंय?",
+            "transliteration": "Kāy chālalaṁy?",
+            "meaning": "What's up?"
+          },
+          {
+            "script": "काळजी करू नका",
+            "transliteration": "Kāḷjī karū nakā",
+            "meaning": "Don't worry"
+          },
+          {
+            "script": "नक्कीच",
+            "transliteration": "Nakkīch",
+            "meaning": "Definitely"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Hanging Out",
+          "description": "Core expressions for friends & pune/mumbai vibe",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "हे खूप भारी आहे!",
+              "transliteration": "He khūp bhārī āhe!",
+              "ttsText": "हे खूप भारी आहे!",
+              "options": [
+                "This is super awesome!",
+                "Let's meet this evening",
+                "I will definitely come",
+                "Don't worry"
+              ],
+              "correctAnswer": "This is super awesome!",
+              "explanation": "'Bhārī' = awesome."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Let's meet this evening'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "संध्याकाळी भेटूया",
+              "options": [
+                "संध्याकाळी भेटूया (Sandhyākāḷī bhēṭūyā)",
+                "हे खूप भारी आहे! (He khūp bhārī āhe!)",
+                "मी नक्की येईन (Mī nakkī yeīn)",
+                "भेटून आनंद झाला (Bhēṭūn ānanda jhālā)"
+              ],
+              "correctAnswer": "संध्याकाळी भेटूया (Sandhyākāḷī bhēṭūyā)",
+              "explanation": "'Sandhyākāḷ' = evening."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "हे खूप भारी आहे!",
+                  "right": "This is super awesome!"
+                },
+                {
+                  "left": "संध्याकाळी भेटूया",
+                  "right": "Let's meet this evening"
+                },
+                {
+                  "left": "मी नक्की येईन",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "काळजी करू नका",
+                  "right": "Don't worry"
+                }
+              ],
+              "correctAnswer": "{\"हे खूप भारी आहे!\": \"This is super awesome!\", \"संध्याकाळी भेटूया\": \"Let's meet this evening\", \"मी नक्की येईन\": \"I will definitely come\", \"काळजी करू नका\": \"Don't worry\"}",
+              "explanation": "Classic friendly Marathi: 'ekdam kaḍak!' / 'bhārī!' (awesome), 'mitrā' (buddy), 'kāḷjī nako' (don't worry)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Warm Slang",
+          "description": "Real-life practice for friends & pune/mumbai vibe",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "मी नक्की येईन",
+              "transliteration": "Mī nakkī yeīn",
+              "ttsText": "मी नक्की येईन",
+              "options": [
+                "I will definitely come",
+                "Don't worry",
+                "Nice meeting you",
+                "No problem at all"
+              ],
+              "correctAnswer": "I will definitely come",
+              "explanation": "'Nakkī' = sure."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "भेटून आनंद झाला",
+              "transliteration": "Bhēṭūn ānanda jhālā",
+              "ttsText": "भेटून आनंद झाला",
+              "options": [
+                "Nice meeting you",
+                "No problem at all",
+                "This is super awesome!",
+                "Let's meet this evening"
+              ],
+              "correctAnswer": "Nice meeting you",
+              "explanation": "Warm parting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'No problem at all':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "काही प्रॉब्लेम नाही",
+              "options": [
+                "काही प्रॉब्लेम नाही (Kāhī prōblēm nāhī)",
+                "काळजी करू नका (Kāḷjī karū nakā)",
+                "संध्याकाळी भेटूया (Sandhyākāḷī bhēṭūyā)",
+                "हे खूप भारी आहे! (He khūp bhārī āhe!)"
+              ],
+              "correctAnswer": "काही प्रॉब्लेम नाही (Kāhī prōblēm nāhī)",
+              "explanation": "Helpful reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "मी नक्की येईन",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "काळजी करू नका",
+                  "right": "Don't worry"
+                },
+                {
+                  "left": "भेटून आनंद झाला",
+                  "right": "Nice meeting you"
+                },
+                {
+                  "left": "काही प्रॉब्लेम नाही",
+                  "right": "No problem at all"
+                }
+              ],
+              "correctAnswer": "{\"मी नक्की येईन\": \"I will definitely come\", \"काळजी करू नका\": \"Don't worry\", \"भेटून आनंद झाला\": \"Nice meeting you\", \"काही प्रॉब्लेम नाही\": \"No problem at all\"}",
+              "explanation": "Great work mastering Unit 19!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 20,
+      "title": "Unit 20: Opinions, Stories & Capstone",
+      "description": "Share opinions, tell stories, and celebrate festivals",
+      "colorHex": "#22C55E",
+      "guidebook": {
+        "tip": "Celebrate with 'Guḍhī Pāḍvyāchyā śubhēchchhā!' — congrats on finishing all 20 units!",
+        "phrases": [
+          {
+            "script": "माझ्या मते",
+            "transliteration": "Mājhyā matē",
+            "meaning": "In my opinion"
+          },
+          {
+            "script": "चांगली आयडिया",
+            "transliteration": "Chāṅglī āiḍiyā",
+            "meaning": "Good idea"
+          },
+          {
+            "script": "खूप मजा आली",
+            "transliteration": "Khūp majā ālī",
+            "meaning": "It was so much fun"
+          },
+          {
+            "script": "शुभेच्छा!",
+            "transliteration": "Śubhēchchhā!",
+            "meaning": "Best wishes!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Opinions & Tales",
+          "description": "Core expressions for opinions, stories & capstone",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "माझ्या मते ही चांगली आयडिया आहे",
+              "transliteration": "Mājhyā matē hī chāṅglī āiḍiyā āhe",
+              "ttsText": "माझ्या मते ही चांगली आयडिया आहे",
+              "options": [
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?",
+                "It was so much fun!",
+                "You speak Marathi well"
+              ],
+              "correctAnswer": "In my opinion this is a good idea",
+              "explanation": "Natural phrasing."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Do you know what happened yesterday?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "काल काय झालं माहितेय?",
+              "options": [
+                "काल काय झालं माहितेय? (Kāl kāy jhālaṁ māhitey?)",
+                "माझ्या मते ही चांगली आयडिया आहे (Mājhyā matē hī chāṅglī āiḍiyā āhe)",
+                "खूप मजा आली! (Khūp majā ālī!)",
+                "गुढीपाडव्याच्या शुभेच्छा! (Guḍhīpāḍvyāchyā śubhēchchhā!)"
+              ],
+              "correctAnswer": "काल काय झालं माहितेय? (Kāl kāy jhālaṁ māhitey?)",
+              "explanation": "Start any story."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "माझ्या मते ही चांगली आयडिया आहे",
+                  "right": "In my opinion this is a good idea"
+                },
+                {
+                  "left": "काल काय झालं माहितेय?",
+                  "right": "Do you know what happened yesterday?"
+                },
+                {
+                  "left": "खूप मजा आली!",
+                  "right": "It was so much fun!"
+                },
+                {
+                  "left": "तुम्ही मराठी छान बोलता",
+                  "right": "You speak Marathi well"
+                }
+              ],
+              "correctAnswer": "{\"माझ्या मते ही चांगली आयडिया आहे\": \"In my opinion this is a good idea\", \"काल काय झालं माहितेय?\": \"Do you know what happened yesterday?\", \"खूप मजा आली!\": \"It was so much fun!\", \"तुम्ही मराठी छान बोलता\": \"You speak Marathi well\"}",
+              "explanation": "Celebrate with 'Guḍhī Pāḍvyāchyā śubhēchchhā!' — congrats on finishing all 20 units!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Culture Capstone",
+          "description": "Real-life practice for opinions, stories & capstone",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "खूप मजा आली!",
+              "transliteration": "Khūp majā ālī!",
+              "ttsText": "खूप मजा आली!",
+              "options": [
+                "It was so much fun!",
+                "You speak Marathi well",
+                "Happy Gudi Padwa!",
+                "I really love Maharashtra"
+              ],
+              "correctAnswer": "It was so much fun!",
+              "explanation": "Great recap."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "गुढीपाडव्याच्या शुभेच्छा!",
+              "transliteration": "Guḍhīpāḍvyāchyā śubhēchchhā!",
+              "ttsText": "गुढीपाडव्याच्या शुभेच्छा!",
+              "options": [
+                "Happy Gudi Padwa!",
+                "I really love Maharashtra",
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?"
+              ],
+              "correctAnswer": "Happy Gudi Padwa!",
+              "explanation": "Festival greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I really love Maharashtra':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "मला महाराष्ट्र खूप आवडतो",
+              "options": [
+                "मला महाराष्ट्र खूप आवडतो (Malā Mahārāṣṭra khūp āvaḍto)",
+                "तुम्ही मराठी छान बोलता (Tumhī Marāṭhī chhān boltā)",
+                "काल काय झालं माहितेय? (Kāl kāy jhālaṁ māhitey?)",
+                "माझ्या मते ही चांगली आयडिया आहे (Mājhyā matē hī chāṅglī āiḍiyā āhe)"
+              ],
+              "correctAnswer": "मला महाराष्ट्र खूप आवडतो (Malā Mahārāṣṭra khūp āvaḍto)",
+              "explanation": "Capstone finale!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "खूप मजा आली!",
+                  "right": "It was so much fun!"
+                },
+                {
+                  "left": "तुम्ही मराठी छान बोलता",
+                  "right": "You speak Marathi well"
+                },
+                {
+                  "left": "गुढीपाडव्याच्या शुभेच्छा!",
+                  "right": "Happy Gudi Padwa!"
+                },
+                {
+                  "left": "मला महाराष्ट्र खूप आवडतो",
+                  "right": "I really love Maharashtra"
+                }
+              ],
+              "correctAnswer": "{\"खूप मजा आली!\": \"It was so much fun!\", \"तुम्ही मराठी छान बोलता\": \"You speak Marathi well\", \"गुढीपाडव्याच्या शुभेच्छा!\": \"Happy Gudi Padwa!\", \"मला महाराष्ट्र खूप आवडतो\": \"I really love Maharashtra\"}",
+              "explanation": "Great work mastering Unit 20!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3705 @@
+{
+  "code": "ta",
+  "name": "Tamil",
+  "nativeName": "தமிழ்",
+  "ttsLocale": "ta-IN",
+  "isActive": true,
+  "sortOrder": 3,
+  "units": [
+    {
+      "orderIndex": 1,
+      "title": "Unit 1: Greetings & Introductions",
+      "description": "Warm Tamil greetings, names, and polite welcomes",
+      "colorHex": "#0284C7",
+      "guidebook": {
+        "tip": "'Vaṇakkam' is the timeless Tamil greeting for any hour of the day.",
+        "phrases": [
+          {
+            "script": "வணக்கம்",
+            "transliteration": "Vaṇakkam",
+            "meaning": "Hello / Greetings"
+          },
+          {
+            "script": "எப்படி இருக்கீங்க?",
+            "transliteration": "Eppaḍi irukkīṅga?",
+            "meaning": "How are you?"
+          },
+          {
+            "script": "நன்றி",
+            "transliteration": "Naṉṟi",
+            "meaning": "Thank you"
+          },
+          {
+            "script": "உங்க பேர் என்ன?",
+            "transliteration": "Uṅga pēr eṉṉa?",
+            "meaning": "What is your name?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Warm Greetings",
+          "description": "Core expressions for greetings & introductions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "வணக்கம்",
+              "transliteration": "Vaṇakkam",
+              "ttsText": "வணக்கம்",
+              "options": [
+                "Hello / Greetings",
+                "How are you? (polite)",
+                "I am doing well",
+                "What is your name?"
+              ],
+              "correctAnswer": "Hello / Greetings",
+              "explanation": "Used respectfully at any time."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'How are you? (polite)'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "எப்படி இருக்கீங்க?",
+              "options": [
+                "எப்படி இருக்கீங்க? (Eppaḍi irukkīṅga?)",
+                "வணக்கம் (Vaṇakkam)",
+                "நான் நல்லா இருக்கேன் (Nāṉ nallā irukkēṉ)",
+                "என் பேர் வெங்கட் (Eṉ pēr Veṅkaṭ)"
+              ],
+              "correctAnswer": "எப்படி இருக்கீங்க? (Eppaḍi irukkīṅga?)",
+              "explanation": "Natural spoken Tamil."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "வணக்கம்",
+                  "right": "Hello / Greetings"
+                },
+                {
+                  "left": "எப்படி இருக்கீங்க?",
+                  "right": "How are you? (polite)"
+                },
+                {
+                  "left": "நான் நல்லா இருக்கேன்",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "உங்க பேர் என்ன?",
+                  "right": "What is your name?"
+                }
+              ],
+              "correctAnswer": "{\"வணக்கம்\": \"Hello / Greetings\", \"எப்படி இருக்கீங்க?\": \"How are you? (polite)\", \"நான் நல்லா இருக்கேன்\": \"I am doing well\", \"உங்க பேர் என்ன?\": \"What is your name?\"}",
+              "explanation": "'Vaṇakkam' is the timeless Tamil greeting for any hour of the day."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Introducing Yourself",
+          "description": "Real-life practice for greetings & introductions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "நான் நல்லா இருக்கேன்",
+              "transliteration": "Nāṉ nallā irukkēṉ",
+              "ttsText": "நான் நல்லா இருக்கேன்",
+              "options": [
+                "I am doing well",
+                "What is your name?",
+                "My name is Venkat",
+                "Thank you"
+              ],
+              "correctAnswer": "I am doing well",
+              "explanation": "'Nallā' = well/good."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "என் பேர் வெங்கட்",
+              "transliteration": "Eṉ pēr Veṅkaṭ",
+              "ttsText": "என் பேர் வெங்கட்",
+              "options": [
+                "My name is Venkat",
+                "Thank you",
+                "Hello / Greetings",
+                "How are you? (polite)"
+              ],
+              "correctAnswer": "My name is Venkat",
+              "explanation": "Swap in your own name."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Thank you':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நன்றி",
+              "options": [
+                "நன்றி (Naṉṟi)",
+                "உங்க பேர் என்ன? (Uṅga pēr eṉṉa?)",
+                "எப்படி இருக்கீங்க? (Eppaḍi irukkīṅga?)",
+                "வணக்கம் (Vaṇakkam)"
+              ],
+              "correctAnswer": "நன்றி (Naṉṟi)",
+              "explanation": "Polite way to thank anyone."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் நல்லா இருக்கேன்",
+                  "right": "I am doing well"
+                },
+                {
+                  "left": "உங்க பேர் என்ன?",
+                  "right": "What is your name?"
+                },
+                {
+                  "left": "என் பேர் வெங்கட்",
+                  "right": "My name is Venkat"
+                },
+                {
+                  "left": "நன்றி",
+                  "right": "Thank you"
+                }
+              ],
+              "correctAnswer": "{\"நான் நல்லா இருக்கேன்\": \"I am doing well\", \"உங்க பேர் என்ன?\": \"What is your name?\", \"என் பேர் வெங்கட்\": \"My name is Venkat\", \"நன்றி\": \"Thank you\"}",
+              "explanation": "Great work mastering Unit 1!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Unit 2: Tamil Vowels (உயிரெழுத்துகள்)",
+      "description": "Read foundational Tamil vowels from அ to ஓ",
+      "colorHex": "#7C3AED",
+      "guidebook": {
+        "tip": "Tamil has 12 vowels pairing short and long beats: அ (a) vs ஆ (ā), இ (i) vs ஈ (ī).",
+        "phrases": [
+          {
+            "script": "அ ஆ இ ஈ",
+            "transliteration": "a ā i ī",
+            "meaning": "First four vowels"
+          },
+          {
+            "script": "உ ஊ எ ஏ",
+            "transliteration": "u ū e ē",
+            "meaning": "Middle vowels"
+          },
+          {
+            "script": "ஐ ஒ ஓ ஔ",
+            "transliteration": "ai o ō au",
+            "meaning": "Closing vowels"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Vowels அ–ஈ",
+          "description": "Core expressions for tamil vowels (உயிரெழுத்துகள்)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "அ",
+              "transliteration": "a",
+              "ttsText": "அ",
+              "options": [
+                "Short vowel 'a'",
+                "Long vowel 'ā'",
+                "Short vowel 'i'",
+                "Long vowel 'ī'"
+              ],
+              "correctAnswer": "Short vowel 'a'",
+              "explanation": "Starts அம்மா (mother)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Long vowel 'ā''?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ஆ",
+              "options": [
+                "ஆ (ā)",
+                "அ (a)",
+                "இ (i)",
+                "உ (u)"
+              ],
+              "correctAnswer": "ஆ (ā)",
+              "explanation": "Hold twice as long."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "அ",
+                  "right": "Short vowel 'a'"
+                },
+                {
+                  "left": "ஆ",
+                  "right": "Long vowel 'ā'"
+                },
+                {
+                  "left": "இ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ஈ",
+                  "right": "Long vowel 'ī'"
+                }
+              ],
+              "correctAnswer": "{\"அ\": \"Short vowel 'a'\", \"ஆ\": \"Long vowel 'ā'\", \"இ\": \"Short vowel 'i'\", \"ஈ\": \"Long vowel 'ī'\"}",
+              "explanation": "Tamil has 12 vowels pairing short and long beats: அ (a) vs ஆ (ā), இ (i) vs ஈ (ī)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Vowels உ–ஓ",
+          "description": "Real-life practice for tamil vowels (உயிரெழுத்துகள்)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "இ",
+              "transliteration": "i",
+              "ttsText": "இ",
+              "options": [
+                "Short vowel 'i'",
+                "Long vowel 'ī'",
+                "Short vowel 'u'",
+                "Long vowel 'ō'"
+              ],
+              "correctAnswer": "Short vowel 'i'",
+              "explanation": "As in 'sit'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "உ",
+              "transliteration": "u",
+              "ttsText": "உ",
+              "options": [
+                "Short vowel 'u'",
+                "Long vowel 'ō'",
+                "Short vowel 'a'",
+                "Long vowel 'ā'"
+              ],
+              "correctAnswer": "Short vowel 'u'",
+              "explanation": "As in 'put'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Long vowel 'ō'':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ஓ",
+              "options": [
+                "ஓ (ō)",
+                "ஈ (ī)",
+                "ஆ (ā)",
+                "அ (a)"
+              ],
+              "correctAnswer": "ஓ (ō)",
+              "explanation": "As in 'go'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "இ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ஈ",
+                  "right": "Long vowel 'ī'"
+                },
+                {
+                  "left": "உ",
+                  "right": "Short vowel 'u'"
+                },
+                {
+                  "left": "ஓ",
+                  "right": "Long vowel 'ō'"
+                }
+              ],
+              "correctAnswer": "{\"இ\": \"Short vowel 'i'\", \"ஈ\": \"Long vowel 'ī'\", \"உ\": \"Short vowel 'u'\", \"ஓ\": \"Long vowel 'ō'\"}",
+              "explanation": "Great work mastering Unit 2!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Unit 3: Core Words & Family Script",
+      "description": "Connect Tamil script to everyday familiar nouns",
+      "colorHex": "#059669",
+      "guidebook": {
+        "tip": "Practice spotting Tamil words on Chennai metro boards and shop signs.",
+        "phrases": [
+          {
+            "script": "அம்மா",
+            "transliteration": "Ammā",
+            "meaning": "Mother"
+          },
+          {
+            "script": "அப்பா",
+            "transliteration": "Appā",
+            "meaning": "Father"
+          },
+          {
+            "script": "வீடு",
+            "transliteration": "Vīḍu",
+            "meaning": "House"
+          },
+          {
+            "script": "தண்ணீர்",
+            "transliteration": "Taṇṇīr",
+            "meaning": "Water"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "First Nouns",
+          "description": "Core expressions for core words & family script",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "அம்மா",
+              "transliteration": "Ammā",
+              "ttsText": "அம்மா",
+              "options": [
+                "Mother",
+                "Father",
+                "House / Home",
+                "Water"
+              ],
+              "correctAnswer": "Mother",
+              "explanation": "Universal Tamil word for Mom."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Father'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "அப்பா",
+              "options": [
+                "அப்பா (Appā)",
+                "அம்மா (Ammā)",
+                "வீடு (Vīḍu)",
+                "மரம் (Maram)"
+              ],
+              "correctAnswer": "அப்பா (Appā)",
+              "explanation": "Warm word for Dad."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "அம்மா",
+                  "right": "Mother"
+                },
+                {
+                  "left": "அப்பா",
+                  "right": "Father"
+                },
+                {
+                  "left": "வீடு",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "தண்ணீர்",
+                  "right": "Water"
+                }
+              ],
+              "correctAnswer": "{\"அம்மா\": \"Mother\", \"அப்பா\": \"Father\", \"வீடு\": \"House / Home\", \"தண்ணீர்\": \"Water\"}",
+              "explanation": "Practice spotting Tamil words on Chennai metro boards and shop signs."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Daily Essentials",
+          "description": "Real-life practice for core words & family script",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "வீடு",
+              "transliteration": "Vīḍu",
+              "ttsText": "வீடு",
+              "options": [
+                "House / Home",
+                "Water",
+                "Tree",
+                "Good / Nice"
+              ],
+              "correctAnswer": "House / Home",
+              "explanation": "Seen everywhere."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "மரம்",
+              "transliteration": "Maram",
+              "ttsText": "மரம்",
+              "options": [
+                "Tree",
+                "Good / Nice",
+                "Mother",
+                "Father"
+              ],
+              "correctAnswer": "Tree",
+              "explanation": "Classic Tamil word."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Good / Nice':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நல்ல",
+              "options": [
+                "நல்ல (Nalla)",
+                "தண்ணீர் (Taṇṇīr)",
+                "அப்பா (Appā)",
+                "அம்மா (Ammā)"
+              ],
+              "correctAnswer": "நல்ல (Nalla)",
+              "explanation": "e.g., 'nalla nāḷ' = good day."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "வீடு",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "தண்ணீர்",
+                  "right": "Water"
+                },
+                {
+                  "left": "மரம்",
+                  "right": "Tree"
+                },
+                {
+                  "left": "நல்ல",
+                  "right": "Good / Nice"
+                }
+              ],
+              "correctAnswer": "{\"வீடு\": \"House / Home\", \"தண்ணீர்\": \"Water\", \"மரம்\": \"Tree\", \"நல்ல\": \"Good / Nice\"}",
+              "explanation": "Great work mastering Unit 3!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Unit 4: Numbers, Time & Money",
+      "description": "Count 1–10, pay in rupees, and talk about days",
+      "colorHex": "#D97706",
+      "guidebook": {
+        "tip": "Ask 'evvaḷavu?' (how much?) at any tea kadai, market, or auto.",
+        "phrases": [
+          {
+            "script": "ஒன்று",
+            "transliteration": "Oṉṟu",
+            "meaning": "One"
+          },
+          {
+            "script": "இரண்டு",
+            "transliteration": "Iraṇḍu",
+            "meaning": "Two"
+          },
+          {
+            "script": "மூன்று",
+            "transliteration": "Mūṉṟu",
+            "meaning": "Three"
+          },
+          {
+            "script": "எவ்வளவு?",
+            "transliteration": "Evvaḷavu?",
+            "meaning": "How much?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Counting",
+          "description": "Core expressions for numbers, time & money",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ஒன்று",
+              "transliteration": "Oṉṟu",
+              "ttsText": "ஒன்று",
+              "options": [
+                "One",
+                "Two",
+                "Five",
+                "Ten"
+              ],
+              "correctAnswer": "One",
+              "explanation": "Spoken: 'oṇṇu'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Two'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "இரண்டு",
+              "options": [
+                "இரண்டு (Iraṇḍu)",
+                "ஒன்று (Oṉṟu)",
+                "ஐந்து (Aiñju)",
+                "இன்று (Iṉṟu)"
+              ],
+              "correctAnswer": "இரண்டு (Iraṇḍu)",
+              "explanation": "Spoken: 'reṇḍu'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ஒன்று",
+                  "right": "One"
+                },
+                {
+                  "left": "இரண்டு",
+                  "right": "Two"
+                },
+                {
+                  "left": "ஐந்து",
+                  "right": "Five"
+                },
+                {
+                  "left": "பத்து",
+                  "right": "Ten"
+                }
+              ],
+              "correctAnswer": "{\"ஒன்று\": \"One\", \"இரண்டு\": \"Two\", \"ஐந்து\": \"Five\", \"பத்து\": \"Ten\"}",
+              "explanation": "Ask 'evvaḷavu?' (how much?) at any tea kadai, market, or auto."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Time & Money",
+          "description": "Real-life practice for numbers, time & money",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ஐந்து",
+              "transliteration": "Aiñju",
+              "ttsText": "ஐந்து",
+              "options": [
+                "Five",
+                "Ten",
+                "Today",
+                "Tomorrow"
+              ],
+              "correctAnswer": "Five",
+              "explanation": "Spoken: 'añju'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "இன்று",
+              "transliteration": "Iṉṟu",
+              "ttsText": "இன்று",
+              "options": [
+                "Today",
+                "Tomorrow",
+                "One",
+                "Two"
+              ],
+              "correctAnswer": "Today",
+              "explanation": "Spoken: 'iṉṉaikku'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நாளை",
+              "options": [
+                "நாளை (Nāḷai)",
+                "பத்து (Pattu)",
+                "இரண்டு (Iraṇḍu)",
+                "ஒன்று (Oṉṟu)"
+              ],
+              "correctAnswer": "நாளை (Nāḷai)",
+              "explanation": "Spoken: 'nāḷaikku'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ஐந்து",
+                  "right": "Five"
+                },
+                {
+                  "left": "பத்து",
+                  "right": "Ten"
+                },
+                {
+                  "left": "இன்று",
+                  "right": "Today"
+                },
+                {
+                  "left": "நாளை",
+                  "right": "Tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"ஐந்து\": \"Five\", \"பத்து\": \"Ten\", \"இன்று\": \"Today\", \"நாளை\": \"Tomorrow\"}",
+              "explanation": "Great work mastering Unit 4!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Unit 5: Family, People & Respect",
+      "description": "Use anna, akka, and polite pronouns naturally",
+      "colorHex": "#E11D48",
+      "guidebook": {
+        "tip": "Calling locals 'aṇṇā' or 'akkā' makes conversations instantly warm in Tamil Nadu.",
+        "phrases": [
+          {
+            "script": "அண்ணா",
+            "transliteration": "Aṇṇā",
+            "meaning": "Elder brother"
+          },
+          {
+            "script": "அக்கா",
+            "transliteration": "Akkā",
+            "meaning": "Elder sister"
+          },
+          {
+            "script": "நண்பர்",
+            "transliteration": "Naṇbar",
+            "meaning": "Friend"
+          },
+          {
+            "script": "நீங்கள்",
+            "transliteration": "Nīṅgaḷ",
+            "meaning": "You (respectful)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Family Terms",
+          "description": "Core expressions for family, people & respect",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "அண்ணா",
+              "transliteration": "Aṇṇā",
+              "ttsText": "அண்ணா",
+              "options": [
+                "Elder brother",
+                "Elder sister",
+                "Younger brother",
+                "Younger sister"
+              ],
+              "correctAnswer": "Elder brother",
+              "explanation": "Polite way to call men."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Elder sister'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "அக்கா",
+              "options": [
+                "அக்கா (Akkā)",
+                "அண்ணா (Aṇṇā)",
+                "தம்பி (Tambi)",
+                "நண்பர் (Naṇbar)"
+              ],
+              "correctAnswer": "அக்கா (Akkā)",
+              "explanation": "Polite way to call women."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "அண்ணா",
+                  "right": "Elder brother"
+                },
+                {
+                  "left": "அக்கா",
+                  "right": "Elder sister"
+                },
+                {
+                  "left": "தம்பி",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "தங்கை",
+                  "right": "Younger sister"
+                }
+              ],
+              "correctAnswer": "{\"அண்ணா\": \"Elder brother\", \"அக்கா\": \"Elder sister\", \"தம்பி\": \"Younger brother\", \"தங்கை\": \"Younger sister\"}",
+              "explanation": "Calling locals 'aṇṇā' or 'akkā' makes conversations instantly warm in Tamil Nadu."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Respectful Speech",
+          "description": "Real-life practice for family, people & respect",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "தம்பி",
+              "transliteration": "Tambi",
+              "ttsText": "தம்பி",
+              "options": [
+                "Younger brother",
+                "Younger sister",
+                "Friend",
+                "Family"
+              ],
+              "correctAnswer": "Younger brother",
+              "explanation": "Friendly address."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "நண்பர்",
+              "transliteration": "Naṇbar",
+              "ttsText": "நண்பர்",
+              "options": [
+                "Friend",
+                "Family",
+                "Elder brother",
+                "Elder sister"
+              ],
+              "correctAnswer": "Friend",
+              "explanation": "Spoken: 'freṇḍu'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Family':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "குடும்பம்",
+              "options": [
+                "குடும்பம் (Kuḍumbam)",
+                "தங்கை (Taṅgai)",
+                "அக்கா (Akkā)",
+                "அண்ணா (Aṇṇā)"
+              ],
+              "correctAnswer": "குடும்பம் (Kuḍumbam)",
+              "explanation": "Household."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "தம்பி",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "தங்கை",
+                  "right": "Younger sister"
+                },
+                {
+                  "left": "நண்பர்",
+                  "right": "Friend"
+                },
+                {
+                  "left": "குடும்பம்",
+                  "right": "Family"
+                }
+              ],
+              "correctAnswer": "{\"தம்பி\": \"Younger brother\", \"தங்கை\": \"Younger sister\", \"நண்பர்\": \"Friend\", \"குடும்பம்\": \"Family\"}",
+              "explanation": "Great work mastering Unit 5!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Unit 6: Food, Idli & Filter Kaapi",
+      "description": "Order like a pro at a Chennai tiffin shop",
+      "colorHex": "#EA580C",
+      "guidebook": {
+        "tip": "Say 'kāram kammī' (less spicy) or 'sarkarai kammī' (less sugar) when ordering!",
+        "phrases": [
+          {
+            "script": "காபி",
+            "transliteration": "Kāpi",
+            "meaning": "Filter coffee"
+          },
+          {
+            "script": "சாப்பாடு",
+            "transliteration": "Sāppāḍu",
+            "meaning": "Meal / Lunch"
+          },
+          {
+            "script": "காரம் கம்மி",
+            "transliteration": "Kāram kammī",
+            "meaning": "Less spicy"
+          },
+          {
+            "script": "ரொம்ப நல்லா இருக்கு",
+            "transliteration": "Romba nallā irukku",
+            "meaning": "Very tasty!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Ordering Food",
+          "description": "Core expressions for food, idli & filter kaapi",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ஒரு காபி கொடுங்க",
+              "transliteration": "Oru kāpi koḍuṅga",
+              "ttsText": "ஒரு காபி கொடுங்க",
+              "options": [
+                "Give me one coffee",
+                "Did you eat?",
+                "Make it less spicy",
+                "It is very delicious"
+              ],
+              "correctAnswer": "Give me one coffee",
+              "explanation": "'Koḍuṅga' = please give."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Did you eat?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "சாப்பிட்டீங்களா?",
+              "options": [
+                "சாப்பிட்டீங்களா? (Sāppiṭṭīṅgaḷā?)",
+                "ஒரு காபி கொடுங்க (Oru kāpi koḍuṅga)",
+                "காரம் கம்மியா போடுங்க (Kāram kammiyā pōḍuṅga)",
+                "பில் கொடுங்க (Bil koḍuṅga)"
+              ],
+              "correctAnswer": "சாப்பிட்டீங்களா? (Sāppiṭṭīṅgaḷā?)",
+              "explanation": "Warmest Tamil greeting!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ஒரு காபி கொடுங்க",
+                  "right": "Give me one coffee"
+                },
+                {
+                  "left": "சாப்பிட்டீங்களா?",
+                  "right": "Did you eat?"
+                },
+                {
+                  "left": "காரம் கம்மியா போடுங்க",
+                  "right": "Make it less spicy"
+                },
+                {
+                  "left": "ரொம்ப சுவையா இருக்கு",
+                  "right": "It is very delicious"
+                }
+              ],
+              "correctAnswer": "{\"ஒரு காபி கொடுங்க\": \"Give me one coffee\", \"சாப்பிட்டீங்களா?\": \"Did you eat?\", \"காரம் கம்மியா போடுங்க\": \"Make it less spicy\", \"ரொம்ப சுவையா இருக்கு\": \"It is very delicious\"}",
+              "explanation": "Say 'kāram kammī' (less spicy) or 'sarkarai kammī' (less sugar) when ordering!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Compliments",
+          "description": "Real-life practice for food, idli & filter kaapi",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "காரம் கம்மியா போடுங்க",
+              "transliteration": "Kāram kammiyā pōḍuṅga",
+              "ttsText": "காரம் கம்மியா போடுங்க",
+              "options": [
+                "Make it less spicy",
+                "It is very delicious",
+                "Please give the bill",
+                "Please give water"
+              ],
+              "correctAnswer": "Make it less spicy",
+              "explanation": "Very handy at hotels."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "பில் கொடுங்க",
+              "transliteration": "Bil koḍuṅga",
+              "ttsText": "பில் கொடுங்க",
+              "options": [
+                "Please give the bill",
+                "Please give water",
+                "Give me one coffee",
+                "Did you eat?"
+              ],
+              "correctAnswer": "Please give the bill",
+              "explanation": "Short and polite."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please give water':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "தண்ணீர் கொடுங்க",
+              "options": [
+                "தண்ணீர் கொடுங்க (Taṇṇīr koḍuṅga)",
+                "ரொம்ப சுவையா இருக்கு (Romba suvaiyā irukku)",
+                "சாப்பிட்டீங்களா? (Sāppiṭṭīṅgaḷā?)",
+                "ஒரு காபி கொடுங்க (Oru kāpi koḍuṅga)"
+              ],
+              "correctAnswer": "தண்ணீர் கொடுங்க (Taṇṇīr koḍuṅga)",
+              "explanation": "Essential dining phrase."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "காரம் கம்மியா போடுங்க",
+                  "right": "Make it less spicy"
+                },
+                {
+                  "left": "ரொம்ப சுவையா இருக்கு",
+                  "right": "It is very delicious"
+                },
+                {
+                  "left": "பில் கொடுங்க",
+                  "right": "Please give the bill"
+                },
+                {
+                  "left": "தண்ணீர் கொடுங்க",
+                  "right": "Please give water"
+                }
+              ],
+              "correctAnswer": "{\"காரம் கம்மியா போடுங்க\": \"Make it less spicy\", \"ரொம்ப சுவையா இருக்கு\": \"It is very delicious\", \"பில் கொடுங்க\": \"Please give the bill\", \"தண்ணீர் கொடுங்க\": \"Please give water\"}",
+              "explanation": "Great work mastering Unit 6!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Unit 7: Getting Around & Autos",
+      "description": "Navigate Chennai streets, metro, and autos",
+      "colorHex": "#0D9488",
+      "guidebook": {
+        "tip": "Core words: nērā (straight), iḍadu (left), valadu (right), niṟuttuṅga (stop).",
+        "phrases": [
+          {
+            "script": "நேரா போங்க",
+            "transliteration": "Nērā pōṅga",
+            "meaning": "Go straight"
+          },
+          {
+            "script": "இடது பக்கம்",
+            "transliteration": "Iḍadu pakkam",
+            "meaning": "Left side"
+          },
+          {
+            "script": "வலது பக்கம்",
+            "transliteration": "Valadu pakkam",
+            "meaning": "Right side"
+          },
+          {
+            "script": "இங்க நிறுத்துங்க",
+            "transliteration": "Iṅga niṟuttuṅga",
+            "meaning": "Stop here"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Directions",
+          "description": "Core expressions for getting around & autos",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "நேரா போங்க",
+              "transliteration": "Nērā pōṅga",
+              "ttsText": "நேரா போங்க",
+              "options": [
+                "Go straight",
+                "Turn left",
+                "Turn right",
+                "Stop here please"
+              ],
+              "correctAnswer": "Go straight",
+              "explanation": "'Nērā' = straight."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Turn left'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "இடது பக்கம் திரும்புங்க",
+              "options": [
+                "இடது பக்கம் திரும்புங்க (Iḍadu pakkam tirumbuṅga)",
+                "நேரா போங்க (Nērā pōṅga)",
+                "வலது பக்கம் திரும்புங்க (Valadu pakkam tirumbuṅga)",
+                "எவ்வளவு தூரம்? (Evvaḷavu dūram?)"
+              ],
+              "correctAnswer": "இடது பக்கம் திரும்புங்க (Iḍadu pakkam tirumbuṅga)",
+              "explanation": "'Tirumbuṅga' = turn."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நேரா போங்க",
+                  "right": "Go straight"
+                },
+                {
+                  "left": "இடது பக்கம் திரும்புங்க",
+                  "right": "Turn left"
+                },
+                {
+                  "left": "வலது பக்கம் திரும்புங்க",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "இங்க நிறுத்துங்க",
+                  "right": "Stop here please"
+                }
+              ],
+              "correctAnswer": "{\"நேரா போங்க\": \"Go straight\", \"இடது பக்கம் திரும்புங்க\": \"Turn left\", \"வலது பக்கம் திரும்புங்க\": \"Turn right\", \"இங்க நிறுத்துங்க\": \"Stop here please\"}",
+              "explanation": "Core words: nērā (straight), iḍadu (left), valadu (right), niṟuttuṅga (stop)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Auto & Cab",
+          "description": "Real-life practice for getting around & autos",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "வலது பக்கம் திரும்புங்க",
+              "transliteration": "Valadu pakkam tirumbuṅga",
+              "ttsText": "வலது பக்கம் திரும்புங்க",
+              "options": [
+                "Turn right",
+                "Stop here please",
+                "How far is it?",
+                "Please go fast"
+              ],
+              "correctAnswer": "Turn right",
+              "explanation": "'Valadu' = right."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "எவ்வளவு தூரம்?",
+              "transliteration": "Evvaḷavu dūram?",
+              "ttsText": "எவ்வளவு தூரம்?",
+              "options": [
+                "How far is it?",
+                "Please go fast",
+                "Go straight",
+                "Turn left"
+              ],
+              "correctAnswer": "How far is it?",
+              "explanation": "'Dūram' = distance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please go fast':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "சீக்கிரம் போங்க",
+              "options": [
+                "சீக்கிரம் போங்க (Sīkkiram pōṅga)",
+                "இங்க நிறுத்துங்க (Iṅga niṟuttuṅga)",
+                "இடது பக்கம் திரும்புங்க (Iḍadu pakkam tirumbuṅga)",
+                "நேரா போங்க (Nērā pōṅga)"
+              ],
+              "correctAnswer": "சீக்கிரம் போங்க (Sīkkiram pōṅga)",
+              "explanation": "'Sīkkiram' = quickly."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "வலது பக்கம் திரும்புங்க",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "இங்க நிறுத்துங்க",
+                  "right": "Stop here please"
+                },
+                {
+                  "left": "எவ்வளவு தூரம்?",
+                  "right": "How far is it?"
+                },
+                {
+                  "left": "சீக்கிரம் போங்க",
+                  "right": "Please go fast"
+                }
+              ],
+              "correctAnswer": "{\"வலது பக்கம் திரும்புங்க\": \"Turn right\", \"இங்க நிறுத்துங்க\": \"Stop here please\", \"எவ்வளவு தூரம்?\": \"How far is it?\", \"சீக்கிரம் போங்க\": \"Please go fast\"}",
+              "explanation": "Great work mastering Unit 7!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Unit 8: Everyday Action Verbs",
+      "description": "Polite requests and present tense actions",
+      "colorHex": "#2563EB",
+      "guidebook": {
+        "tip": "Add '-ṅga' to verbs to make them polite requests: vāṅga (come), pōṅga (go), solluṅga (tell).",
+        "phrases": [
+          {
+            "script": "வாங்க",
+            "transliteration": "Vāṅga",
+            "meaning": "Please come"
+          },
+          {
+            "script": "உட்காருங்க",
+            "transliteration": "Uṭkāruṅga",
+            "meaning": "Please sit"
+          },
+          {
+            "script": "சொல்லுங்க",
+            "transliteration": "Solluṅga",
+            "meaning": "Please tell me"
+          },
+          {
+            "script": "கேளுங்க",
+            "transliteration": "Kēḷuṅga",
+            "meaning": "Please listen"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Polite Verbs",
+          "description": "Core expressions for everyday action verbs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "உள்ளே வாங்க",
+              "transliteration": "Uḷḷē vāṅga",
+              "ttsText": "உள்ளே வாங்க",
+              "options": [
+                "Please come inside",
+                "Please sit here",
+                "I am studying/reading",
+                "I am going"
+              ],
+              "correctAnswer": "Please come inside",
+              "explanation": "'Uḷḷē' = inside."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please sit here'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "இங்க உட்காருங்க",
+              "options": [
+                "இங்க உட்காருங்க (Iṅga uṭkāruṅga)",
+                "உள்ளே வாங்க (Uḷḷē vāṅga)",
+                "நான் படிக்கிறேன் (Nāṉ paḍikkiṟēṉ)",
+                "நான் வரேன் (Nāṉ varēṉ)"
+              ],
+              "correctAnswer": "இங்க உட்காருங்க (Iṅga uṭkāruṅga)",
+              "explanation": "Welcoming phrase."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "உள்ளே வாங்க",
+                  "right": "Please come inside"
+                },
+                {
+                  "left": "இங்க உட்காருங்க",
+                  "right": "Please sit here"
+                },
+                {
+                  "left": "நான் படிக்கிறேன்",
+                  "right": "I am studying/reading"
+                },
+                {
+                  "left": "நான் போறேன்",
+                  "right": "I am going"
+                }
+              ],
+              "correctAnswer": "{\"உள்ளே வாங்க\": \"Please come inside\", \"இங்க உட்காருங்க\": \"Please sit here\", \"நான் படிக்கிறேன்\": \"I am studying/reading\", \"நான் போறேன்\": \"I am going\"}",
+              "explanation": "Add '-ṅga' to verbs to make them polite requests: vāṅga (come), pōṅga (go), solluṅga (tell)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Present Actions",
+          "description": "Real-life practice for everyday action verbs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "நான் படிக்கிறேன்",
+              "transliteration": "Nāṉ paḍikkiṟēṉ",
+              "ttsText": "நான் படிக்கிறேன்",
+              "options": [
+                "I am studying/reading",
+                "I am going",
+                "I am coming / See you!",
+                "Please wait a bit"
+              ],
+              "correctAnswer": "I am studying/reading",
+              "explanation": "'-ṟēṉ' = I am doing."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "நான் வரேன்",
+              "transliteration": "Nāṉ varēṉ",
+              "ttsText": "நான் வரேன்",
+              "options": [
+                "I am coming / See you!",
+                "Please wait a bit",
+                "Please come inside",
+                "Please sit here"
+              ],
+              "correctAnswer": "I am coming / See you!",
+              "explanation": "Also used as goodbye."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please wait a bit':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "கொஞ்சம் வெயிட் பண்ணுங்க",
+              "options": [
+                "கொஞ்சம் வெயிட் பண்ணுங்க (Koñjam veyiṭ paṇṇuṅga)",
+                "நான் போறேன் (Nāṉ pōṟēṉ)",
+                "இங்க உட்காருங்க (Iṅga uṭkāruṅga)",
+                "உள்ளே வாங்க (Uḷḷē vāṅga)"
+              ],
+              "correctAnswer": "கொஞ்சம் வெயிட் பண்ணுங்க (Koñjam veyiṭ paṇṇuṅga)",
+              "explanation": "'Koñjam' = a little."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் படிக்கிறேன்",
+                  "right": "I am studying/reading"
+                },
+                {
+                  "left": "நான் போறேன்",
+                  "right": "I am going"
+                },
+                {
+                  "left": "நான் வரேன்",
+                  "right": "I am coming / See you!"
+                },
+                {
+                  "left": "கொஞ்சம் வெயிட் பண்ணுங்க",
+                  "right": "Please wait a bit"
+                }
+              ],
+              "correctAnswer": "{\"நான் படிக்கிறேன்\": \"I am studying/reading\", \"நான் போறேன்\": \"I am going\", \"நான் வரேன்\": \"I am coming / See you!\", \"கொஞ்சம் வெயிட் பண்ணுங்க\": \"Please wait a bit\"}",
+              "explanation": "Great work mastering Unit 8!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Unit 9: Past, Future & Negatives",
+      "description": "Talk about yesterday, tomorrow, and negatives",
+      "colorHex": "#9333EA",
+      "guidebook": {
+        "tip": "'Teriyādu' (don't know) and 'puriyala' (didn't understand) are lifesavers!",
+        "phrases": [
+          {
+            "script": "நேத்து",
+            "transliteration": "Nēttu",
+            "meaning": "Yesterday"
+          },
+          {
+            "script": "வந்தேன்",
+            "transliteration": "Vandēṉ",
+            "meaning": "I came"
+          },
+          {
+            "script": "தெரியாது",
+            "transliteration": "Teriyādu",
+            "meaning": "I don't know"
+          },
+          {
+            "script": "புரியல",
+            "transliteration": "Puriyala",
+            "meaning": "Didn't understand"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Past & Future",
+          "description": "Core expressions for past, future & negatives",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "நான் நேத்து வந்தேன்",
+              "transliteration": "Nāṉ nēttu vandēṉ",
+              "ttsText": "நான் நேத்து வந்தேன்",
+              "options": [
+                "I came yesterday",
+                "I'll come tomorrow",
+                "I haven't eaten yet",
+                "I don't know"
+              ],
+              "correctAnswer": "I came yesterday",
+              "explanation": "First-person past '-ēṉ'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I'll come tomorrow'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நான் நாளைக்கு வரேன்",
+              "options": [
+                "நான் நாளைக்கு வரேன் (Nāṉ nāḷaikku varēṉ)",
+                "நான் நேத்து வந்தேன் (Nāṉ nēttu vandēṉ)",
+                "நான் இன்னும் சாப்பிடல (Nāṉ iṉṉum sāppiḍala)",
+                "எனக்கு புரியல (Eṉakku puriyala)"
+              ],
+              "correctAnswer": "நான் நாளைக்கு வரேன் (Nāṉ nāḷaikku varēṉ)",
+              "explanation": "Easy spoken future."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் நேத்து வந்தேன்",
+                  "right": "I came yesterday"
+                },
+                {
+                  "left": "நான் நாளைக்கு வரேன்",
+                  "right": "I'll come tomorrow"
+                },
+                {
+                  "left": "நான் இன்னும் சாப்பிடல",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "எனக்கு தெரியாது",
+                  "right": "I don't know"
+                }
+              ],
+              "correctAnswer": "{\"நான் நேத்து வந்தேன்\": \"I came yesterday\", \"நான் நாளைக்கு வரேன்\": \"I'll come tomorrow\", \"நான் இன்னும் சாப்பிடல\": \"I haven't eaten yet\", \"எனக்கு தெரியாது\": \"I don't know\"}",
+              "explanation": "'Teriyādu' (don't know) and 'puriyala' (didn't understand) are lifesavers!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Negatives",
+          "description": "Real-life practice for past, future & negatives",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "நான் இன்னும் சாப்பிடல",
+              "transliteration": "Nāṉ iṉṉum sāppiḍala",
+              "ttsText": "நான் இன்னும் சாப்பிடல",
+              "options": [
+                "I haven't eaten yet",
+                "I don't know",
+                "I didn't understand",
+                "It's okay / No problem"
+              ],
+              "correctAnswer": "I haven't eaten yet",
+              "explanation": "'-ala' = didn't."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "எனக்கு புரியல",
+              "transliteration": "Eṉakku puriyala",
+              "ttsText": "எனக்கு புரியல",
+              "options": [
+                "I didn't understand",
+                "It's okay / No problem",
+                "I came yesterday",
+                "I'll come tomorrow"
+              ],
+              "correctAnswer": "I didn't understand",
+              "explanation": "Friendly & clear."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'It's okay / No problem':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "பரவாயில்ல",
+              "options": [
+                "பரவாயில்ல (Paravāyilla)",
+                "எனக்கு தெரியாது (Eṉakku teriyādu)",
+                "நான் நாளைக்கு வரேன் (Nāṉ nāḷaikku varēṉ)",
+                "நான் நேத்து வந்தேன் (Nāṉ nēttu vandēṉ)"
+              ],
+              "correctAnswer": "பரவாயில்ல (Paravāyilla)",
+              "explanation": "Universal reassurance."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் இன்னும் சாப்பிடல",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "எனக்கு தெரியாது",
+                  "right": "I don't know"
+                },
+                {
+                  "left": "எனக்கு புரியல",
+                  "right": "I didn't understand"
+                },
+                {
+                  "left": "பரவாயில்ல",
+                  "right": "It's okay / No problem"
+                }
+              ],
+              "correctAnswer": "{\"நான் இன்னும் சாப்பிடல\": \"I haven't eaten yet\", \"எனக்கு தெரியாது\": \"I don't know\", \"எனக்கு புரியல\": \"I didn't understand\", \"பரவாயில்ல\": \"It's okay / No problem\"}",
+              "explanation": "Great work mastering Unit 9!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Unit 10: Shopping & Bargaining",
+      "description": "Ask prices and negotiate comfortably",
+      "colorHex": "#16A34A",
+      "guidebook": {
+        "tip": "Start gently with 'koñjam kuraichu koḍuṅga' (please reduce a little).",
+        "phrases": [
+          {
+            "script": "எவ்வளவு?",
+            "transliteration": "Evvaḷavu?",
+            "meaning": "How much?"
+          },
+          {
+            "script": "குறைச்சு கொடுங்க",
+            "transliteration": "Kuraichu koḍuṅga",
+            "meaning": "Please reduce price"
+          },
+          {
+            "script": "ரொம்ப அதிகம்",
+            "transliteration": "Romba adhigam",
+            "meaning": "Too expensive"
+          },
+          {
+            "script": "சில்லறை இல்ல",
+            "transliteration": "Sillaṟai illa",
+            "meaning": "No change"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Prices & Stock",
+          "description": "Core expressions for shopping & bargaining",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "இதோட விலை என்ன?",
+              "transliteration": "Idōḍa vilai eṉṉa?",
+              "ttsText": "இதோட விலை என்ன?",
+              "options": [
+                "What is the price of this?",
+                "Please reduce it a bit",
+                "Do you have another color?",
+                "The price is too high"
+              ],
+              "correctAnswer": "What is the price of this?",
+              "explanation": "'Vilai' = price."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please reduce it a bit'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "கொஞ்சம் குறைச்சு கொடுங்க",
+              "options": [
+                "கொஞ்சம் குறைச்சு கொடுங்க (Koñjam kuraichu koḍuṅga)",
+                "இதோட விலை என்ன? (Idōḍa vilai eṉṉa?)",
+                "வேற கலர் இருக்கா? (Vēṟa kalar irukkā?)",
+                "ஜிபே இருக்கா? (Jipē irukkā?)"
+              ],
+              "correctAnswer": "கொஞ்சம் குறைச்சு கொடுங்க (Koñjam kuraichu koḍuṅga)",
+              "explanation": "Market essential."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "இதோட விலை என்ன?",
+                  "right": "What is the price of this?"
+                },
+                {
+                  "left": "கொஞ்சம் குறைச்சு கொடுங்க",
+                  "right": "Please reduce it a bit"
+                },
+                {
+                  "left": "வேற கலர் இருக்கா?",
+                  "right": "Do you have another color?"
+                },
+                {
+                  "left": "விலை ரொம்ப அதிகம்",
+                  "right": "The price is too high"
+                }
+              ],
+              "correctAnswer": "{\"இதோட விலை என்ன?\": \"What is the price of this?\", \"கொஞ்சம் குறைச்சு கொடுங்க\": \"Please reduce it a bit\", \"வேற கலர் இருக்கா?\": \"Do you have another color?\", \"விலை ரொம்ப அதிகம்\": \"The price is too high\"}",
+              "explanation": "Start gently with 'koñjam kuraichu koḍuṅga' (please reduce a little)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Bargaining",
+          "description": "Real-life practice for shopping & bargaining",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "வேற கலர் இருக்கா?",
+              "transliteration": "Vēṟa kalar irukkā?",
+              "ttsText": "வேற கலர் இருக்கா?",
+              "options": [
+                "Do you have another color?",
+                "The price is too high",
+                "Do you have GPay / UPI?",
+                "I don't have change"
+              ],
+              "correctAnswer": "Do you have another color?",
+              "explanation": "Handy for clothes."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ஜிபே இருக்கா?",
+              "transliteration": "Jipē irukkā?",
+              "ttsText": "ஜிபே இருக்கா?",
+              "options": [
+                "Do you have GPay / UPI?",
+                "I don't have change",
+                "What is the price of this?",
+                "Please reduce it a bit"
+              ],
+              "correctAnswer": "Do you have GPay / UPI?",
+              "explanation": "Used everywhere."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I don't have change':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "என்கிட்ட சில்லறை இல்ல",
+              "options": [
+                "என்கிட்ட சில்லறை இல்ல (Eṉkiṭṭa sillaṟai illa)",
+                "விலை ரொம்ப அதிகம் (Vilai romba adhigam)",
+                "கொஞ்சம் குறைச்சு கொடுங்க (Koñjam kuraichu koḍuṅga)",
+                "இதோட விலை என்ன? (Idōḍa vilai eṉṉa?)"
+              ],
+              "correctAnswer": "என்கிட்ட சில்லறை இல்ல (Eṉkiṭṭa sillaṟai illa)",
+              "explanation": "Common reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "வேற கலர் இருக்கா?",
+                  "right": "Do you have another color?"
+                },
+                {
+                  "left": "விலை ரொம்ப அதிகம்",
+                  "right": "The price is too high"
+                },
+                {
+                  "left": "ஜிபே இருக்கா?",
+                  "right": "Do you have GPay / UPI?"
+                },
+                {
+                  "left": "என்கிட்ட சில்லறை இல்ல",
+                  "right": "I don't have change"
+                }
+              ],
+              "correctAnswer": "{\"வேற கலர் இருக்கா?\": \"Do you have another color?\", \"விலை ரொம்ப அதிகம்\": \"The price is too high\", \"ஜிபே இருக்கா?\": \"Do you have GPay / UPI?\", \"என்கிட்ட சில்லறை இல்ல\": \"I don't have change\"}",
+              "explanation": "Great work mastering Unit 10!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Unit 11: Natural Spoken Contractions",
+      "description": "Speak natural everyday Chennai Tamil",
+      "colorHex": "#6366F1",
+      "guidebook": {
+        "tip": "Spoken Tamil drops formal endings: 'paṇṇugirēṉ' becomes 'paṇṟēṉ', 'varugirēṉ' becomes 'varēṉ'.",
+        "phrases": [
+          {
+            "script": "பண்றேன்",
+            "transliteration": "Paṇṟēṉ",
+            "meaning": "I am doing / I'll do"
+          },
+          {
+            "script": "போறேன்",
+            "transliteration": "Pōṟēṉ",
+            "meaning": "I am going"
+          },
+          {
+            "script": "ஆமா",
+            "transliteration": "Āmā",
+            "meaning": "Yes"
+          },
+          {
+            "script": "இல்ல",
+            "transliteration": "Illa",
+            "meaning": "No"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Fast Verbs",
+          "description": "Core expressions for natural spoken contractions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "நான் இப்போ பண்றேன்",
+              "transliteration": "Nāṉ ippō paṇṟēṉ",
+              "ttsText": "நான் இப்போ பண்றேன்",
+              "options": [
+                "I am doing it right now",
+                "That is not possible",
+                "Alright, okay",
+                "Oh really?"
+              ],
+              "correctAnswer": "I am doing it right now",
+              "explanation": "Heard constantly."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'That is not possible'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "அது முடியாது",
+              "options": [
+                "அது முடியாது (Adu muḍiyādu)",
+                "நான் இப்போ பண்றேன் (Nāṉ ippō paṇṟēṉ)",
+                "சரி, ஓகே (Sari, ōkē)",
+                "சரி விடுங்க (Sari viḍuṅga)"
+              ],
+              "correctAnswer": "அது முடியாது (Adu muḍiyādu)",
+              "explanation": "Direct polite refusal."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் இப்போ பண்றேன்",
+                  "right": "I am doing it right now"
+                },
+                {
+                  "left": "அது முடியாது",
+                  "right": "That is not possible"
+                },
+                {
+                  "left": "சரி, ஓகே",
+                  "right": "Alright, okay"
+                },
+                {
+                  "left": "அப்படியா?",
+                  "right": "Oh really?"
+                }
+              ],
+              "correctAnswer": "{\"நான் இப்போ பண்றேன்\": \"I am doing it right now\", \"அது முடியாது\": \"That is not possible\", \"சரி, ஓகே\": \"Alright, okay\", \"அப்படியா?\": \"Oh really?\"}",
+              "explanation": "Spoken Tamil drops formal endings: 'paṇṇugirēṉ' becomes 'paṇṟēṉ', 'varugirēṉ' becomes 'varēṉ'."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Casual Replies",
+          "description": "Real-life practice for natural spoken contractions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "சரி, ஓகே",
+              "transliteration": "Sari, ōkē",
+              "ttsText": "சரி, ஓகே",
+              "options": [
+                "Alright, okay",
+                "Oh really?",
+                "Okay, leave it / never mind",
+                "What's the matter / news?"
+              ],
+              "correctAnswer": "Alright, okay",
+              "explanation": "Everyday agreement."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "சரி விடுங்க",
+              "transliteration": "Sari viḍuṅga",
+              "ttsText": "சரி விடுங்க",
+              "options": [
+                "Okay, leave it / never mind",
+                "What's the matter / news?",
+                "I am doing it right now",
+                "That is not possible"
+              ],
+              "correctAnswer": "Okay, leave it / never mind",
+              "explanation": "Polite and calm."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'What's the matter / news?':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "என்ன விஷயம்?",
+              "options": [
+                "என்ன விஷயம்? (Eṉṉa viṣayam?)",
+                "அப்படியா? (Appaḍiyā?)",
+                "அது முடியாது (Adu muḍiyādu)",
+                "நான் இப்போ பண்றேன் (Nāṉ ippō paṇṟēṉ)"
+              ],
+              "correctAnswer": "என்ன விஷயம்? (Eṉṉa viṣayam?)",
+              "explanation": "Friendly check-in."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "சரி, ஓகே",
+                  "right": "Alright, okay"
+                },
+                {
+                  "left": "அப்படியா?",
+                  "right": "Oh really?"
+                },
+                {
+                  "left": "சரி விடுங்க",
+                  "right": "Okay, leave it / never mind"
+                },
+                {
+                  "left": "என்ன விஷயம்?",
+                  "right": "What's the matter / news?"
+                }
+              ],
+              "correctAnswer": "{\"சரி, ஓகே\": \"Alright, okay\", \"அப்படியா?\": \"Oh really?\", \"சரி விடுங்க\": \"Okay, leave it / never mind\", \"என்ன விஷயம்?\": \"What's the matter / news?\"}",
+              "explanation": "Great work mastering Unit 11!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Unit 12: Grammar Glue (Case Endings)",
+      "description": "Use -la (in/at), -ku (to), -irundu (from), and -kāga (for)",
+      "colorHex": "#0EA5E9",
+      "guidebook": {
+        "tip": "Attach suffixes directly to nouns: vīṭla (at home), āfīsku (to office), vīṭlairundu (from home).",
+        "phrases": [
+          {
+            "script": "வீட்ல",
+            "transliteration": "Vīṭla",
+            "meaning": "At home"
+          },
+          {
+            "script": "ஆபீஸ்க்கு",
+            "transliteration": "Āfīskku",
+            "meaning": "To the office"
+          },
+          {
+            "script": "வீட்டிலிருந்து",
+            "transliteration": "Vīṭṭilirundu",
+            "meaning": "From home"
+          },
+          {
+            "script": "எனக்காக",
+            "transliteration": "Eṉakkāga",
+            "meaning": "For me"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "In & To",
+          "description": "Core expressions for grammar glue (case endings)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "நான் வீட்ல இருக்கேன்",
+              "transliteration": "Nāṉ vīṭla irukkēṉ",
+              "ttsText": "நான் வீட்ல இருக்கேன்",
+              "options": [
+                "I am at home",
+                "I am going to the office",
+                "I came from Chennai",
+                "Wait for me"
+              ],
+              "correctAnswer": "I am at home",
+              "explanation": "'-la' = in/at."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I am going to the office'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நான் ஆபீஸ்க்கு போறேன்",
+              "options": [
+                "நான் ஆபீஸ்க்கு போறேன் (Nāṉ āfīskku pōṟēṉ)",
+                "நான் வீட்ல இருக்கேன் (Nāṉ vīṭla irukkēṉ)",
+                "நான் சென்னையிலிருந்து வந்தேன் (Nāṉ Ceṉṉaiyilirundu vandēṉ)",
+                "காலையிலிருந்து (Kālaiyilirundu)"
+              ],
+              "correctAnswer": "நான் ஆபீஸ்க்கு போறேன் (Nāṉ āfīskku pōṟēṉ)",
+              "explanation": "'-ku' = to."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் வீட்ல இருக்கேன்",
+                  "right": "I am at home"
+                },
+                {
+                  "left": "நான் ஆபீஸ்க்கு போறேன்",
+                  "right": "I am going to the office"
+                },
+                {
+                  "left": "நான் சென்னையிலிருந்து வந்தேன்",
+                  "right": "I came from Chennai"
+                },
+                {
+                  "left": "எனக்காக காத்திருங்க",
+                  "right": "Wait for me"
+                }
+              ],
+              "correctAnswer": "{\"நான் வீட்ல இருக்கேன்\": \"I am at home\", \"நான் ஆபீஸ்க்கு போறேன்\": \"I am going to the office\", \"நான் சென்னையிலிருந்து வந்தேன்\": \"I came from Chennai\", \"எனக்காக காத்திருங்க\": \"Wait for me\"}",
+              "explanation": "Attach suffixes directly to nouns: vīṭla (at home), āfīsku (to office), vīṭlairundu (from home)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "From & For",
+          "description": "Real-life practice for grammar glue (case endings)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "நான் சென்னையிலிருந்து வந்தேன்",
+              "transliteration": "Nāṉ Ceṉṉaiyilirundu vandēṉ",
+              "ttsText": "நான் சென்னையிலிருந்து வந்தேன்",
+              "options": [
+                "I came from Chennai",
+                "Wait for me",
+                "Since morning",
+                "With friends"
+              ],
+              "correctAnswer": "I came from Chennai",
+              "explanation": "'-irundu' = from."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "காலையிலிருந்து",
+              "transliteration": "Kālaiyilirundu",
+              "ttsText": "காலையிலிருந்து",
+              "options": [
+                "Since morning",
+                "With friends",
+                "I am at home",
+                "I am going to the office"
+              ],
+              "correctAnswer": "Since morning",
+              "explanation": "Works for time words."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'With friends':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நண்பர்கள் கூட",
+              "options": [
+                "நண்பர்கள் கூட (Naṇbargaḷ kūḍa)",
+                "எனக்காக காத்திருங்க (Eṉakkāga kāttiruṅga)",
+                "நான் ஆபீஸ்க்கு போறேன் (Nāṉ āfīskku pōṟēṉ)",
+                "நான் வீட்ல இருக்கேன் (Nāṉ vīṭla irukkēṉ)"
+              ],
+              "correctAnswer": "நண்பர்கள் கூட (Naṇbargaḷ kūḍa)",
+              "explanation": "'Kūḍa' = with."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் சென்னையிலிருந்து வந்தேன்",
+                  "right": "I came from Chennai"
+                },
+                {
+                  "left": "எனக்காக காத்திருங்க",
+                  "right": "Wait for me"
+                },
+                {
+                  "left": "காலையிலிருந்து",
+                  "right": "Since morning"
+                },
+                {
+                  "left": "நண்பர்கள் கூட",
+                  "right": "With friends"
+                }
+              ],
+              "correctAnswer": "{\"நான் சென்னையிலிருந்து வந்தேன்\": \"I came from Chennai\", \"எனக்காக காத்திருங்க\": \"Wait for me\", \"காலையிலிருந்து\": \"Since morning\", \"நண்பர்கள் கூட\": \"With friends\"}",
+              "explanation": "Great work mastering Unit 12!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Unit 13: Modals: Want, Can & Know",
+      "description": "Express desires, limits, and understanding",
+      "colorHex": "#10B981",
+      "guidebook": {
+        "tip": "Master vēṇum (want), vēṇām (don't want), pōdum (enough), and muḍiyum (can).",
+        "phrases": [
+          {
+            "script": "வேணும்",
+            "transliteration": "Vēṇum",
+            "meaning": "Want / Need"
+          },
+          {
+            "script": "வேணாம்",
+            "transliteration": "Vēṇām",
+            "meaning": "Don't want"
+          },
+          {
+            "script": "போதும்",
+            "transliteration": "Pōdum",
+            "meaning": "Enough"
+          },
+          {
+            "script": "புரிஞ்சது",
+            "transliteration": "Puriñjadu",
+            "meaning": "Understood"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Want & Enough",
+          "description": "Core expressions for modals: want, can & know",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "எனக்கு தண்ணீர் வேணும்",
+              "transliteration": "Eṉakku taṇṇīr vēṇum",
+              "ttsText": "எனக்கு தண்ணீர் வேணும்",
+              "options": [
+                "I want water",
+                "I don't want sugar",
+                "This is enough",
+                "May I come inside?"
+              ],
+              "correctAnswer": "I want water",
+              "explanation": "Everyday essential."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I don't want sugar'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "எனக்கு சர்க்கரை வேணாம்",
+              "options": [
+                "எனக்கு சர்க்கரை வேணாம் (Eṉakku sarkarai vēṇām)",
+                "எனக்கு தண்ணீர் வேணும் (Eṉakku taṇṇīr vēṇum)",
+                "இது போதும் (Idu pōdum)",
+                "எனக்கு கொஞ்சம் தமிழ் தெரியும் (Eṉakku koñjam Tamiḻ teriyum)"
+              ],
+              "correctAnswer": "எனக்கு சர்க்கரை வேணாம் (Eṉakku sarkarai vēṇām)",
+              "explanation": "'Vēṇām' = don't want."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "எனக்கு தண்ணீர் வேணும்",
+                  "right": "I want water"
+                },
+                {
+                  "left": "எனக்கு சர்க்கரை வேணாம்",
+                  "right": "I don't want sugar"
+                },
+                {
+                  "left": "இது போதும்",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "நான் உள்ளே வரலாமா?",
+                  "right": "May I come inside?"
+                }
+              ],
+              "correctAnswer": "{\"எனக்கு தண்ணீர் வேணும்\": \"I want water\", \"எனக்கு சர்க்கரை வேணாம்\": \"I don't want sugar\", \"இது போதும்\": \"This is enough\", \"நான் உள்ளே வரலாமா?\": \"May I come inside?\"}",
+              "explanation": "Master vēṇum (want), vēṇām (don't want), pōdum (enough), and muḍiyum (can)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Can & Know",
+          "description": "Real-life practice for modals: want, can & know",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "இது போதும்",
+              "transliteration": "Idu pōdum",
+              "ttsText": "இது போதும்",
+              "options": [
+                "This is enough",
+                "May I come inside?",
+                "I know a little Tamil",
+                "Now I understood"
+              ],
+              "correctAnswer": "This is enough",
+              "explanation": "Handy at meals."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "எனக்கு கொஞ்சம் தமிழ் தெரியும்",
+              "transliteration": "Eṉakku koñjam Tamiḻ teriyum",
+              "ttsText": "எனக்கு கொஞ்சம் தமிழ் தெரியும்",
+              "options": [
+                "I know a little Tamil",
+                "Now I understood",
+                "I want water",
+                "I don't want sugar"
+              ],
+              "correctAnswer": "I know a little Tamil",
+              "explanation": "Always earns smiles!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Now I understood':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "இப்போ புரிஞ்சது",
+              "options": [
+                "இப்போ புரிஞ்சது (Ippō puriñjadu)",
+                "நான் உள்ளே வரலாமா? (Nāṉ uḷḷē varalāmā?)",
+                "எனக்கு சர்க்கரை வேணாம் (Eṉakku sarkarai vēṇām)",
+                "எனக்கு தண்ணீர் வேணும் (Eṉakku taṇṇīr vēṇum)"
+              ],
+              "correctAnswer": "இப்போ புரிஞ்சது (Ippō puriñjadu)",
+              "explanation": "Natural spoken form."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "இது போதும்",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "நான் உள்ளே வரலாமா?",
+                  "right": "May I come inside?"
+                },
+                {
+                  "left": "எனக்கு கொஞ்சம் தமிழ் தெரியும்",
+                  "right": "I know a little Tamil"
+                },
+                {
+                  "left": "இப்போ புரிஞ்சது",
+                  "right": "Now I understood"
+                }
+              ],
+              "correctAnswer": "{\"இது போதும்\": \"This is enough\", \"நான் உள்ளே வரலாமா?\": \"May I come inside?\", \"எனக்கு கொஞ்சம் தமிழ் தெரியும்\": \"I know a little Tamil\", \"இப்போ புரிஞ்சது\": \"Now I understood\"}",
+              "explanation": "Great work mastering Unit 13!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Unit 14: Connectors & 'If' Clauses",
+      "description": "Connect thoughts with ānā (but), ēṉnā (because), -nā (if)",
+      "colorHex": "#F59E0B",
+      "guidebook": {
+        "tip": "Add '-nā' to turn any statement into a smooth 'if' clause.",
+        "phrases": [
+          {
+            "script": "ஆனா",
+            "transliteration": "Āṉā",
+            "meaning": "But"
+          },
+          {
+            "script": "ஏன்னா",
+            "transliteration": "Ēṉṉā",
+            "meaning": "Because"
+          },
+          {
+            "script": "அப்புறம்",
+            "transliteration": "Appuṟam",
+            "meaning": "Then / Later"
+          },
+          {
+            "script": "இல்லனா",
+            "transliteration": "Illaṉā",
+            "meaning": "Otherwise"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Linking Words",
+          "description": "Core expressions for connectors & 'if' clauses",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "நான் வரேன், ஆனா லேட் ஆகும்",
+              "transliteration": "Nāṉ varēṉ, āṉā lēṭ āgum",
+              "ttsText": "நான் வரேன், ஆனா லேட் ஆகும்",
+              "options": [
+                "I'll come, but it'll be late",
+                "I'll call later",
+                "Because traffic is heavy",
+                "Come if you can"
+              ],
+              "correctAnswer": "I'll come, but it'll be late",
+              "explanation": "'Āṉā' = but."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I'll call later'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "அப்புறம் கால் பண்றேன்",
+              "options": [
+                "அப்புறம் கால் பண்றேன் (Appuṟam kāl paṇṟēṉ)",
+                "நான் வரேன், ஆனா லேட் ஆகும் (Nāṉ varēṉ, āṉā lēṭ āgum)",
+                "ஏன்னா டிராஃபிக் அதிகம் (Ēṉṉā ṭirāfik adhigam)",
+                "மழை பெய்ஞ்சா (Maḻai peyñjā)"
+              ],
+              "correctAnswer": "அப்புறம் கால் பண்றேன் (Appuṟam kāl paṇṟēṉ)",
+              "explanation": "'Appuṟam' = later."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "நான் வரேன், ஆனா லேட் ஆகும்",
+                  "right": "I'll come, but it'll be late"
+                },
+                {
+                  "left": "அப்புறம் கால் பண்றேன்",
+                  "right": "I'll call later"
+                },
+                {
+                  "left": "ஏன்னா டிராஃபிக் அதிகம்",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "முடிஞ்சா வாங்க",
+                  "right": "Come if you can"
+                }
+              ],
+              "correctAnswer": "{\"நான் வரேன், ஆனா லேட் ஆகும்\": \"I'll come, but it'll be late\", \"அப்புறம் கால் பண்றேன்\": \"I'll call later\", \"ஏன்னா டிராஃபிக் அதிகம்\": \"Because traffic is heavy\", \"முடிஞ்சா வாங்க\": \"Come if you can\"}",
+              "explanation": "Add '-nā' to turn any statement into a smooth 'if' clause."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "'If' Clauses",
+          "description": "Real-life practice for connectors & 'if' clauses",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ஏன்னா டிராஃபிக் அதிகம்",
+              "transliteration": "Ēṉṉā ṭirāfik adhigam",
+              "ttsText": "ஏன்னா டிராஃபிக் அதிகம்",
+              "options": [
+                "Because traffic is heavy",
+                "Come if you can",
+                "If it rains",
+                "Take it if you want"
+              ],
+              "correctAnswer": "Because traffic is heavy",
+              "explanation": "'Ēṉṉā' = because."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "மழை பெய்ஞ்சா",
+              "transliteration": "Maḻai peyñjā",
+              "ttsText": "மழை பெய்ஞ்சா",
+              "options": [
+                "If it rains",
+                "Take it if you want",
+                "I'll come, but it'll be late",
+                "I'll call later"
+              ],
+              "correctAnswer": "If it rains",
+              "explanation": "'Maḻai' = rain."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Take it if you want':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "வேணும்னா எடுத்துக்கோங்க",
+              "options": [
+                "வேணும்னா எடுத்துக்கோங்க (Vēṇumṉā eḍuttukkōṅga)",
+                "முடிஞ்சா வாங்க (Muḍiñjā vāṅga)",
+                "அப்புறம் கால் பண்றேன் (Appuṟam kāl paṇṟēṉ)",
+                "நான் வரேன், ஆனா லேட் ஆகும் (Nāṉ varēṉ, āṉā lēṭ āgum)"
+              ],
+              "correctAnswer": "வேணும்னா எடுத்துக்கோங்க (Vēṇumṉā eḍuttukkōṅga)",
+              "explanation": "'Vēṇumṉā' = if needed."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ஏன்னா டிராஃபிக் அதிகம்",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "முடிஞ்சா வாங்க",
+                  "right": "Come if you can"
+                },
+                {
+                  "left": "மழை பெய்ஞ்சா",
+                  "right": "If it rains"
+                },
+                {
+                  "left": "வேணும்னா எடுத்துக்கோங்க",
+                  "right": "Take it if you want"
+                }
+              ],
+              "correctAnswer": "{\"ஏன்னா டிராஃபிக் அதிகம்\": \"Because traffic is heavy\", \"முடிஞ்சா வாங்க\": \"Come if you can\", \"மழை பெய்ஞ்சா\": \"If it rains\", \"வேணும்னா எடுத்துக்கோங்க\": \"Take it if you want\"}",
+              "explanation": "Great work mastering Unit 14!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Unit 15: House, Rent & Repairs",
+      "description": "Speak with landlords, maids, and technicians",
+      "colorHex": "#EF4444",
+      "guidebook": {
+        "tip": "Useful words: vāḍagai (rent), taṇṇi (water), karaṇṭ (power), ripēr (repair).",
+        "phrases": [
+          {
+            "script": "வாடகை எவ்வளவு?",
+            "transliteration": "Vāḍagai evvaḷavu?",
+            "meaning": "How much is rent?"
+          },
+          {
+            "script": "தண்ணி வரல",
+            "transliteration": "Taṇṇi varala",
+            "meaning": "Water isn't coming"
+          },
+          {
+            "script": "வேலை செய்யல",
+            "transliteration": "Vēlai seyyala",
+            "meaning": "Not working"
+          },
+          {
+            "script": "சாவி",
+            "transliteration": "Sāvi",
+            "meaning": "Key"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Rent & Water",
+          "description": "Core expressions for house, rent & repairs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "மாச வாடகை எவ்வளவு?",
+              "transliteration": "Māsa vāḍagai evvaḷavu?",
+              "ttsText": "மாச வாடகை எவ்வளவு?",
+              "options": [
+                "How much is monthly rent?",
+                "The fan is not working",
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow"
+              ],
+              "correctAnswer": "How much is monthly rent?",
+              "explanation": "'Māsam' = month."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'The fan is not working'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ஃபேன் வேலை செய்யல",
+              "options": [
+                "ஃபேன் வேலை செய்யல (Fyāṉ vēlai seyyala)",
+                "மாச வாடகை எவ்வளவு? (Māsa vāḍagai evvaḷavu?)",
+                "குழாயிலிருந்து தண்ணி ஒழுகுது (Kuḻāyilirundu taṇṇi oḻugudu)",
+                "ரிப்பேர் எவ்வளவு ஆகும்? (Rippēr evvaḷavu āgum?)"
+              ],
+              "correctAnswer": "ஃபேன் வேலை செய்யல (Fyāṉ vēlai seyyala)",
+              "explanation": "Works for any device."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "மாச வாடகை எவ்வளவு?",
+                  "right": "How much is monthly rent?"
+                },
+                {
+                  "left": "ஃபேன் வேலை செய்யல",
+                  "right": "The fan is not working"
+                },
+                {
+                  "left": "குழாயிலிருந்து தண்ணி ஒழுகுது",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "நாளைக்கு கொஞ்சம் சீக்கிரம் வாங்க",
+                  "right": "Come a bit early tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"மாச வாடகை எவ்வளவு?\": \"How much is monthly rent?\", \"ஃபேன் வேலை செய்யல\": \"The fan is not working\", \"குழாயிலிருந்து தண்ணி ஒழுகுது\": \"Water is leaking from the tap\", \"நாளைக்கு கொஞ்சம் சீக்கிரம் வாங்க\": \"Come a bit early tomorrow\"}",
+              "explanation": "Useful words: vāḍagai (rent), taṇṇi (water), karaṇṭ (power), ripēr (repair)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Repairs & Help",
+          "description": "Real-life practice for house, rent & repairs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "குழாயிலிருந்து தண்ணி ஒழுகுது",
+              "transliteration": "Kuḻāyilirundu taṇṇi oḻugudu",
+              "ttsText": "குழாயிலிருந்து தண்ணி ஒழுகுது",
+              "options": [
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow",
+                "How much will repair cost?",
+                "I have sent the rent"
+              ],
+              "correctAnswer": "Water is leaking from the tap",
+              "explanation": "'Oḻugudu' = leaking."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ரிப்பேர் எவ்வளவு ஆகும்?",
+              "transliteration": "Rippēr evvaḷavu āgum?",
+              "ttsText": "ரிப்பேர் எவ்வளவு ஆகும்?",
+              "options": [
+                "How much will repair cost?",
+                "I have sent the rent",
+                "How much is monthly rent?",
+                "The fan is not working"
+              ],
+              "correctAnswer": "How much will repair cost?",
+              "explanation": "Direct question."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have sent the rent':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "வாடகை அனுப்பிட்டேன்",
+              "options": [
+                "வாடகை அனுப்பிட்டேன் (Vāḍagai aṉuppiṭṭēṉ)",
+                "நாளைக்கு கொஞ்சம் சீக்கிரம் வாங்க (Nāḷaikku koñjam sīkkiram vāṅga)",
+                "ஃபேன் வேலை செய்யல (Fyāṉ vēlai seyyala)",
+                "மாச வாடகை எவ்வளவு? (Māsa vāḍagai evvaḷavu?)"
+              ],
+              "correctAnswer": "வாடகை அனுப்பிட்டேன் (Vāḍagai aṉuppiṭṭēṉ)",
+              "explanation": "'Aṉuppiṭṭēṉ' = I sent."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "குழாயிலிருந்து தண்ணி ஒழுகுது",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "நாளைக்கு கொஞ்சம் சீக்கிரம் வாங்க",
+                  "right": "Come a bit early tomorrow"
+                },
+                {
+                  "left": "ரிப்பேர் எவ்வளவு ஆகும்?",
+                  "right": "How much will repair cost?"
+                },
+                {
+                  "left": "வாடகை அனுப்பிட்டேன்",
+                  "right": "I have sent the rent"
+                }
+              ],
+              "correctAnswer": "{\"குழாயிலிருந்து தண்ணி ஒழுகுது\": \"Water is leaking from the tap\", \"நாளைக்கு கொஞ்சம் சீக்கிரம் வாங்க\": \"Come a bit early tomorrow\", \"ரிப்பேர் எவ்வளவு ஆகும்?\": \"How much will repair cost?\", \"வாடகை அனுப்பிட்டேன்\": \"I have sent the rent\"}",
+              "explanation": "Great work mastering Unit 15!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 16,
+      "title": "Unit 16: Workplace & Office Talk",
+      "description": "Chat with colleagues about tea, meetings, and WFH",
+      "colorHex": "#3B82F6",
+      "guidebook": {
+        "tip": "Use 'ṭī kuḍikkalāmā?' to invite teammates for a quick break.",
+        "phrases": [
+          {
+            "script": "டீ குடிக்கலாமா?",
+            "transliteration": "Ṭī kuḍikkalāmā?",
+            "meaning": "Shall we have tea?"
+          },
+          {
+            "script": "வேலை அதிகம்",
+            "transliteration": "Vēlai adhigam",
+            "meaning": "Heavy work"
+          },
+          {
+            "script": "நான் கிளம்புறேன்",
+            "transliteration": "Nāṉ kiḷambuṟēṉ",
+            "meaning": "I am leaving"
+          },
+          {
+            "script": "நாளைக்கு பார்க்கலாம்",
+            "transliteration": "Nāḷaikku pārkkalām",
+            "meaning": "See you tomorrow"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Break Time",
+          "description": "Core expressions for workplace & office talk",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "டீ குடிக்கலாமா?",
+              "transliteration": "Ṭī kuḍikkalāmā?",
+              "ttsText": "டீ குடிக்கலாமா?",
+              "options": [
+                "Shall we drink tea?",
+                "Work is very heavy today",
+                "I have a meeting at 3",
+                "Working from home tomorrow"
+              ],
+              "correctAnswer": "Shall we drink tea?",
+              "explanation": "Friendly invite."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Work is very heavy today'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "இன்னைக்கு வேலை ரொம்ப அதிகம்",
+              "options": [
+                "இன்னைக்கு வேலை ரொம்ப அதிகம் (Iṉṉaikku vēlai romba adhigam)",
+                "டீ குடிக்கலாமா? (Ṭī kuḍikkalāmā?)",
+                "மூணு மணிக்கு மீட்டிங் இருக்கு (Mūṇu maṇikku mīṭṭiṅg irukku)",
+                "நான் இப்போ கிளம்புறேன் (Nāṉ ippō kiḷambuṟēṉ)"
+              ],
+              "correctAnswer": "இன்னைக்கு வேலை ரொம்ப அதிகம் (Iṉṉaikku vēlai romba adhigam)",
+              "explanation": "'Vēlai' = work."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "டீ குடிக்கலாமா?",
+                  "right": "Shall we drink tea?"
+                },
+                {
+                  "left": "இன்னைக்கு வேலை ரொம்ப அதிகம்",
+                  "right": "Work is very heavy today"
+                },
+                {
+                  "left": "மூணு மணிக்கு மீட்டிங் இருக்கு",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "நாளைக்கு வொர்க் ஃப்ரம் ஹோம்",
+                  "right": "Working from home tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"டீ குடிக்கலாமா?\": \"Shall we drink tea?\", \"இன்னைக்கு வேலை ரொம்ப அதிகம்\": \"Work is very heavy today\", \"மூணு மணிக்கு மீட்டிங் இருக்கு\": \"I have a meeting at 3\", \"நாளைக்கு வொர்க் ஃப்ரம் ஹோம்\": \"Working from home tomorrow\"}",
+              "explanation": "Use 'ṭī kuḍikkalāmā?' to invite teammates for a quick break."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Work & Commute",
+          "description": "Real-life practice for workplace & office talk",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "மூணு மணிக்கு மீட்டிங் இருக்கு",
+              "transliteration": "Mūṇu maṇikku mīṭṭiṅg irukku",
+              "ttsText": "மூணு மணிக்கு மீட்டிங் இருக்கு",
+              "options": [
+                "I have a meeting at 3",
+                "Working from home tomorrow",
+                "I am leaving now",
+                "See you tomorrow"
+              ],
+              "correctAnswer": "I have a meeting at 3",
+              "explanation": "'Maṇi' = o'clock."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "நான் இப்போ கிளம்புறேன்",
+              "transliteration": "Nāṉ ippō kiḷambuṟēṉ",
+              "ttsText": "நான் இப்போ கிளம்புறேன்",
+              "options": [
+                "I am leaving now",
+                "See you tomorrow",
+                "Shall we drink tea?",
+                "Work is very heavy today"
+              ],
+              "correctAnswer": "I am leaving now",
+              "explanation": "'Kiḷambuṟēṉ' = heading out."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'See you tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நாளைக்கு பார்க்கலாம்",
+              "options": [
+                "நாளைக்கு பார்க்கலாம் (Nāḷaikku pārkkalām)",
+                "நாளைக்கு வொர்க் ஃப்ரம் ஹோம் (Nāḷaikku vork fram hōm)",
+                "இன்னைக்கு வேலை ரொம்ப அதிகம் (Iṉṉaikku vēlai romba adhigam)",
+                "டீ குடிக்கலாமா? (Ṭī kuḍikkalāmā?)"
+              ],
+              "correctAnswer": "நாளைக்கு பார்க்கலாம் (Nāḷaikku pārkkalām)",
+              "explanation": "Friendly goodbye."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "மூணு மணிக்கு மீட்டிங் இருக்கு",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "நாளைக்கு வொர்க் ஃப்ரம் ஹோம்",
+                  "right": "Working from home tomorrow"
+                },
+                {
+                  "left": "நான் இப்போ கிளம்புறேன்",
+                  "right": "I am leaving now"
+                },
+                {
+                  "left": "நாளைக்கு பார்க்கலாம்",
+                  "right": "See you tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"மூணு மணிக்கு மீட்டிங் இருக்கு\": \"I have a meeting at 3\", \"நாளைக்கு வொர்க் ஃப்ரம் ஹோம்\": \"Working from home tomorrow\", \"நான் இப்போ கிளம்புறேன்\": \"I am leaving now\", \"நாளைக்கு பார்க்கலாம்\": \"See you tomorrow\"}",
+              "explanation": "Great work mastering Unit 16!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 17,
+      "title": "Unit 17: Health, Doctor & Pharmacy",
+      "description": "Describe symptoms and ask for medicines",
+      "colorHex": "#14B8A6",
+      "guidebook": {
+        "tip": "Pair any body part with 'vali' (pain): talai vali (headache), vayiṟṟu vali (stomachache).",
+        "phrases": [
+          {
+            "script": "உடம்பு சரியில்ல",
+            "transliteration": "Uḍambu sariyilla",
+            "meaning": "I'm not feeling well"
+          },
+          {
+            "script": "காய்ச்சல் இருக்கு",
+            "transliteration": "Kāychal irukku",
+            "meaning": "I have a fever"
+          },
+          {
+            "script": "தலை வலி",
+            "transliteration": "Talai vali",
+            "meaning": "Headache"
+          },
+          {
+            "script": "சாப்பிட்ட பிறகு",
+            "transliteration": "Sāppiṭṭa piṟagu",
+            "meaning": "After food"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Symptoms",
+          "description": "Core expressions for health, doctor & pharmacy",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "எனக்கு உடம்பு சரியில்ல",
+              "transliteration": "Eṉakku uḍambu sariyilla",
+              "ttsText": "எனக்கு உடம்பு சரியில்ல",
+              "options": [
+                "I am not feeling well",
+                "I have fever since yesterday",
+                "My head hurts a lot",
+                "Twice a day"
+              ],
+              "correctAnswer": "I am not feeling well",
+              "explanation": "Universal phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I have fever since yesterday'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நேத்திலிருந்து காய்ச்சல் இருக்கு",
+              "options": [
+                "நேத்திலிருந்து காய்ச்சல் இருக்கு (Nēttilirundu kāychal irukku)",
+                "எனக்கு உடம்பு சரியில்ல (Eṉakku uḍambu sariyilla)",
+                "ரொம்ப தலை வலிக்குது (Romba talai valikkudu)",
+                "இந்த மருந்து இருக்கா? (Inda marundu irukkā?)"
+              ],
+              "correctAnswer": "நேத்திலிருந்து காய்ச்சல் இருக்கு (Nēttilirundu kāychal irukku)",
+              "explanation": "'Kāychal' = fever."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "எனக்கு உடம்பு சரியில்ல",
+                  "right": "I am not feeling well"
+                },
+                {
+                  "left": "நேத்திலிருந்து காய்ச்சல் இருக்கு",
+                  "right": "I have fever since yesterday"
+                },
+                {
+                  "left": "ரொம்ப தலை வலிக்குது",
+                  "right": "My head hurts a lot"
+                },
+                {
+                  "left": "தினமும் ரெண்டு தடவை",
+                  "right": "Twice a day"
+                }
+              ],
+              "correctAnswer": "{\"எனக்கு உடம்பு சரியில்ல\": \"I am not feeling well\", \"நேத்திலிருந்து காய்ச்சல் இருக்கு\": \"I have fever since yesterday\", \"ரொம்ப தலை வலிக்குது\": \"My head hurts a lot\", \"தினமும் ரெண்டு தடவை\": \"Twice a day\"}",
+              "explanation": "Pair any body part with 'vali' (pain): talai vali (headache), vayiṟṟu vali (stomachache)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Doctor & Medical Shop",
+          "description": "Real-life practice for health, doctor & pharmacy",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ரொம்ப தலை வலிக்குது",
+              "transliteration": "Romba talai valikkudu",
+              "ttsText": "ரொம்ப தலை வலிக்குது",
+              "options": [
+                "My head hurts a lot",
+                "Twice a day",
+                "Do you have this medicine?",
+                "Get well soon"
+              ],
+              "correctAnswer": "My head hurts a lot",
+              "explanation": "'Vali' = pain."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "இந்த மருந்து இருக்கா?",
+              "transliteration": "Inda marundu irukkā?",
+              "ttsText": "இந்த மருந்து இருக்கா?",
+              "options": [
+                "Do you have this medicine?",
+                "Get well soon",
+                "I am not feeling well",
+                "I have fever since yesterday"
+              ],
+              "correctAnswer": "Do you have this medicine?",
+              "explanation": "'Marundu' = medicine."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Get well soon':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "சீக்கிரம் குணமாகட்டும்",
+              "options": [
+                "சீக்கிரம் குணமாகட்டும் (Sīkkiram guṇamāgaṭṭum)",
+                "தினமும் ரெண்டு தடவை (Diṉamum reṇḍu taḍavai)",
+                "நேத்திலிருந்து காய்ச்சல் இருக்கு (Nēttilirundu kāychal irukku)",
+                "எனக்கு உடம்பு சரியில்ல (Eṉakku uḍambu sariyilla)"
+              ],
+              "correctAnswer": "சீக்கிரம் குணமாகட்டும் (Sīkkiram guṇamāgaṭṭum)",
+              "explanation": "Warm wish."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ரொம்ப தலை வலிக்குது",
+                  "right": "My head hurts a lot"
+                },
+                {
+                  "left": "தினமும் ரெண்டு தடவை",
+                  "right": "Twice a day"
+                },
+                {
+                  "left": "இந்த மருந்து இருக்கா?",
+                  "right": "Do you have this medicine?"
+                },
+                {
+                  "left": "சீக்கிரம் குணமாகட்டும்",
+                  "right": "Get well soon"
+                }
+              ],
+              "correctAnswer": "{\"ரொம்ப தலை வலிக்குது\": \"My head hurts a lot\", \"தினமும் ரெண்டு தடவை\": \"Twice a day\", \"இந்த மருந்து இருக்கா?\": \"Do you have this medicine?\", \"சீக்கிரம் குணமாகட்டும்\": \"Get well soon\"}",
+              "explanation": "Great work mastering Unit 17!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 18,
+      "title": "Unit 18: Phone Calls & Deliveries",
+      "description": "Handle calls and direct delivery riders smoothly",
+      "colorHex": "#A855F7",
+      "guidebook": {
+        "tip": "Short clear directions: gēṭ kiṭṭa vāṅga (come near the gate), sekyūriṭiki koḍuṅga.",
+        "phrases": [
+          {
+            "script": "யார் பேசுறீங்க?",
+            "transliteration": "Yār pēsuṟīṅga?",
+            "meaning": "Who is speaking?"
+          },
+          {
+            "script": "கேக்கல",
+            "transliteration": "Kēkkala",
+            "meaning": "Can't hear you"
+          },
+          {
+            "script": "கேட் கிட்ட வாங்க",
+            "transliteration": "Gēṭ kiṭṭa vāṅga",
+            "meaning": "Come near the gate"
+          },
+          {
+            "script": "கீழ வரேன்",
+            "transliteration": "Kīḻa varēṉ",
+            "meaning": "Coming down"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Phone Calls",
+          "description": "Core expressions for phone calls & deliveries",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ஹலோ, யார் பேசுறீங்க?",
+              "transliteration": "Halō, yār pēsuṟīṅga?",
+              "ttsText": "ஹலோ, யார் பேசுறீங்க?",
+              "options": [
+                "Hello, who is speaking?",
+                "I can't hear properly",
+                "I'll call in 5 minutes",
+                "Come near the main gate"
+              ],
+              "correctAnswer": "Hello, who is speaking?",
+              "explanation": "Polite call opener."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I can't hear properly'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "சரியா கேக்கல",
+              "options": [
+                "சரியா கேக்கல (Sariyā kēkkala)",
+                "ஹலோ, யார் பேசுறீங்க? (Halō, yār pēsuṟīṅga?)",
+                "அஞ்சு நிமிஷத்துல கால் பண்றேன் (Añju nimiṣattula kāl paṇṟēṉ)",
+                "செக்யூரிட்டிகி கொடுங்க (Sekyūriṭṭiki koḍuṅga)"
+              ],
+              "correctAnswer": "சரியா கேக்கல (Sariyā kēkkala)",
+              "explanation": "Handy on poor signal."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ஹலோ, யார் பேசுறீங்க?",
+                  "right": "Hello, who is speaking?"
+                },
+                {
+                  "left": "சரியா கேக்கல",
+                  "right": "I can't hear properly"
+                },
+                {
+                  "left": "அஞ்சு நிமிஷத்துல கால் பண்றேன்",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "மெயின் கேட் கிட்ட வாங்க",
+                  "right": "Come near the main gate"
+                }
+              ],
+              "correctAnswer": "{\"ஹலோ, யார் பேசுறீங்க?\": \"Hello, who is speaking?\", \"சரியா கேக்கல\": \"I can't hear properly\", \"அஞ்சு நிமிஷத்துல கால் பண்றேன்\": \"I'll call in 5 minutes\", \"மெயின் கேட் கிட்ட வாங்க\": \"Come near the main gate\"}",
+              "explanation": "Short clear directions: gēṭ kiṭṭa vāṅga (come near the gate), sekyūriṭiki koḍuṅga."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Delivery Help",
+          "description": "Real-life practice for phone calls & deliveries",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "அஞ்சு நிமிஷத்துல கால் பண்றேன்",
+              "transliteration": "Añju nimiṣattula kāl paṇṟēṉ",
+              "ttsText": "அஞ்சு நிமிஷத்துல கால் பண்றேன்",
+              "options": [
+                "I'll call in 5 minutes",
+                "Come near the main gate",
+                "Give it to security",
+                "I have paid online"
+              ],
+              "correctAnswer": "I'll call in 5 minutes",
+              "explanation": "Quick callback."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "செக்யூரிட்டிகி கொடுங்க",
+              "transliteration": "Sekyūriṭṭiki koḍuṅga",
+              "ttsText": "செக்யூரிட்டிகி கொடுங்க",
+              "options": [
+                "Give it to security",
+                "I have paid online",
+                "Hello, who is speaking?",
+                "I can't hear properly"
+              ],
+              "correctAnswer": "Give it to security",
+              "explanation": "Easy drop-off."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have paid online':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ஆன்லைன் பே பண்ணிட்டேன்",
+              "options": [
+                "ஆன்லைன் பே பண்ணிட்டேன் (Āṉlaiṉ pē paṇṇiṭṭēṉ)",
+                "மெயின் கேட் கிட்ட வாங்க (Mēṉ gēṭ kiṭṭa vāṅga)",
+                "சரியா கேக்கல (Sariyā kēkkala)",
+                "ஹலோ, யார் பேசுறீங்க? (Halō, yār pēsuṟīṅga?)"
+              ],
+              "correctAnswer": "ஆன்லைன் பே பண்ணிட்டேன் (Āṉlaiṉ pē paṇṇiṭṭēṉ)",
+              "explanation": "Clear confirmation."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "அஞ்சு நிமிஷத்துல கால் பண்றேன்",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "மெயின் கேட் கிட்ட வாங்க",
+                  "right": "Come near the main gate"
+                },
+                {
+                  "left": "செக்யூரிட்டிகி கொடுங்க",
+                  "right": "Give it to security"
+                },
+                {
+                  "left": "ஆன்லைன் பே பண்ணிட்டேன்",
+                  "right": "I have paid online"
+                }
+              ],
+              "correctAnswer": "{\"அஞ்சு நிமிஷத்துல கால் பண்றேன்\": \"I'll call in 5 minutes\", \"மெயின் கேட் கிட்ட வாங்க\": \"Come near the main gate\", \"செக்யூரிட்டிகி கொடுங்க\": \"Give it to security\", \"ஆன்லைன் பே பண்ணிட்டேன்\": \"I have paid online\"}",
+              "explanation": "Great work mastering Unit 18!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 19,
+      "title": "Unit 19: Friends & Chennai Slang",
+      "description": "Speak warmly with natural Tamil expressions",
+      "colorHex": "#F97316",
+      "guidebook": {
+        "tip": "Iconic friendly Tamil: 'semma' (awesome), 'machi / naṇbā' (buddy), 'enna viṣayam?' (what's up?).",
+        "phrases": [
+          {
+            "script": "செம்ம!",
+            "transliteration": "Semma!",
+            "meaning": "Awesome / Super!"
+          },
+          {
+            "script": "மச்சி / நண்பா",
+            "transliteration": "Machi / Naṇbā",
+            "meaning": "Buddy / Bro"
+          },
+          {
+            "script": "கண்டிப்பா",
+            "transliteration": "Kaṇḍippā",
+            "meaning": "Definitely"
+          },
+          {
+            "script": "கவலைப்படாதீங்க",
+            "transliteration": "Kavalaippaḍādīṅga",
+            "meaning": "Don't worry"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Hanging Out",
+          "description": "Core expressions for friends & chennai slang",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "சாப்பாடு செம்மயா இருக்கு!",
+              "transliteration": "Sāppāḍu semmayā irukku!",
+              "ttsText": "சாப்பாடு செம்மயா இருக்கு!",
+              "options": [
+                "The food is awesome!",
+                "Let's meet this evening",
+                "I will definitely come",
+                "Don't worry"
+              ],
+              "correctAnswer": "The food is awesome!",
+              "explanation": "'Semma' = super cool."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Let's meet this evening'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "சாயங்காலம் மீட் பண்ணலாம்",
+              "options": [
+                "சாயங்காலம் மீட் பண்ணலாம் (Sāyaṅgālam mīṭ paṇṇalām)",
+                "சாப்பாடு செம்மயா இருக்கு! (Sāppāḍu semmayā irukku!)",
+                "கண்டிப்பா வரேன் (Kaṇḍippā varēṉ)",
+                "உங்களை பார்த்ததில் சந்தோஷம் (Uṅgaḷai pārttadil sandōṣam)"
+              ],
+              "correctAnswer": "சாயங்காலம் மீட் பண்ணலாம் (Sāyaṅgālam mīṭ paṇṇalām)",
+              "explanation": "'Sāyaṅgālam' = evening."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "சாப்பாடு செம்மயா இருக்கு!",
+                  "right": "The food is awesome!"
+                },
+                {
+                  "left": "சாயங்காலம் மீட் பண்ணலாம்",
+                  "right": "Let's meet this evening"
+                },
+                {
+                  "left": "கண்டிப்பா வரேன்",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "கவலைப்படாதீங்க",
+                  "right": "Don't worry"
+                }
+              ],
+              "correctAnswer": "{\"சாப்பாடு செம்மயா இருக்கு!\": \"The food is awesome!\", \"சாயங்காலம் மீட் பண்ணலாம்\": \"Let's meet this evening\", \"கண்டிப்பா வரேன்\": \"I will definitely come\", \"கவலைப்படாதீங்க\": \"Don't worry\"}",
+              "explanation": "Iconic friendly Tamil: 'semma' (awesome), 'machi / naṇbā' (buddy), 'enna viṣayam?' (what's up?)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Slang & Warmth",
+          "description": "Real-life practice for friends & chennai slang",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "கண்டிப்பா வரேன்",
+              "transliteration": "Kaṇḍippā varēṉ",
+              "ttsText": "கண்டிப்பா வரேன்",
+              "options": [
+                "I will definitely come",
+                "Don't worry",
+                "Nice meeting you",
+                "No problem at all"
+              ],
+              "correctAnswer": "I will definitely come",
+              "explanation": "'Kaṇḍippā' = for sure."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "உங்களை பார்த்ததில் சந்தோஷம்",
+              "transliteration": "Uṅgaḷai pārttadil sandōṣam",
+              "ttsText": "உங்களை பார்த்ததில் சந்தோஷம்",
+              "options": [
+                "Nice meeting you",
+                "No problem at all",
+                "The food is awesome!",
+                "Let's meet this evening"
+              ],
+              "correctAnswer": "Nice meeting you",
+              "explanation": "Warm parting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'No problem at all':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "பிரச்சனை இல்ல",
+              "options": [
+                "பிரச்சனை இல்ல (Pirachaṉai illa)",
+                "கவலைப்படாதீங்க (Kavalaippaḍādīṅga)",
+                "சாயங்காலம் மீட் பண்ணலாம் (Sāyaṅgālam mīṭ paṇṇalām)",
+                "சாப்பாடு செம்மயா இருக்கு! (Sāppāḍu semmayā irukku!)"
+              ],
+              "correctAnswer": "பிரச்சனை இல்ல (Pirachaṉai illa)",
+              "explanation": "Helpful everyday reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "கண்டிப்பா வரேன்",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "கவலைப்படாதீங்க",
+                  "right": "Don't worry"
+                },
+                {
+                  "left": "உங்களை பார்த்ததில் சந்தோஷம்",
+                  "right": "Nice meeting you"
+                },
+                {
+                  "left": "பிரச்சனை இல்ல",
+                  "right": "No problem at all"
+                }
+              ],
+              "correctAnswer": "{\"கண்டிப்பா வரேன்\": \"I will definitely come\", \"கவலைப்படாதீங்க\": \"Don't worry\", \"உங்களை பார்த்ததில் சந்தோஷம்\": \"Nice meeting you\", \"பிரச்சனை இல்ல\": \"No problem at all\"}",
+              "explanation": "Great work mastering Unit 19!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 20,
+      "title": "Unit 20: Opinions, Stories & Capstone",
+      "description": "Discuss ideas, share stories, and celebrate culture",
+      "colorHex": "#22C55E",
+      "guidebook": {
+        "tip": "Celebrate Tamil culture with 'Poṅgal vāḻttukkaḷ!' and keep speaking every day.",
+        "phrases": [
+          {
+            "script": "என் கருத்து",
+            "transliteration": "Eṉ karuttu",
+            "meaning": "My opinion"
+          },
+          {
+            "script": "நல்ல ஐடியா",
+            "transliteration": "Nalla aiḍiyā",
+            "meaning": "Good idea"
+          },
+          {
+            "script": "ரொம்ப ஜாலியா இருந்தது",
+            "transliteration": "Romba jāliyā irundadu",
+            "meaning": "It was so much fun"
+          },
+          {
+            "script": "பொங்கல் வாழ்த்துக்கள்",
+            "transliteration": "Poṅgal vāḻttukkaḷ",
+            "meaning": "Happy Pongal!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Opinions & Tales",
+          "description": "Core expressions for opinions, stories & capstone",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "என் கருத்துப்படி இது நல்ல ஐடியா",
+              "transliteration": "Eṉ karuttuppaḍi idu nalla aiḍiyā",
+              "ttsText": "என் கருத்துப்படி இது நல்ல ஐடியா",
+              "options": [
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?",
+                "It was so much fun",
+                "You speak Tamil well"
+              ],
+              "correctAnswer": "In my opinion this is a good idea",
+              "explanation": "Natural phrasing."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Do you know what happened yesterday?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "நேத்து என்ன நடந்தது தெரியுமா?",
+              "options": [
+                "நேத்து என்ன நடந்தது தெரியுமா? (Nēttu eṉṉa naḍandadu teriyumā?)",
+                "என் கருத்துப்படி இது நல்ல ஐடியா (Eṉ karuttuppaḍi idu nalla aiḍiyā)",
+                "ரொம்ப ஜாலியா இருந்தது (Romba jāliyā irundadu)",
+                "பொங்கல் வாழ்த்துக்கள்! (Poṅgal vāḻttukkaḷ!)"
+              ],
+              "correctAnswer": "நேத்து என்ன நடந்தது தெரியுமா? (Nēttu eṉṉa naḍandadu teriyumā?)",
+              "explanation": "Story opener."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "என் கருத்துப்படி இது நல்ல ஐடியா",
+                  "right": "In my opinion this is a good idea"
+                },
+                {
+                  "left": "நேத்து என்ன நடந்தது தெரியுமா?",
+                  "right": "Do you know what happened yesterday?"
+                },
+                {
+                  "left": "ரொம்ப ஜாலியா இருந்தது",
+                  "right": "It was so much fun"
+                },
+                {
+                  "left": "நீங்க தமிழ் நல்லா பேசுறீங்க",
+                  "right": "You speak Tamil well"
+                }
+              ],
+              "correctAnswer": "{\"என் கருத்துப்படி இது நல்ல ஐடியா\": \"In my opinion this is a good idea\", \"நேத்து என்ன நடந்தது தெரியுமா?\": \"Do you know what happened yesterday?\", \"ரொம்ப ஜாலியா இருந்தது\": \"It was so much fun\", \"நீங்க தமிழ் நல்லா பேசுறீங்க\": \"You speak Tamil well\"}",
+              "explanation": "Celebrate Tamil culture with 'Poṅgal vāḻttukkaḷ!' and keep speaking every day."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Culture Capstone",
+          "description": "Real-life practice for opinions, stories & capstone",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ரொம்ப ஜாலியா இருந்தது",
+              "transliteration": "Romba jāliyā irundadu",
+              "ttsText": "ரொம்ப ஜாலியா இருந்தது",
+              "options": [
+                "It was so much fun",
+                "You speak Tamil well",
+                "Happy Pongal!",
+                "I really love Tamil"
+              ],
+              "correctAnswer": "It was so much fun",
+              "explanation": "Great weekend recap."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "பொங்கல் வாழ்த்துக்கள்!",
+              "transliteration": "Poṅgal vāḻttukkaḷ!",
+              "ttsText": "பொங்கல் வாழ்த்துக்கள்!",
+              "options": [
+                "Happy Pongal!",
+                "I really love Tamil",
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?"
+              ],
+              "correctAnswer": "Happy Pongal!",
+              "explanation": "Festival wish."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I really love Tamil':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "தமிழ் எனக்கு ரொம்ப பிடிக்கும்",
+              "options": [
+                "தமிழ் எனக்கு ரொம்ப பிடிக்கும் (Tamiḻ eṉakku romba piḍikkum)",
+                "நீங்க தமிழ் நல்லா பேசுறீங்க (Nīṅga Tamiḻ nallā pēsuṟīṅga)",
+                "நேத்து என்ன நடந்தது தெரியுமா? (Nēttu eṉṉa naḍandadu teriyumā?)",
+                "என் கருத்துப்படி இது நல்ல ஐடியா (Eṉ karuttuppaḍi idu nalla aiḍiyā)"
+              ],
+              "correctAnswer": "தமிழ் எனக்கு ரொம்ப பிடிக்கும் (Tamiḻ eṉakku romba piḍikkum)",
+              "explanation": "Capstone finale!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ரொம்ப ஜாலியா இருந்தது",
+                  "right": "It was so much fun"
+                },
+                {
+                  "left": "நீங்க தமிழ் நல்லா பேசுறீங்க",
+                  "right": "You speak Tamil well"
+                },
+                {
+                  "left": "பொங்கல் வாழ்த்துக்கள்!",
+                  "right": "Happy Pongal!"
+                },
+                {
+                  "left": "தமிழ் எனக்கு ரொம்ப பிடிக்கும்",
+                  "right": "I really love Tamil"
+                }
+              ],
+              "correctAnswer": "{\"ரொம்ப ஜாலியா இருந்தது\": \"It was so much fun\", \"நீங்க தமிழ் நல்லா பேசுறீங்க\": \"You speak Tamil well\", \"பொங்கல் வாழ்த்துக்கள்!\": \"Happy Pongal!\", \"தமிழ் எனக்கு ரொம்ப பிடிக்கும்\": \"I really love Tamil\"}",
+              "explanation": "Great work mastering Unit 20!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

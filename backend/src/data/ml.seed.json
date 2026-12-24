@@ -1,0 +1,3705 @@
+{
+  "code": "ml",
+  "name": "Malayalam",
+  "nativeName": "മലയാളം",
+  "ttsLocale": "ml-IN",
+  "isActive": true,
+  "sortOrder": 5,
+  "units": [
+    {
+      "orderIndex": 1,
+      "title": "Unit 1: Greetings & Introductions",
+      "description": "Warm Malayalam greetings, names, and welcomes",
+      "colorHex": "#0284C7",
+      "guidebook": {
+        "tip": "'Namaskāram' is respectful everywhere. 'Sukhamaṇō?' (Are you well?) is the classic opener.",
+        "phrases": [
+          {
+            "script": "നമസ്കാരം",
+            "transliteration": "Namaskāram",
+            "meaning": "Hello / Greetings"
+          },
+          {
+            "script": "സുഖമാണോ?",
+            "transliteration": "Sukhamāṇō?",
+            "meaning": "How are you?"
+          },
+          {
+            "script": "നന്ദി",
+            "transliteration": "Nandi",
+            "meaning": "Thank you"
+          },
+          {
+            "script": "നിങ്ങളുടെ പേരെന്താണ്?",
+            "transliteration": "Niṅṅaḷuṭe pērentāṇŭ?",
+            "meaning": "What is your name?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Warm Greetings",
+          "description": "Core expressions for greetings & introductions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "നമസ്കാരം",
+              "transliteration": "Namaskāram",
+              "ttsText": "നമസ്കാരം",
+              "options": [
+                "Hello / Greetings",
+                "How are you?",
+                "I am well",
+                "What is your name?"
+              ],
+              "correctAnswer": "Hello / Greetings",
+              "explanation": "Polite at any time."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'How are you?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "സുഖമാണോ?",
+              "options": [
+                "സുഖമാണോ? (Sukhamāṇō?)",
+                "നമസ്കാരം (Namaskāram)",
+                "എനിക്ക് സുഖമാണ് (Enikkŭ sukhamāṇŭ)",
+                "എന്റെ പേര് വെങ്കട്ട് (Ente pērŭ Veṅkaṭṭŭ)"
+              ],
+              "correctAnswer": "സുഖമാണോ? (Sukhamāṇō?)",
+              "explanation": "Most loved Malayalam greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "നമസ്കാരം",
+                  "right": "Hello / Greetings"
+                },
+                {
+                  "left": "സുഖമാണോ?",
+                  "right": "How are you?"
+                },
+                {
+                  "left": "എനിക്ക് സുഖമാണ്",
+                  "right": "I am well"
+                },
+                {
+                  "left": "നിങ്ങളുടെ പേരെന്താണ്?",
+                  "right": "What is your name?"
+                }
+              ],
+              "correctAnswer": "{\"നമസ്കാരം\": \"Hello / Greetings\", \"സുഖമാണോ?\": \"How are you?\", \"എനിക്ക് സുഖമാണ്\": \"I am well\", \"നിങ്ങളുടെ പേരെന്താണ്?\": \"What is your name?\"}",
+              "explanation": "'Namaskāram' is respectful everywhere. 'Sukhamaṇō?' (Are you well?) is the classic opener."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Introducing Yourself",
+          "description": "Real-life practice for greetings & introductions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "എനിക്ക് സുഖമാണ്",
+              "transliteration": "Enikkŭ sukhamāṇŭ",
+              "ttsText": "എനിക്ക് സുഖമാണ്",
+              "options": [
+                "I am well",
+                "What is your name?",
+                "My name is Venkat",
+                "Thank you"
+              ],
+              "correctAnswer": "I am well",
+              "explanation": "Standard warm reply."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "എന്റെ പേര് വെങ്കട്ട്",
+              "transliteration": "Ente pērŭ Veṅkaṭṭŭ",
+              "ttsText": "എന്റെ പേര് വെങ്കട്ട്",
+              "options": [
+                "My name is Venkat",
+                "Thank you",
+                "Hello / Greetings",
+                "How are you?"
+              ],
+              "correctAnswer": "My name is Venkat",
+              "explanation": "Swap in your name."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Thank you':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "നന്ദി",
+              "options": [
+                "നന്ദി (Nandi)",
+                "നിങ്ങളുടെ പേരെന്താണ്? (Niṅṅaḷuṭe pērentāṇŭ?)",
+                "സുഖമാണോ? (Sukhamāṇō?)",
+                "നമസ്കാരം (Namaskāram)"
+              ],
+              "correctAnswer": "നന്ദി (Nandi)",
+              "explanation": "Polite thanks."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "എനിക്ക് സുഖമാണ്",
+                  "right": "I am well"
+                },
+                {
+                  "left": "നിങ്ങളുടെ പേരെന്താണ്?",
+                  "right": "What is your name?"
+                },
+                {
+                  "left": "എന്റെ പേര് വെങ്കട്ട്",
+                  "right": "My name is Venkat"
+                },
+                {
+                  "left": "നന്ദി",
+                  "right": "Thank you"
+                }
+              ],
+              "correctAnswer": "{\"എനിക്ക് സുഖമാണ്\": \"I am well\", \"നിങ്ങളുടെ പേരെന്താണ്?\": \"What is your name?\", \"എന്റെ പേര് വെങ്കട്ട്\": \"My name is Venkat\", \"നന്ദി\": \"Thank you\"}",
+              "explanation": "Great work mastering Unit 1!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Unit 2: Malayalam Vowels (സ്വരങ്ങൾ)",
+      "description": "Recognize core Malayalam vowels clearly",
+      "colorHex": "#7C3AED",
+      "guidebook": {
+        "tip": "Malayalam script is known for its graceful rounded curves and short/long vowel pairs.",
+        "phrases": [
+          {
+            "script": "അ ആ ഇ ഈ",
+            "transliteration": "a ā i ī",
+            "meaning": "First four vowels"
+          },
+          {
+            "script": "ഉ ഊ എ ഏ",
+            "transliteration": "u ū e ē",
+            "meaning": "Middle vowels"
+          },
+          {
+            "script": "ഐ ഒ ഓ ഔ",
+            "transliteration": "ai o ō au",
+            "meaning": "Closing vowels"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Vowels അ–ഈ",
+          "description": "Core expressions for malayalam vowels (സ്വരങ്ങൾ)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "അ",
+              "transliteration": "a",
+              "ttsText": "അ",
+              "options": [
+                "Short vowel 'a'",
+                "Long vowel 'ā'",
+                "Short vowel 'i'",
+                "Long vowel 'ī'"
+              ],
+              "correctAnswer": "Short vowel 'a'",
+              "explanation": "Starts അമ്മ (mother)."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Long vowel 'ā''?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ആ",
+              "options": [
+                "ആ (ā)",
+                "അ (a)",
+                "ഇ (i)",
+                "ഉ (u)"
+              ],
+              "correctAnswer": "ആ (ā)",
+              "explanation": "Hold twice as long."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അ",
+                  "right": "Short vowel 'a'"
+                },
+                {
+                  "left": "ആ",
+                  "right": "Long vowel 'ā'"
+                },
+                {
+                  "left": "ഇ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ഈ",
+                  "right": "Long vowel 'ī'"
+                }
+              ],
+              "correctAnswer": "{\"അ\": \"Short vowel 'a'\", \"ആ\": \"Long vowel 'ā'\", \"ഇ\": \"Short vowel 'i'\", \"ഈ\": \"Long vowel 'ī'\"}",
+              "explanation": "Malayalam script is known for its graceful rounded curves and short/long vowel pairs."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Vowels ഉ–ഓ",
+          "description": "Real-life practice for malayalam vowels (സ്വരങ്ങൾ)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ഇ",
+              "transliteration": "i",
+              "ttsText": "ഇ",
+              "options": [
+                "Short vowel 'i'",
+                "Long vowel 'ī'",
+                "Short vowel 'u'",
+                "Long vowel 'ō'"
+              ],
+              "correctAnswer": "Short vowel 'i'",
+              "explanation": "As in 'sit'."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഉ",
+              "transliteration": "u",
+              "ttsText": "ഉ",
+              "options": [
+                "Short vowel 'u'",
+                "Long vowel 'ō'",
+                "Short vowel 'a'",
+                "Long vowel 'ā'"
+              ],
+              "correctAnswer": "Short vowel 'u'",
+              "explanation": "As in 'put'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Long vowel 'ō'':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഓ",
+              "options": [
+                "ഓ (ō)",
+                "ഈ (ī)",
+                "ആ (ā)",
+                "അ (a)"
+              ],
+              "correctAnswer": "ഓ (ō)",
+              "explanation": "As in 'go'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഇ",
+                  "right": "Short vowel 'i'"
+                },
+                {
+                  "left": "ഈ",
+                  "right": "Long vowel 'ī'"
+                },
+                {
+                  "left": "ഉ",
+                  "right": "Short vowel 'u'"
+                },
+                {
+                  "left": "ഓ",
+                  "right": "Long vowel 'ō'"
+                }
+              ],
+              "correctAnswer": "{\"ഇ\": \"Short vowel 'i'\", \"ഈ\": \"Long vowel 'ī'\", \"ഉ\": \"Short vowel 'u'\", \"ഓ\": \"Long vowel 'ō'\"}",
+              "explanation": "Great work mastering Unit 2!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Unit 3: Core Words & Script",
+      "description": "Read your first everyday Malayalam words",
+      "colorHex": "#059669",
+      "guidebook": {
+        "tip": "Spot these words on Kochi metro signs and Kerala boards.",
+        "phrases": [
+          {
+            "script": "അമ്മ",
+            "transliteration": "Amma",
+            "meaning": "Mother"
+          },
+          {
+            "script": "വീട്",
+            "transliteration": "Vīṭŭ",
+            "meaning": "House"
+          },
+          {
+            "script": "വെള്ളം",
+            "transliteration": "Veḷḷaṁ",
+            "meaning": "Water"
+          },
+          {
+            "script": "നല്ല",
+            "transliteration": "Nalla",
+            "meaning": "Good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "First Nouns",
+          "description": "Core expressions for core words & script",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "അമ്മ",
+              "transliteration": "Amma",
+              "ttsText": "അമ്മ",
+              "options": [
+                "Mother",
+                "Father",
+                "House / Home",
+                "Water"
+              ],
+              "correctAnswer": "Mother",
+              "explanation": "Universal word for Mom."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Father'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "അച്ഛൻ",
+              "options": [
+                "അച്ഛൻ (Achchan)",
+                "അമ്മ (Amma)",
+                "വീട് (Vīṭŭ)",
+                "മരം (Maraṁ)"
+              ],
+              "correctAnswer": "അച്ഛൻ (Achchan)",
+              "explanation": "Warm word for Dad."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അമ്മ",
+                  "right": "Mother"
+                },
+                {
+                  "left": "അച്ഛൻ",
+                  "right": "Father"
+                },
+                {
+                  "left": "വീട്",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "വെള്ളം",
+                  "right": "Water"
+                }
+              ],
+              "correctAnswer": "{\"അമ്മ\": \"Mother\", \"അച്ഛൻ\": \"Father\", \"വീട്\": \"House / Home\", \"വെള്ളം\": \"Water\"}",
+              "explanation": "Spot these words on Kochi metro signs and Kerala boards."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Daily Words",
+          "description": "Real-life practice for core words & script",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "വീട്",
+              "transliteration": "Vīṭŭ",
+              "ttsText": "വീട്",
+              "options": [
+                "House / Home",
+                "Water",
+                "Tree",
+                "Good / Nice"
+              ],
+              "correctAnswer": "House / Home",
+              "explanation": "Seen everywhere."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "മരം",
+              "transliteration": "Maraṁ",
+              "ttsText": "മരം",
+              "options": [
+                "Tree",
+                "Good / Nice",
+                "Mother",
+                "Father"
+              ],
+              "correctAnswer": "Tree",
+              "explanation": "Classic word."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Good / Nice':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "നല്ല",
+              "options": [
+                "നല്ല (Nalla)",
+                "വെള്ളം (Veḷḷaṁ)",
+                "അച്ഛൻ (Achchan)",
+                "അമ്മ (Amma)"
+              ],
+              "correctAnswer": "നല്ല (Nalla)",
+              "explanation": "e.g., 'nalla divasaṁ' = good day."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "വീട്",
+                  "right": "House / Home"
+                },
+                {
+                  "left": "വെള്ളം",
+                  "right": "Water"
+                },
+                {
+                  "left": "മരം",
+                  "right": "Tree"
+                },
+                {
+                  "left": "നല്ല",
+                  "right": "Good / Nice"
+                }
+              ],
+              "correctAnswer": "{\"വീട്\": \"House / Home\", \"വെള്ളം\": \"Water\", \"മരം\": \"Tree\", \"നല്ല\": \"Good / Nice\"}",
+              "explanation": "Great work mastering Unit 3!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Unit 4: Numbers, Time & Money",
+      "description": "Count key numbers, rupees, and days",
+      "colorHex": "#D97706",
+      "guidebook": {
+        "tip": "Ask 'ethra?' (how much?) at tea shops, markets, and autos.",
+        "phrases": [
+          {
+            "script": "ഒന്ന്",
+            "transliteration": "Onnŭ",
+            "meaning": "One"
+          },
+          {
+            "script": "രണ്ട്",
+            "transliteration": "Raṇṭŭ",
+            "meaning": "Two"
+          },
+          {
+            "script": "അഞ്ച്",
+            "transliteration": "Añchŭ",
+            "meaning": "Five"
+          },
+          {
+            "script": "എത്രയാണ്?",
+            "transliteration": "Ethrayāṇŭ?",
+            "meaning": "How much is it?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Counting",
+          "description": "Core expressions for numbers, time & money",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഒന്ന്",
+              "transliteration": "Onnŭ",
+              "ttsText": "ഒന്ന്",
+              "options": [
+                "One",
+                "Two",
+                "Five",
+                "Ten"
+              ],
+              "correctAnswer": "One",
+              "explanation": "e.g., 'oru chāya' = one tea."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Two'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "രണ്ട്",
+              "options": [
+                "രണ്ട് (Raṇṭŭ)",
+                "ഒന്ന് (Onnŭ)",
+                "അഞ്ച് (Añchŭ)",
+                "ഇന്ന് (Innŭ)"
+              ],
+              "correctAnswer": "രണ്ട് (Raṇṭŭ)",
+              "explanation": "e.g., 'raṇṭŭ appam' = two appams."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഒന്ന്",
+                  "right": "One"
+                },
+                {
+                  "left": "രണ്ട്",
+                  "right": "Two"
+                },
+                {
+                  "left": "അഞ്ച്",
+                  "right": "Five"
+                },
+                {
+                  "left": "പത്ത്",
+                  "right": "Ten"
+                }
+              ],
+              "correctAnswer": "{\"ഒന്ന്\": \"One\", \"രണ്ട്\": \"Two\", \"അഞ്ച്\": \"Five\", \"പത്ത്\": \"Ten\"}",
+              "explanation": "Ask 'ethra?' (how much?) at tea shops, markets, and autos."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Days & Rupees",
+          "description": "Real-life practice for numbers, time & money",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "അഞ്ച്",
+              "transliteration": "Añchŭ",
+              "ttsText": "അഞ്ച്",
+              "options": [
+                "Five",
+                "Ten",
+                "Today",
+                "Tomorrow"
+              ],
+              "correctAnswer": "Five",
+              "explanation": "Also ₹5."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഇന്ന്",
+              "transliteration": "Innŭ",
+              "ttsText": "ഇന്ന്",
+              "options": [
+                "Today",
+                "Tomorrow",
+                "One",
+                "Two"
+              ],
+              "correctAnswer": "Today",
+              "explanation": "Everyday time word."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "നാളെ",
+              "options": [
+                "നാളെ (Nāḷe)",
+                "പത്ത് (Pattŭ)",
+                "രണ്ട് (Raṇṭŭ)",
+                "ഒന്ന് (Onnŭ)"
+              ],
+              "correctAnswer": "നാളെ (Nāḷe)",
+              "explanation": "Easy to remember."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അഞ്ച്",
+                  "right": "Five"
+                },
+                {
+                  "left": "പത്ത്",
+                  "right": "Ten"
+                },
+                {
+                  "left": "ഇന്ന്",
+                  "right": "Today"
+                },
+                {
+                  "left": "നാളെ",
+                  "right": "Tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"അഞ്ച്\": \"Five\", \"പത്ത്\": \"Ten\", \"ഇന്ന്\": \"Today\", \"നാളെ\": \"Tomorrow\"}",
+              "explanation": "Great work mastering Unit 4!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Unit 5: Family, People & Respect",
+      "description": "Use chettan, chechi, and polite pronouns",
+      "colorHex": "#E11D48",
+      "guidebook": {
+        "tip": "In Kerala, calling someone 'chēṭṭā' (brother) or 'chēchī' (sister) is wonderfully warm.",
+        "phrases": [
+          {
+            "script": "ചേട്ടൻ",
+            "transliteration": "Chēṭṭan",
+            "meaning": "Elder brother"
+          },
+          {
+            "script": "ചേച്ചി",
+            "transliteration": "Chēchchi",
+            "meaning": "Elder sister"
+          },
+          {
+            "script": "സുഹൃത്ത്",
+            "transliteration": "Suhr̥ttŭ",
+            "meaning": "Friend"
+          },
+          {
+            "script": "നിങ്ങൾ",
+            "transliteration": "Niṅṅaḷ",
+            "meaning": "You (respectful)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Family Words",
+          "description": "Core expressions for family, people & respect",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ചേട്ടൻ",
+              "transliteration": "Chēṭṭan",
+              "ttsText": "ചേട്ടൻ",
+              "options": [
+                "Elder brother",
+                "Elder sister",
+                "Younger brother",
+                "Family"
+              ],
+              "correctAnswer": "Elder brother",
+              "explanation": "Polite address for men."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Elder sister'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ചേച്ചി",
+              "options": [
+                "ചേച്ചി (Chēchchi)",
+                "ചേട്ടൻ (Chēṭṭan)",
+                "അനിയൻ (Aniyan)",
+                "സുഹൃത്ത് (Suhr̥ttŭ)"
+              ],
+              "correctAnswer": "ചേച്ചി (Chēchchi)",
+              "explanation": "Polite address for women."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ചേട്ടൻ",
+                  "right": "Elder brother"
+                },
+                {
+                  "left": "ചേച്ചി",
+                  "right": "Elder sister"
+                },
+                {
+                  "left": "അനിയൻ",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "കുടുംബം",
+                  "right": "Family"
+                }
+              ],
+              "correctAnswer": "{\"ചേട്ടൻ\": \"Elder brother\", \"ചേച്ചി\": \"Elder sister\", \"അനിയൻ\": \"Younger brother\", \"കുടുംബം\": \"Family\"}",
+              "explanation": "In Kerala, calling someone 'chēṭṭā' (brother) or 'chēchī' (sister) is wonderfully warm."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Polite Address",
+          "description": "Real-life practice for family, people & respect",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "അനിയൻ",
+              "transliteration": "Aniyan",
+              "ttsText": "അനിയൻ",
+              "options": [
+                "Younger brother",
+                "Family",
+                "Friend",
+                "Help"
+              ],
+              "correctAnswer": "Younger brother",
+              "explanation": "Friendly term."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "സുഹൃത്ത്",
+              "transliteration": "Suhr̥ttŭ",
+              "ttsText": "സുഹൃത്ത്",
+              "options": [
+                "Friend",
+                "Help",
+                "Elder brother",
+                "Elder sister"
+              ],
+              "correctAnswer": "Friend",
+              "explanation": "Spoken: 'freṇḍŭ'."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Help':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "സഹായം",
+              "options": [
+                "സഹായം (Sahāyaṁ)",
+                "കുടുംബം (Kuṭumbaṁ)",
+                "ചേച്ചി (Chēchchi)",
+                "ചേട്ടൻ (Chēṭṭan)"
+              ],
+              "correctAnswer": "സഹായം (Sahāyaṁ)",
+              "explanation": "e.g., 'sahāyaṁ vēṇaṁ'."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അനിയൻ",
+                  "right": "Younger brother"
+                },
+                {
+                  "left": "കുടുംബം",
+                  "right": "Family"
+                },
+                {
+                  "left": "സുഹൃത്ത്",
+                  "right": "Friend"
+                },
+                {
+                  "left": "സഹായം",
+                  "right": "Help"
+                }
+              ],
+              "correctAnswer": "{\"അനിയൻ\": \"Younger brother\", \"കുടുംബം\": \"Family\", \"സുഹൃത്ത്\": \"Friend\", \"സഹായം\": \"Help\"}",
+              "explanation": "Great work mastering Unit 5!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Unit 6: Food, Chai & Kerala Meals",
+      "description": "Order appam, dosa, sulaimani, and meals",
+      "colorHex": "#EA580C",
+      "guidebook": {
+        "tip": "Say 'erivŭ kuṟavŭ' (less spicy) or 'madhuraṁ kuṟavŭ' (less sweet)!",
+        "phrases": [
+          {
+            "script": "ചായ",
+            "transliteration": "Chāya",
+            "meaning": "Tea"
+          },
+          {
+            "script": "ചോറ്",
+            "transliteration": "Chōṟŭ",
+            "meaning": "Rice / Meal"
+          },
+          {
+            "script": "എരിവ് കുറവ്",
+            "transliteration": "Erivŭ kuṟavŭ",
+            "meaning": "Less spicy"
+          },
+          {
+            "script": "വളരെ നന്നായി",
+            "transliteration": "Vaḷare nannāyi",
+            "meaning": "Very good"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Ordering Food",
+          "description": "Core expressions for food, chai & kerala meals",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഒരു ചായ തരൂ",
+              "transliteration": "Oru chāya tarū",
+              "ttsText": "ഒരു ചായ തരൂ",
+              "options": [
+                "Please give one tea",
+                "Did you eat?",
+                "Less spice is enough",
+                "It is very tasty"
+              ],
+              "correctAnswer": "Please give one tea",
+              "explanation": "'Tarū' = please give."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Did you eat?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഭക്ഷണം കഴിച്ചോ?",
+              "options": [
+                "ഭക്ഷണം കഴിച്ചോ? (Bhakṣaṇaṁ kaḻichchō?)",
+                "ഒരു ചായ തരൂ (Oru chāya tarū)",
+                "എരിവ് കുറച്ചു മതി (Erivŭ kuṟachchŭ mati)",
+                "ബില്ല് തരൂ (Billŭ tarū)"
+              ],
+              "correctAnswer": "ഭക്ഷണം കഴിച്ചോ? (Bhakṣaṇaṁ kaḻichchō?)",
+              "explanation": "Warm Kerala greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഒരു ചായ തരൂ",
+                  "right": "Please give one tea"
+                },
+                {
+                  "left": "ഭക്ഷണം കഴിച്ചോ?",
+                  "right": "Did you eat?"
+                },
+                {
+                  "left": "എരിവ് കുറച്ചു മതി",
+                  "right": "Less spice is enough"
+                },
+                {
+                  "left": "വളരെ രുചിയുണ്ട്",
+                  "right": "It is very tasty"
+                }
+              ],
+              "correctAnswer": "{\"ഒരു ചായ തരൂ\": \"Please give one tea\", \"ഭക്ഷണം കഴിച്ചോ?\": \"Did you eat?\", \"എരിവ് കുറച്ചു മതി\": \"Less spice is enough\", \"വളരെ രുചിയുണ്ട്\": \"It is very tasty\"}",
+              "explanation": "Say 'erivŭ kuṟavŭ' (less spicy) or 'madhuraṁ kuṟavŭ' (less sweet)!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Compliments",
+          "description": "Real-life practice for food, chai & kerala meals",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "എരിവ് കുറച്ചു മതി",
+              "transliteration": "Erivŭ kuṟachchŭ mati",
+              "ttsText": "എരിവ് കുറച്ചു മതി",
+              "options": [
+                "Less spice is enough",
+                "It is very tasty",
+                "Please give the bill",
+                "Please give drinking water"
+              ],
+              "correctAnswer": "Less spice is enough",
+              "explanation": "Handy while ordering."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ബില്ല് തരൂ",
+              "transliteration": "Billŭ tarū",
+              "ttsText": "ബില്ല് തരൂ",
+              "options": [
+                "Please give the bill",
+                "Please give drinking water",
+                "Please give one tea",
+                "Did you eat?"
+              ],
+              "correctAnswer": "Please give the bill",
+              "explanation": "Short & polite."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please give drinking water':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "കുടിക്കാൻ വെള്ളം തരൂ",
+              "options": [
+                "കുടിക്കാൻ വെള്ളം തരൂ (Kuṭikkān veḷḷaṁ tarū)",
+                "വളരെ രുചിയുണ്ട് (Vaḷare ruchiyuṇṭŭ)",
+                "ഭക്ഷണം കഴിച്ചോ? (Bhakṣaṇaṁ kaḻichchō?)",
+                "ഒരു ചായ തരൂ (Oru chāya tarū)"
+              ],
+              "correctAnswer": "കുടിക്കാൻ വെള്ളം തരൂ (Kuṭikkān veḷḷaṁ tarū)",
+              "explanation": "Useful anywhere."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "എരിവ് കുറച്ചു മതി",
+                  "right": "Less spice is enough"
+                },
+                {
+                  "left": "വളരെ രുചിയുണ്ട്",
+                  "right": "It is very tasty"
+                },
+                {
+                  "left": "ബില്ല് തരൂ",
+                  "right": "Please give the bill"
+                },
+                {
+                  "left": "കുടിക്കാൻ വെള്ളം തരൂ",
+                  "right": "Please give drinking water"
+                }
+              ],
+              "correctAnswer": "{\"എരിവ് കുറച്ചു മതി\": \"Less spice is enough\", \"വളരെ രുചിയുണ്ട്\": \"It is very tasty\", \"ബില്ല് തരൂ\": \"Please give the bill\", \"കുടിക്കാൻ വെള്ളം തരൂ\": \"Please give drinking water\"}",
+              "explanation": "Great work mastering Unit 6!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Unit 7: Getting Around & Autos",
+      "description": "Give directions smoothly in Kerala",
+      "colorHex": "#0D9488",
+      "guidebook": {
+        "tip": "Directions: nēre (straight), iṭattōṭṭŭ (left), valattōṭṭŭ (right), ivite nirttū (stop here).",
+        "phrases": [
+          {
+            "script": "നേരെ പോകൂ",
+            "transliteration": "Nēre pōkū",
+            "meaning": "Go straight"
+          },
+          {
+            "script": "ഇടത്തോട്ട്",
+            "transliteration": "Iṭattōṭṭŭ",
+            "meaning": "To the left"
+          },
+          {
+            "script": "വലത്തോട്ട്",
+            "transliteration": "Valattōṭṭŭ",
+            "meaning": "To the right"
+          },
+          {
+            "script": "ഇവിടെ നിർത്തൂ",
+            "transliteration": "Iviṭe nirttū",
+            "meaning": "Stop here"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Directions",
+          "description": "Core expressions for getting around & autos",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "നേരെ പോകൂ",
+              "transliteration": "Nēre pōkū",
+              "ttsText": "നേരെ പോകൂ",
+              "options": [
+                "Go straight",
+                "Turn left",
+                "Turn right",
+                "Stop here please"
+              ],
+              "correctAnswer": "Go straight",
+              "explanation": "'Nēre' = straight."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Turn left'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇടത്തോട്ട് തിരിയൂ",
+              "options": [
+                "ഇടത്തോട്ട് തിരിയൂ (Iṭattōṭṭŭ tiriyū)",
+                "നേരെ പോകൂ (Nēre pōkū)",
+                "വലത്തോട്ട് തിരിയൂ (Valattōṭṭŭ tiriyū)",
+                "എത്ര ദൂരമുണ്ട്? (Ethra dūramuṇṭŭ?)"
+              ],
+              "correctAnswer": "ഇടത്തോട്ട് തിരിയൂ (Iṭattōṭṭŭ tiriyū)",
+              "explanation": "'Tiriyū' = turn."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "നേരെ പോകൂ",
+                  "right": "Go straight"
+                },
+                {
+                  "left": "ഇടത്തോട്ട് തിരിയൂ",
+                  "right": "Turn left"
+                },
+                {
+                  "left": "വലത്തോട്ട് തിരിയൂ",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "ഇവിടെ നിർത്തൂ",
+                  "right": "Stop here please"
+                }
+              ],
+              "correctAnswer": "{\"നേരെ പോകൂ\": \"Go straight\", \"ഇടത്തോട്ട് തിരിയൂ\": \"Turn left\", \"വലത്തോട്ട് തിരിയൂ\": \"Turn right\", \"ഇവിടെ നിർത്തൂ\": \"Stop here please\"}",
+              "explanation": "Directions: nēre (straight), iṭattōṭṭŭ (left), valattōṭṭŭ (right), ivite nirttū (stop here)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Auto & Cab",
+          "description": "Real-life practice for getting around & autos",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "വലത്തോട്ട് തിരിയൂ",
+              "transliteration": "Valattōṭṭŭ tiriyū",
+              "ttsText": "വലത്തോട്ട് തിരിയൂ",
+              "options": [
+                "Turn right",
+                "Stop here please",
+                "How far is it?",
+                "Please go fast"
+              ],
+              "correctAnswer": "Turn right",
+              "explanation": "'Valattōṭṭŭ' = right."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "എത്ര ദൂരമുണ്ട്?",
+              "transliteration": "Ethra dūramuṇṭŭ?",
+              "ttsText": "എത്ര ദൂരമുണ്ട്?",
+              "options": [
+                "How far is it?",
+                "Please go fast",
+                "Go straight",
+                "Turn left"
+              ],
+              "correctAnswer": "How far is it?",
+              "explanation": "'Dūraṁ' = distance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please go fast':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "വേഗം പോകൂ",
+              "options": [
+                "വേഗം പോകൂ (Vēgaṁ pōkū)",
+                "ഇവിടെ നിർത്തൂ (Iviṭe nirttū)",
+                "ഇടത്തോട്ട് തിരിയൂ (Iṭattōṭṭŭ tiriyū)",
+                "നേരെ പോകൂ (Nēre pōkū)"
+              ],
+              "correctAnswer": "വേഗം പോകൂ (Vēgaṁ pōkū)",
+              "explanation": "'Vēgaṁ' = quickly."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "വലത്തോട്ട് തിരിയൂ",
+                  "right": "Turn right"
+                },
+                {
+                  "left": "ഇവിടെ നിർത്തൂ",
+                  "right": "Stop here please"
+                },
+                {
+                  "left": "എത്ര ദൂരമുണ്ട്?",
+                  "right": "How far is it?"
+                },
+                {
+                  "left": "വേഗം പോകൂ",
+                  "right": "Please go fast"
+                }
+              ],
+              "correctAnswer": "{\"വലത്തോട്ട് തിരിയൂ\": \"Turn right\", \"ഇവിടെ നിർത്തൂ\": \"Stop here please\", \"എത്ര ദൂരമുണ്ട്?\": \"How far is it?\", \"വേഗം പോകൂ\": \"Please go fast\"}",
+              "explanation": "Great work mastering Unit 7!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Unit 8: Everyday Action Verbs",
+      "description": "Polite requests and present actions",
+      "colorHex": "#2563EB",
+      "guidebook": {
+        "tip": "Add '-ū' to verb stems for soft, polite Malayalam requests.",
+        "phrases": [
+          {
+            "script": "വരൂ",
+            "transliteration": "Varū",
+            "meaning": "Please come"
+          },
+          {
+            "script": "ഇരിക്കൂ",
+            "transliteration": "Irikkū",
+            "meaning": "Please sit"
+          },
+          {
+            "script": "പറയൂ",
+            "transliteration": "Paṟayū",
+            "meaning": "Please tell me"
+          },
+          {
+            "script": "കേൾക്കൂ",
+            "transliteration": "Kēḷkkū",
+            "meaning": "Please listen"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Polite Verbs",
+          "description": "Core expressions for everyday action verbs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "അകത്തേക്ക് വരൂ",
+              "transliteration": "Akattēkkŭ varū",
+              "ttsText": "അകത്തേക്ക് വരൂ",
+              "options": [
+                "Please come inside",
+                "Please sit here",
+                "I am studying",
+                "I am going"
+              ],
+              "correctAnswer": "Please come inside",
+              "explanation": "'Akaṁ' = inside."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please sit here'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇവിടെ ഇരിക്കൂ",
+              "options": [
+                "ഇവിടെ ഇരിക്കൂ (Iviṭe irikkū)",
+                "അകത്തേക്ക് വരൂ (Akattēkkŭ varū)",
+                "ഞാൻ പഠിക്കുകയാണ് (Ñān paṭhikkukayāṇŭ)",
+                "ഞാൻ വരുന്നു (Ñān varunnu)"
+              ],
+              "correctAnswer": "ഇവിടെ ഇരിക്കൂ (Iviṭe irikkū)",
+              "explanation": "Welcoming phrase."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അകത്തേക്ക് വരൂ",
+                  "right": "Please come inside"
+                },
+                {
+                  "left": "ഇവിടെ ഇരിക്കൂ",
+                  "right": "Please sit here"
+                },
+                {
+                  "left": "ഞാൻ പഠിക്കുകയാണ്",
+                  "right": "I am studying"
+                },
+                {
+                  "left": "ഞാൻ പോവുകയാണ്",
+                  "right": "I am going"
+                }
+              ],
+              "correctAnswer": "{\"അകത്തേക്ക് വരൂ\": \"Please come inside\", \"ഇവിടെ ഇരിക്കൂ\": \"Please sit here\", \"ഞാൻ പഠിക്കുകയാണ്\": \"I am studying\", \"ഞാൻ പോവുകയാണ്\": \"I am going\"}",
+              "explanation": "Add '-ū' to verb stems for soft, polite Malayalam requests."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Present Tense",
+          "description": "Real-life practice for everyday action verbs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ഞാൻ പഠിക്കുകയാണ്",
+              "transliteration": "Ñān paṭhikkukayāṇŭ",
+              "ttsText": "ഞാൻ പഠിക്കുകയാണ്",
+              "options": [
+                "I am studying",
+                "I am going",
+                "I am coming",
+                "Please wait a bit"
+              ],
+              "correctAnswer": "I am studying",
+              "explanation": "Present continuous."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഞാൻ വരുന്നു",
+              "transliteration": "Ñān varunnu",
+              "ttsText": "ഞാൻ വരുന്നു",
+              "options": [
+                "I am coming",
+                "Please wait a bit",
+                "Please come inside",
+                "Please sit here"
+              ],
+              "correctAnswer": "I am coming",
+              "explanation": "Quick reply."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Please wait a bit':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "കുറച്ചു കാത്തിരിക്കൂ",
+              "options": [
+                "കുറച്ചു കാത്തിരിക്കൂ (Kuṟachchŭ kāttirikkū)",
+                "ഞാൻ പോവുകയാണ് (Ñān pōvukayāṇŭ)",
+                "ഇവിടെ ഇരിക്കൂ (Iviṭe irikkū)",
+                "അകത്തേക്ക് വരൂ (Akattēkkŭ varū)"
+              ],
+              "correctAnswer": "കുറച്ചു കാത്തിരിക്കൂ (Kuṟachchŭ kāttirikkū)",
+              "explanation": "'Kuṟachchŭ' = a little."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ പഠിക്കുകയാണ്",
+                  "right": "I am studying"
+                },
+                {
+                  "left": "ഞാൻ പോവുകയാണ്",
+                  "right": "I am going"
+                },
+                {
+                  "left": "ഞാൻ വരുന്നു",
+                  "right": "I am coming"
+                },
+                {
+                  "left": "കുറച്ചു കാത്തിരിക്കൂ",
+                  "right": "Please wait a bit"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ പഠിക്കുകയാണ്\": \"I am studying\", \"ഞാൻ പോവുകയാണ്\": \"I am going\", \"ഞാൻ വരുന്നു\": \"I am coming\", \"കുറച്ചു കാത്തിരിക്കൂ\": \"Please wait a bit\"}",
+              "explanation": "Great work mastering Unit 8!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Unit 9: Past, Future & Negatives",
+      "description": "Talk about yesterday, tomorrow, and negatives",
+      "colorHex": "#9333EA",
+      "guidebook": {
+        "tip": "'Aṟiyilla' (don't know) and 'manassilāyilla' (didn't understand) are essential.",
+        "phrases": [
+          {
+            "script": "ഇന്നലെ",
+            "transliteration": "Innale",
+            "meaning": "Yesterday"
+          },
+          {
+            "script": "വന്നു",
+            "transliteration": "Vannu",
+            "meaning": "Came"
+          },
+          {
+            "script": "അറിയില്ല",
+            "transliteration": "Aṟiyilla",
+            "meaning": "Don't know"
+          },
+          {
+            "script": "മനസ്സിലായില്ല",
+            "transliteration": "Manassilāyilla",
+            "meaning": "Didn't understand"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Past & Future",
+          "description": "Core expressions for past, future & negatives",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഞാൻ ഇന്നലെ വന്നു",
+              "transliteration": "Ñān innale vannu",
+              "ttsText": "ഞാൻ ഇന്നലെ വന്നു",
+              "options": [
+                "I came yesterday",
+                "I will come tomorrow",
+                "I haven't eaten yet",
+                "I don't know"
+              ],
+              "correctAnswer": "I came yesterday",
+              "explanation": "Malayalam verbs don't change for gender!"
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I will come tomorrow'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഞാൻ നാളെ വരാം",
+              "options": [
+                "ഞാൻ നാളെ വരാം (Ñān nāḷe varāṁ)",
+                "ഞാൻ ഇന്നലെ വന്നു (Ñān innale vannu)",
+                "ഞാൻ കഴിച്ചിട്ടില്ല (Ñān kaḻichchiṭṭilla)",
+                "എനിക്ക് മനസ്സിലായില്ല (Enikkŭ manassilāyilla)"
+              ],
+              "correctAnswer": "ഞാൻ നാളെ വരാം (Ñān nāḷe varāṁ)",
+              "explanation": "'-āṁ' = I will / let's."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ ഇന്നലെ വന്നു",
+                  "right": "I came yesterday"
+                },
+                {
+                  "left": "ഞാൻ നാളെ വരാം",
+                  "right": "I will come tomorrow"
+                },
+                {
+                  "left": "ഞാൻ കഴിച്ചിട്ടില്ല",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "എനിക്ക് അറിയില്ല",
+                  "right": "I don't know"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ ഇന്നലെ വന്നു\": \"I came yesterday\", \"ഞാൻ നാളെ വരാം\": \"I will come tomorrow\", \"ഞാൻ കഴിച്ചിട്ടില്ല\": \"I haven't eaten yet\", \"എനിക്ക് അറിയില്ല\": \"I don't know\"}",
+              "explanation": "'Aṟiyilla' (don't know) and 'manassilāyilla' (didn't understand) are essential."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Negatives",
+          "description": "Real-life practice for past, future & negatives",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ഞാൻ കഴിച്ചിട്ടില്ല",
+              "transliteration": "Ñān kaḻichchiṭṭilla",
+              "ttsText": "ഞാൻ കഴിച്ചിട്ടില്ല",
+              "options": [
+                "I haven't eaten yet",
+                "I don't know",
+                "I didn't understand",
+                "It's okay / No problem"
+              ],
+              "correctAnswer": "I haven't eaten yet",
+              "explanation": "Super useful."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "എനിക്ക് മനസ്സിലായില്ല",
+              "transliteration": "Enikkŭ manassilāyilla",
+              "ttsText": "എനിക്ക് മനസ്സിലായില്ല",
+              "options": [
+                "I didn't understand",
+                "It's okay / No problem",
+                "I came yesterday",
+                "I will come tomorrow"
+              ],
+              "correctAnswer": "I didn't understand",
+              "explanation": "Friendly & clear."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'It's okay / No problem':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "സാരമില്ല",
+              "options": [
+                "സാരമില്ല (Sāramilla)",
+                "എനിക്ക് അറിയില്ല (Enikkŭ aṟiyilla)",
+                "ഞാൻ നാളെ വരാം (Ñān nāḷe varāṁ)",
+                "ഞാൻ ഇന്നലെ വന്നു (Ñān innale vannu)"
+              ],
+              "correctAnswer": "സാരമില്ല (Sāramilla)",
+              "explanation": "Warm reassurance."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ കഴിച്ചിട്ടില്ല",
+                  "right": "I haven't eaten yet"
+                },
+                {
+                  "left": "എനിക്ക് അറിയില്ല",
+                  "right": "I don't know"
+                },
+                {
+                  "left": "എനിക്ക് മനസ്സിലായില്ല",
+                  "right": "I didn't understand"
+                },
+                {
+                  "left": "സാരമില്ല",
+                  "right": "It's okay / No problem"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ കഴിച്ചിട്ടില്ല\": \"I haven't eaten yet\", \"എനിക്ക് അറിയില്ല\": \"I don't know\", \"എനിക്ക് മനസ്സിലായില്ല\": \"I didn't understand\", \"സാരമില്ല\": \"It's okay / No problem\"}",
+              "explanation": "Great work mastering Unit 9!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Unit 10: Shopping & Bargaining",
+      "description": "Ask prices and negotiate politely",
+      "colorHex": "#16A34A",
+      "guidebook": {
+        "tip": "Say 'kuṟachchŭ kuṟakkū' (please reduce a little) with a smile!",
+        "phrases": [
+          {
+            "script": "വില എത്ര?",
+            "transliteration": "Vila ethra?",
+            "meaning": "What is the price?"
+          },
+          {
+            "script": "കുറയ്ക്കൂ",
+            "transliteration": "Kuṟaykkū",
+            "meaning": "Please reduce it"
+          },
+          {
+            "script": "വില കൂടുതലാണ്",
+            "transliteration": "Vila kūṭutalāṇŭ",
+            "meaning": "Price is too high"
+          },
+          {
+            "script": "ചില്ലറയില്ല",
+            "transliteration": "Chillaṟayilla",
+            "meaning": "No change"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Prices",
+          "description": "Core expressions for shopping & bargaining",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഇതിന്റെ വില എത്ര?",
+              "transliteration": "Itinte vila ethra?",
+              "ttsText": "ഇതിന്റെ വില എത്ര?",
+              "options": [
+                "What is the price of this?",
+                "Please reduce a bit",
+                "Is there another color?",
+                "This is expensive"
+              ],
+              "correctAnswer": "What is the price of this?",
+              "explanation": "'Vila' = price."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Please reduce a bit'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "കുറച്ചു കുറയ്ക്കൂ",
+              "options": [
+                "കുറച്ചു കുറയ്ക്കൂ (Kuṟachchŭ kuṟaykkū)",
+                "ഇതിന്റെ വില എത്ര? (Itinte vila ethra?)",
+                "വേറെ കളർ ഉണ്ടോ? (Vēṟe kaḷar uṇṭō?)",
+                "യുപിഐ ഉണ്ടോ? (Yūpi-ai uṇṭō?)"
+              ],
+              "correctAnswer": "കുറച്ചു കുറയ്ക്കൂ (Kuṟachchŭ kuṟaykkū)",
+              "explanation": "Market staple."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഇതിന്റെ വില എത്ര?",
+                  "right": "What is the price of this?"
+                },
+                {
+                  "left": "കുറച്ചു കുറയ്ക്കൂ",
+                  "right": "Please reduce a bit"
+                },
+                {
+                  "left": "വേറെ കളർ ഉണ്ടോ?",
+                  "right": "Is there another color?"
+                },
+                {
+                  "left": "ഇതിന് വില കൂടുതലാണ്",
+                  "right": "This is expensive"
+                }
+              ],
+              "correctAnswer": "{\"ഇതിന്റെ വില എത്ര?\": \"What is the price of this?\", \"കുറച്ചു കുറയ്ക്കൂ\": \"Please reduce a bit\", \"വേറെ കളർ ഉണ്ടോ?\": \"Is there another color?\", \"ഇതിന് വില കൂടുതലാണ്\": \"This is expensive\"}",
+              "explanation": "Say 'kuṟachchŭ kuṟakkū' (please reduce a little) with a smile!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Bargaining",
+          "description": "Real-life practice for shopping & bargaining",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "വേറെ കളർ ഉണ്ടോ?",
+              "transliteration": "Vēṟe kaḷar uṇṭō?",
+              "ttsText": "വേറെ കളർ ഉണ്ടോ?",
+              "options": [
+                "Is there another color?",
+                "This is expensive",
+                "Do you have UPI?",
+                "I don't have change"
+              ],
+              "correctAnswer": "Is there another color?",
+              "explanation": "Handy for clothes."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "യുപിഐ ഉണ്ടോ?",
+              "transliteration": "Yūpi-ai uṇṭō?",
+              "ttsText": "യുപിഐ ഉണ്ടോ?",
+              "options": [
+                "Do you have UPI?",
+                "I don't have change",
+                "What is the price of this?",
+                "Please reduce a bit"
+              ],
+              "correctAnswer": "Do you have UPI?",
+              "explanation": "Used everywhere."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I don't have change':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "എന്റെ കയ്യിൽ ചില്ലറയില്ല",
+              "options": [
+                "എന്റെ കയ്യിൽ ചില്ലറയില്ല (Ente kayyil chillaṟayilla)",
+                "ഇതിന് വില കൂടുതലാണ് (Itinŭ vila kūṭutalāṇŭ)",
+                "കുറച്ചു കുറയ്ക്കൂ (Kuṟachchŭ kuṟaykkū)",
+                "ഇതിന്റെ വില എത്ര? (Itinte vila ethra?)"
+              ],
+              "correctAnswer": "എന്റെ കയ്യിൽ ചില്ലറയില്ല (Ente kayyil chillaṟayilla)",
+              "explanation": "Clear reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "വേറെ കളർ ഉണ്ടോ?",
+                  "right": "Is there another color?"
+                },
+                {
+                  "left": "ഇതിന് വില കൂടുതലാണ്",
+                  "right": "This is expensive"
+                },
+                {
+                  "left": "യുപിഐ ഉണ്ടോ?",
+                  "right": "Do you have UPI?"
+                },
+                {
+                  "left": "എന്റെ കയ്യിൽ ചില്ലറയില്ല",
+                  "right": "I don't have change"
+                }
+              ],
+              "correctAnswer": "{\"വേറെ കളർ ഉണ്ടോ?\": \"Is there another color?\", \"ഇതിന് വില കൂടുതലാണ്\": \"This is expensive\", \"യുപിഐ ഉണ്ടോ?\": \"Do you have UPI?\", \"എന്റെ കയ്യിൽ ചില്ലറയില്ല\": \"I don't have change\"}",
+              "explanation": "Great work mastering Unit 10!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Unit 11: Natural Spoken Malayalam",
+      "description": "Everyday conversational shortcuts and replies",
+      "colorHex": "#6366F1",
+      "guidebook": {
+        "tip": "Malayalam uses brisk conversational words like 'śari' (okay), 'pinne' (then), and 'atē' (yes).",
+        "phrases": [
+          {
+            "script": "ചെയ്യാം",
+            "transliteration": "Cheyyāṁ",
+            "meaning": "I'll do it"
+          },
+          {
+            "script": "ശരി",
+            "transliteration": "Śari",
+            "meaning": "Okay / Alright"
+          },
+          {
+            "script": "അതെ",
+            "transliteration": "Ate",
+            "meaning": "Yes"
+          },
+          {
+            "script": "സത്യം?",
+            "transliteration": "Satyaṁ?",
+            "meaning": "Really?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Quick Verbs",
+          "description": "Core expressions for natural spoken malayalam",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഞാൻ ഇപ്പോൾ ചെയ്യാം",
+              "transliteration": "Ñān ippōḷ cheyyāṁ",
+              "ttsText": "ഞാൻ ഇപ്പോൾ ചെയ്യാം",
+              "options": [
+                "I will do it right now",
+                "That's not possible",
+                "Okay, no problem",
+                "Oh really?"
+              ],
+              "correctAnswer": "I will do it right now",
+              "explanation": "Heard constantly."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'That's not possible'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "അത് പറ്റില്ല",
+              "options": [
+                "അത് പറ്റില്ല (Atŭ paṟṟilla)",
+                "ഞാൻ ഇപ്പോൾ ചെയ്യാം (Ñān ippōḷ cheyyāṁ)",
+                "ശരി, കുഴപ്പമില്ല (Śari, kuḻappamilla)",
+                "നമുക്ക് നോക്കാം (Namukkŭ nōkkāṁ)"
+              ],
+              "correctAnswer": "അത് പറ്റില്ല (Atŭ paṟṟilla)",
+              "explanation": "Polite firm refusal."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ ഇപ്പോൾ ചെയ്യാം",
+                  "right": "I will do it right now"
+                },
+                {
+                  "left": "അത് പറ്റില്ല",
+                  "right": "That's not possible"
+                },
+                {
+                  "left": "ശരി, കുഴപ്പമില്ല",
+                  "right": "Okay, no problem"
+                },
+                {
+                  "left": "ശരിക്കും?",
+                  "right": "Oh really?"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ ഇപ്പോൾ ചെയ്യാം\": \"I will do it right now\", \"അത് പറ്റില്ല\": \"That's not possible\", \"ശരി, കുഴപ്പമില്ല\": \"Okay, no problem\", \"ശരിക്കും?\": \"Oh really?\"}",
+              "explanation": "Malayalam uses brisk conversational words like 'śari' (okay), 'pinne' (then), and 'atē' (yes)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Everyday Replies",
+          "description": "Real-life practice for natural spoken malayalam",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ശരി, കുഴപ്പമില്ല",
+              "transliteration": "Śari, kuḻappamilla",
+              "ttsText": "ശരി, കുഴപ്പമില്ല",
+              "options": [
+                "Okay, no problem",
+                "Oh really?",
+                "Let's see",
+                "What's the news / What's up?"
+              ],
+              "correctAnswer": "Okay, no problem",
+              "explanation": "'Kuḻappamilla' = no issue."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "നമുക്ക് നോക്കാം",
+              "transliteration": "Namukkŭ nōkkāṁ",
+              "ttsText": "നമുക്ക് നോക്കാം",
+              "options": [
+                "Let's see",
+                "What's the news / What's up?",
+                "I will do it right now",
+                "That's not possible"
+              ],
+              "correctAnswer": "Let's see",
+              "explanation": "Very natural."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'What's the news / What's up?':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "എന്താണ് വിശേഷം?",
+              "options": [
+                "എന്താണ് വിശേഷം? (Entāṇŭ viśēṣaṁ?)",
+                "ശരിക്കും? (Śarikkum?)",
+                "അത് പറ്റില്ല (Atŭ paṟṟilla)",
+                "ഞാൻ ഇപ്പോൾ ചെയ്യാം (Ñān ippōḷ cheyyāṁ)"
+              ],
+              "correctAnswer": "എന്താണ് വിശേഷം? (Entāṇŭ viśēṣaṁ?)",
+              "explanation": "Classic catch-up."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ശരി, കുഴപ്പമില്ല",
+                  "right": "Okay, no problem"
+                },
+                {
+                  "left": "ശരിക്കും?",
+                  "right": "Oh really?"
+                },
+                {
+                  "left": "നമുക്ക് നോക്കാം",
+                  "right": "Let's see"
+                },
+                {
+                  "left": "എന്താണ് വിശേഷം?",
+                  "right": "What's the news / What's up?"
+                }
+              ],
+              "correctAnswer": "{\"ശരി, കുഴപ്പമില്ല\": \"Okay, no problem\", \"ശരിക്കും?\": \"Oh really?\", \"നമുക്ക് നോക്കാം\": \"Let's see\", \"എന്താണ് വിശേഷം?\": \"What's the news / What's up?\"}",
+              "explanation": "Great work mastering Unit 11!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Unit 12: Grammar Glue (Case Endings)",
+      "description": "Use -il (in), -kkŭ (to), -ninnŭ (from), and -vēṇṭi (for)",
+      "colorHex": "#0EA5E9",
+      "guidebook": {
+        "tip": "Attach endings smoothly: vīṭṭil (at home), ōfīsilēkkŭ (to office), vīṭṭil ninnŭ (from home).",
+        "phrases": [
+          {
+            "script": "വീട്ടിൽ",
+            "transliteration": "Vīṭṭil",
+            "meaning": "At home"
+          },
+          {
+            "script": "ഓഫീസിലേക്ക്",
+            "transliteration": "Ōfīsilēkkŭ",
+            "meaning": "To the office"
+          },
+          {
+            "script": "വീട്ടിൽ നിന്ന്",
+            "transliteration": "Vīṭṭil ninnŭ",
+            "meaning": "From home"
+          },
+          {
+            "script": "എനിക്ക് വേണ്ടി",
+            "transliteration": "Enikkŭ vēṇṭi",
+            "meaning": "For me"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "In & To",
+          "description": "Core expressions for grammar glue (case endings)",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഞാൻ വീട്ടിലാണ്",
+              "transliteration": "Ñān vīṭṭilāṇŭ",
+              "ttsText": "ഞാൻ വീട്ടിലാണ്",
+              "options": [
+                "I am at home",
+                "I am going to the office",
+                "I came from Kochi",
+                "Wait for me"
+              ],
+              "correctAnswer": "I am at home",
+              "explanation": "'-il' = in/at."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I am going to the office'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു",
+              "options": [
+                "ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു (Ñān ōfīsilēkkŭ pōkunnu)",
+                "ഞാൻ വീട്ടിലാണ് (Ñān vīṭṭilāṇŭ)",
+                "ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു (Ñān Kochchiyil ninnŭ vannu)",
+                "രാവിലെ മുതൽ (Rāvile mutal)"
+              ],
+              "correctAnswer": "ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു (Ñān ōfīsilēkkŭ pōkunnu)",
+              "explanation": "'-lēkkŭ' = towards/to."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ വീട്ടിലാണ്",
+                  "right": "I am at home"
+                },
+                {
+                  "left": "ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു",
+                  "right": "I am going to the office"
+                },
+                {
+                  "left": "ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു",
+                  "right": "I came from Kochi"
+                },
+                {
+                  "left": "എനിക്ക് വേണ്ടി കാത്തിരിക്കൂ",
+                  "right": "Wait for me"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ വീട്ടിലാണ്\": \"I am at home\", \"ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു\": \"I am going to the office\", \"ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു\": \"I came from Kochi\", \"എനിക്ക് വേണ്ടി കാത്തിരിക്കൂ\": \"Wait for me\"}",
+              "explanation": "Attach endings smoothly: vīṭṭil (at home), ōfīsilēkkŭ (to office), vīṭṭil ninnŭ (from home)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "From & For",
+          "description": "Real-life practice for grammar glue (case endings)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു",
+              "transliteration": "Ñān Kochchiyil ninnŭ vannu",
+              "ttsText": "ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു",
+              "options": [
+                "I came from Kochi",
+                "Wait for me",
+                "Since morning",
+                "With friends"
+              ],
+              "correctAnswer": "I came from Kochi",
+              "explanation": "'Ninnŭ' = from."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "രാവിലെ മുതൽ",
+              "transliteration": "Rāvile mutal",
+              "ttsText": "രാവിലെ മുതൽ",
+              "options": [
+                "Since morning",
+                "With friends",
+                "I am at home",
+                "I am going to the office"
+              ],
+              "correctAnswer": "Since morning",
+              "explanation": "'Mutal' = since/from time."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'With friends':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "കൂട്ടുകാർക്കൊപ്പം",
+              "options": [
+                "കൂട്ടുകാർക്കൊപ്പം (Kūṭṭukārkkoppaṁ)",
+                "എനിക്ക് വേണ്ടി കാത്തിരിക്കൂ (Enikkŭ vēṇṭi kāttirikkū)",
+                "ഞാൻ ഓഫീസിലേക്ക് പോകുന്നു (Ñān ōfīsilēkkŭ pōkunnu)",
+                "ഞാൻ വീട്ടിലാണ് (Ñān vīṭṭilāṇŭ)"
+              ],
+              "correctAnswer": "കൂട്ടുകാർക്കൊപ്പം (Kūṭṭukārkkoppaṁ)",
+              "explanation": "'Oppaṁ' = together with."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു",
+                  "right": "I came from Kochi"
+                },
+                {
+                  "left": "എനിക്ക് വേണ്ടി കാത്തിരിക്കൂ",
+                  "right": "Wait for me"
+                },
+                {
+                  "left": "രാവിലെ മുതൽ",
+                  "right": "Since morning"
+                },
+                {
+                  "left": "കൂട്ടുകാർക്കൊപ്പം",
+                  "right": "With friends"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ കൊച്ചിയിൽ നിന്ന് വന്നു\": \"I came from Kochi\", \"എനിക്ക് വേണ്ടി കാത്തിരിക്കൂ\": \"Wait for me\", \"രാവിലെ മുതൽ\": \"Since morning\", \"കൂട്ടുകാർക്കൊപ്പം\": \"With friends\"}",
+              "explanation": "Great work mastering Unit 12!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Unit 13: Modals: Want, Can & Know",
+      "description": "Use vēṇaṁ (want), vēṇṭa (don't want), mati (enough)",
+      "colorHex": "#10B981",
+      "guidebook": {
+        "tip": "Malayalam modal words stay super simple and never change by gender or number!",
+        "phrases": [
+          {
+            "script": "വേണം",
+            "transliteration": "Vēṇaṁ",
+            "meaning": "Want / Need"
+          },
+          {
+            "script": "വേണ്ട",
+            "transliteration": "Vēṇṭa",
+            "meaning": "Don't want"
+          },
+          {
+            "script": "മതി",
+            "transliteration": "Mati",
+            "meaning": "Enough"
+          },
+          {
+            "script": "അറിയാം",
+            "transliteration": "Aṟiyāṁ",
+            "meaning": "I know"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Want & Enough",
+          "description": "Core expressions for modals: want, can & know",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "എനിക്ക് വെള്ളം വേണം",
+              "transliteration": "Enikkŭ veḷḷaṁ vēṇaṁ",
+              "ttsText": "എനിക്ക് വെള്ളം വേണം",
+              "options": [
+                "I want water",
+                "I don't want sugar",
+                "This is enough",
+                "May I come inside?"
+              ],
+              "correctAnswer": "I want water",
+              "explanation": "Essential daily phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I don't want sugar'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "എനിക്ക് പഞ്ചസാര വേണ്ട",
+              "options": [
+                "എനിക്ക് പഞ്ചസാര വേണ്ട (Enikkŭ pañchasāra vēṇṭa)",
+                "എനിക്ക് വെള്ളം വേണം (Enikkŭ veḷḷaṁ vēṇaṁ)",
+                "ഇത് മതി (Itŭ mati)",
+                "എനിക്ക് കുറച്ചു മലയാളം അറിയാം (Enikkŭ kuṟachchŭ Malayāḷaṁ aṟiyāṁ)"
+              ],
+              "correctAnswer": "എനിക്ക് പഞ്ചസാര വേണ്ട (Enikkŭ pañchasāra vēṇṭa)",
+              "explanation": "'Vēṇṭa' = don't want."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "എനിക്ക് വെള്ളം വേണം",
+                  "right": "I want water"
+                },
+                {
+                  "left": "എനിക്ക് പഞ്ചസാര വേണ്ട",
+                  "right": "I don't want sugar"
+                },
+                {
+                  "left": "ഇത് മതി",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "എനിക്ക് അകത്ത് വരാമോ?",
+                  "right": "May I come inside?"
+                }
+              ],
+              "correctAnswer": "{\"എനിക്ക് വെള്ളം വേണം\": \"I want water\", \"എനിക്ക് പഞ്ചസാര വേണ്ട\": \"I don't want sugar\", \"ഇത് മതി\": \"This is enough\", \"എനിക്ക് അകത്ത് വരാമോ?\": \"May I come inside?\"}",
+              "explanation": "Malayalam modal words stay super simple and never change by gender or number!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Can & Know",
+          "description": "Real-life practice for modals: want, can & know",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ഇത് മതി",
+              "transliteration": "Itŭ mati",
+              "ttsText": "ഇത് മതി",
+              "options": [
+                "This is enough",
+                "May I come inside?",
+                "I know a little Malayalam",
+                "Now I understood"
+              ],
+              "correctAnswer": "This is enough",
+              "explanation": "Handy while eating."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "എനിക്ക് കുറച്ചു മലയാളം അറിയാം",
+              "transliteration": "Enikkŭ kuṟachchŭ Malayāḷaṁ aṟiyāṁ",
+              "ttsText": "എനിക്ക് കുറച്ചു മലയാളം അറിയാം",
+              "options": [
+                "I know a little Malayalam",
+                "Now I understood",
+                "I want water",
+                "I don't want sugar"
+              ],
+              "correctAnswer": "I know a little Malayalam",
+              "explanation": "Instant smiles!"
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Now I understood':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇപ്പോൾ മനസ്സിലായി",
+              "options": [
+                "ഇപ്പോൾ മനസ്സിലായി (Ippōḷ manassilāyi)",
+                "എനിക്ക് അകത്ത് വരാമോ? (Enikkŭ akattŭ varāmō?)",
+                "എനിക്ക് പഞ്ചസാര വേണ്ട (Enikkŭ pañchasāra vēṇṭa)",
+                "എനിക്ക് വെള്ളം വേണം (Enikkŭ veḷḷaṁ vēṇaṁ)"
+              ],
+              "correctAnswer": "ഇപ്പോൾ മനസ്സിലായി (Ippōḷ manassilāyi)",
+              "explanation": "Natural confirmation."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഇത് മതി",
+                  "right": "This is enough"
+                },
+                {
+                  "left": "എനിക്ക് അകത്ത് വരാമോ?",
+                  "right": "May I come inside?"
+                },
+                {
+                  "left": "എനിക്ക് കുറച്ചു മലയാളം അറിയാം",
+                  "right": "I know a little Malayalam"
+                },
+                {
+                  "left": "ഇപ്പോൾ മനസ്സിലായി",
+                  "right": "Now I understood"
+                }
+              ],
+              "correctAnswer": "{\"ഇത് മതി\": \"This is enough\", \"എനിക്ക് അകത്ത് വരാമോ?\": \"May I come inside?\", \"എനിക്ക് കുറച്ചു മലയാളം അറിയാം\": \"I know a little Malayalam\", \"ഇപ്പോൾ മനസ്സിലായി\": \"Now I understood\"}",
+              "explanation": "Great work mastering Unit 13!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Unit 14: Connectors & 'If' Clauses",
+      "description": "Join clauses with pakṣē (but), kāraṇaṁ (because), -āl (if)",
+      "colorHex": "#F59E0B",
+      "guidebook": {
+        "tip": "These connectors turn short phrases into fluent sentences.",
+        "phrases": [
+          {
+            "script": "പക്ഷേ",
+            "transliteration": "Pakṣē",
+            "meaning": "But"
+          },
+          {
+            "script": "കാരണം",
+            "transliteration": "Kāraṇaṁ",
+            "meaning": "Because"
+          },
+          {
+            "script": "പിന്നെ",
+            "transliteration": "Pinne",
+            "meaning": "Later / Then"
+          },
+          {
+            "script": "അല്ലെങ്കിൽ",
+            "transliteration": "Alleṅkil",
+            "meaning": "Otherwise"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Linking Ideas",
+          "description": "Core expressions for connectors & 'if' clauses",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഞാൻ വരാം, പക്ഷേ വൈകും",
+              "transliteration": "Ñān varāṁ, pakṣē vaikuṁ",
+              "ttsText": "ഞാൻ വരാം, പക്ഷേ വൈകും",
+              "options": [
+                "I'll come, but I'll be late",
+                "I'll call later",
+                "Because traffic is heavy",
+                "Come if possible"
+              ],
+              "correctAnswer": "I'll come, but I'll be late",
+              "explanation": "'Pakṣē' = but."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I'll call later'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "പിന്നെ വിളിക്കാം",
+              "options": [
+                "പിന്നെ വിളിക്കാം (Pinne viḷikkāṁ)",
+                "ഞാൻ വരാം, പക്ഷേ വൈകും (Ñān varāṁ, pakṣē vaikuṁ)",
+                "കാരണം ട്രാഫിക് കൂടുതലാണ് (Kāraṇaṁ ṭrāfik kūṭutalāṇŭ)",
+                "മഴ പെയ്താൽ (Maḻa peytāl)"
+              ],
+              "correctAnswer": "പിന്നെ വിളിക്കാം (Pinne viḷikkāṁ)",
+              "explanation": "'Pinne' = later."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഞാൻ വരാം, പക്ഷേ വൈകും",
+                  "right": "I'll come, but I'll be late"
+                },
+                {
+                  "left": "പിന്നെ വിളിക്കാം",
+                  "right": "I'll call later"
+                },
+                {
+                  "left": "കാരണം ട്രാഫിക് കൂടുതലാണ്",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "സാധിക്കുമെങ്കിൽ വരൂ",
+                  "right": "Come if possible"
+                }
+              ],
+              "correctAnswer": "{\"ഞാൻ വരാം, പക്ഷേ വൈകും\": \"I'll come, but I'll be late\", \"പിന്നെ വിളിക്കാം\": \"I'll call later\", \"കാരണം ട്രാഫിക് കൂടുതലാണ്\": \"Because traffic is heavy\", \"സാധിക്കുമെങ്കിൽ വരൂ\": \"Come if possible\"}",
+              "explanation": "These connectors turn short phrases into fluent sentences."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "'If' Clauses",
+          "description": "Real-life practice for connectors & 'if' clauses",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "കാരണം ട്രാഫിക് കൂടുതലാണ്",
+              "transliteration": "Kāraṇaṁ ṭrāfik kūṭutalāṇŭ",
+              "ttsText": "കാരണം ട്രാഫിക് കൂടുതലാണ്",
+              "options": [
+                "Because traffic is heavy",
+                "Come if possible",
+                "If it rains",
+                "Take it if you want"
+              ],
+              "correctAnswer": "Because traffic is heavy",
+              "explanation": "'Kāraṇaṁ' = because."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "മഴ പെയ്താൽ",
+              "transliteration": "Maḻa peytāl",
+              "ttsText": "മഴ പെയ്താൽ",
+              "options": [
+                "If it rains",
+                "Take it if you want",
+                "I'll come, but I'll be late",
+                "I'll call later"
+              ],
+              "correctAnswer": "If it rains",
+              "explanation": "'Maḻa' = rain."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Take it if you want':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "വേണമെങ്കിൽ എടുത്തോളൂ",
+              "options": [
+                "വേണമെങ്കിൽ എടുത്തോളൂ (Vēṇameṅkil eṭuttōḷū)",
+                "സാധിക്കുമെങ്കിൽ വരൂ (Sādhikkumeṅkil varū)",
+                "പിന്നെ വിളിക്കാം (Pinne viḷikkāṁ)",
+                "ഞാൻ വരാം, പക്ഷേ വൈകും (Ñān varāṁ, pakṣē vaikuṁ)"
+              ],
+              "correctAnswer": "വേണമെങ്കിൽ എടുത്തോളൂ (Vēṇameṅkil eṭuttōḷū)",
+              "explanation": "Warm offer."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "കാരണം ട്രാഫിക് കൂടുതലാണ്",
+                  "right": "Because traffic is heavy"
+                },
+                {
+                  "left": "സാധിക്കുമെങ്കിൽ വരൂ",
+                  "right": "Come if possible"
+                },
+                {
+                  "left": "മഴ പെയ്താൽ",
+                  "right": "If it rains"
+                },
+                {
+                  "left": "വേണമെങ്കിൽ എടുത്തോളൂ",
+                  "right": "Take it if you want"
+                }
+              ],
+              "correctAnswer": "{\"കാരണം ട്രാഫിക് കൂടുതലാണ്\": \"Because traffic is heavy\", \"സാധിക്കുമെങ്കിൽ വരൂ\": \"Come if possible\", \"മഴ പെയ്താൽ\": \"If it rains\", \"വേണമെങ്കിൽ എടുത്തോളൂ\": \"Take it if you want\"}",
+              "explanation": "Great work mastering Unit 14!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Unit 15: House, Rent & Repairs",
+      "description": "Speak with landlords, helpers, and technicians",
+      "colorHex": "#EF4444",
+      "guidebook": {
+        "tip": "Core words: vāṭaka (rent), veḷḷaṁ (water), karaṇṭ (electricity), tākkōl (key).",
+        "phrases": [
+          {
+            "script": "വാടക എത്ര?",
+            "transliteration": "Vāṭaka ethra?",
+            "meaning": "How much is rent?"
+          },
+          {
+            "script": "വെള്ളം വരുന്നില്ല",
+            "transliteration": "Veḷḷaṁ varunnilla",
+            "meaning": "Water isn't coming"
+          },
+          {
+            "script": "പ്രവർത്തിക്കുന്നില്ല",
+            "transliteration": "Pravarttikkunnilla",
+            "meaning": "Not working"
+          },
+          {
+            "script": "താക്കോൽ",
+            "transliteration": "Tākkōl",
+            "meaning": "Key"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Rent & Utilities",
+          "description": "Core expressions for house, rent & repairs",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "മാസ വാടക എത്ര?",
+              "transliteration": "Māsa vāṭaka ethra?",
+              "ttsText": "മാസ വാടക എത്ര?",
+              "options": [
+                "How much is monthly rent?",
+                "The fan is not working",
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow"
+              ],
+              "correctAnswer": "How much is monthly rent?",
+              "explanation": "'Māsaṁ' = month."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'The fan is not working'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഫാൻ വർക്ക് ചെയ്യുന്നില്ല",
+              "options": [
+                "ഫാൻ വർക്ക് ചെയ്യുന്നില്ല (Fyān varkkŭ cheyyunnilla)",
+                "മാസ വാടക എത്ര? (Māsa vāṭaka ethra?)",
+                "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു (Ṭāppil ninnŭ veḷḷaṁ chōrunnu)",
+                "റിപ്പയറിന് എത്രയാകും? (Rippayarinŭ ethrayākuṁ?)"
+              ],
+              "correctAnswer": "ഫാൻ വർക്ക് ചെയ്യുന്നില്ല (Fyān varkkŭ cheyyunnilla)",
+              "explanation": "Works for any appliance."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "മാസ വാടക എത്ര?",
+                  "right": "How much is monthly rent?"
+                },
+                {
+                  "left": "ഫാൻ വർക്ക് ചെയ്യുന്നില്ല",
+                  "right": "The fan is not working"
+                },
+                {
+                  "left": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "നാളെ കുറച്ചു നേരത്തെ വരൂ",
+                  "right": "Come a bit early tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"മാസ വാടക എത്ര?\": \"How much is monthly rent?\", \"ഫാൻ വർക്ക് ചെയ്യുന്നില്ല\": \"The fan is not working\", \"ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു\": \"Water is leaking from the tap\", \"നാളെ കുറച്ചു നേരത്തെ വരൂ\": \"Come a bit early tomorrow\"}",
+              "explanation": "Core words: vāṭaka (rent), veḷḷaṁ (water), karaṇṭ (electricity), tākkōl (key)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Repairs",
+          "description": "Real-life practice for house, rent & repairs",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു",
+              "transliteration": "Ṭāppil ninnŭ veḷḷaṁ chōrunnu",
+              "ttsText": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു",
+              "options": [
+                "Water is leaking from the tap",
+                "Come a bit early tomorrow",
+                "How much will repair cost?",
+                "I have sent the rent"
+              ],
+              "correctAnswer": "Water is leaking from the tap",
+              "explanation": "'Chōrunnu' = leaking."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "റിപ്പയറിന് എത്രയാകും?",
+              "transliteration": "Rippayarinŭ ethrayākuṁ?",
+              "ttsText": "റിപ്പയറിന് എത്രയാകും?",
+              "options": [
+                "How much will repair cost?",
+                "I have sent the rent",
+                "How much is monthly rent?",
+                "The fan is not working"
+              ],
+              "correctAnswer": "How much will repair cost?",
+              "explanation": "Clear & direct."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have sent the rent':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "വാടക അയച്ചു",
+              "options": [
+                "വാടക അയച്ചു (Vāṭaka ayachchu)",
+                "നാളെ കുറച്ചു നേരത്തെ വരൂ (Nāḷe kuṟachchŭ nēratte varū)",
+                "ഫാൻ വർക്ക് ചെയ്യുന്നില്ല (Fyān varkkŭ cheyyunnilla)",
+                "മാസ വാടക എത്ര? (Māsa vāṭaka ethra?)"
+              ],
+              "correctAnswer": "വാടക അയച്ചു (Vāṭaka ayachchu)",
+              "explanation": "'Ayachchu' = sent."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു",
+                  "right": "Water is leaking from the tap"
+                },
+                {
+                  "left": "നാളെ കുറച്ചു നേരത്തെ വരൂ",
+                  "right": "Come a bit early tomorrow"
+                },
+                {
+                  "left": "റിപ്പയറിന് എത്രയാകും?",
+                  "right": "How much will repair cost?"
+                },
+                {
+                  "left": "വാടക അയച്ചു",
+                  "right": "I have sent the rent"
+                }
+              ],
+              "correctAnswer": "{\"ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നു\": \"Water is leaking from the tap\", \"നാളെ കുറച്ചു നേരത്തെ വരൂ\": \"Come a bit early tomorrow\", \"റിപ്പയറിന് എത്രയാകും?\": \"How much will repair cost?\", \"വാടക അയച്ചു\": \"I have sent the rent\"}",
+              "explanation": "Great work mastering Unit 15!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 16,
+      "title": "Unit 16: Workplace & Office Talk",
+      "description": "Chat with colleagues about tea, meetings, and WFH",
+      "colorHex": "#3B82F6",
+      "guidebook": {
+        "tip": "Say 'chāya kuṭikkāṁ?' (shall we have tea?) to connect with teammates.",
+        "phrases": [
+          {
+            "script": "ചായ കുടിക്കാം?",
+            "transliteration": "Chāya kuṭikkāṁ?",
+            "meaning": "Shall we have tea?"
+          },
+          {
+            "script": "ജോലി കൂടുതലാണ്",
+            "transliteration": "Jōli kūṭutalāṇŭ",
+            "meaning": "Heavy work"
+          },
+          {
+            "script": "ഞാൻ ഇറങ്ങുന്നു",
+            "transliteration": "Ñān iṟaṅṅunnu",
+            "meaning": "I am leaving"
+          },
+          {
+            "script": "നാളെ കാണാം",
+            "transliteration": "Nāḷe kāṇāṁ",
+            "meaning": "See you tomorrow"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Tea & Work",
+          "description": "Core expressions for workplace & office talk",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ചായ കുടിക്കാം?",
+              "transliteration": "Chāya kuṭikkāṁ?",
+              "ttsText": "ചായ കുടിക്കാം?",
+              "options": [
+                "Shall we drink tea?",
+                "Work is heavy today",
+                "I have a meeting at 3",
+                "Working from home tomorrow"
+              ],
+              "correctAnswer": "Shall we drink tea?",
+              "explanation": "Friendly invite."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Work is heavy today'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇന്ന് ജോലി കൂടുതലാണ്",
+              "options": [
+                "ഇന്ന് ജോലി കൂടുതലാണ് (Innŭ jōli kūṭutalāṇŭ)",
+                "ചായ കുടിക്കാം? (Chāya kuṭikkāṁ?)",
+                "മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട് (Mūnnŭ maṇikkŭ mīṭṭiṅg uṇṭŭ)",
+                "ഞാൻ ഇപ്പോൾ ഇറങ്ങുന്നു (Ñān ippōḷ iṟaṅṅunnu)"
+              ],
+              "correctAnswer": "ഇന്ന് ജോലി കൂടുതലാണ് (Innŭ jōli kūṭutalāṇŭ)",
+              "explanation": "'Jōli' = work."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ചായ കുടിക്കാം?",
+                  "right": "Shall we drink tea?"
+                },
+                {
+                  "left": "ഇന്ന് ജോലി കൂടുതലാണ്",
+                  "right": "Work is heavy today"
+                },
+                {
+                  "left": "മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "നാളെ വീട്ടിൽ നിന്ന് ജോലി",
+                  "right": "Working from home tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"ചായ കുടിക്കാം?\": \"Shall we drink tea?\", \"ഇന്ന് ജോലി കൂടുതലാണ്\": \"Work is heavy today\", \"മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്\": \"I have a meeting at 3\", \"നാളെ വീട്ടിൽ നിന്ന് ജോലി\": \"Working from home tomorrow\"}",
+              "explanation": "Say 'chāya kuṭikkāṁ?' (shall we have tea?) to connect with teammates."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Meetings & Exit",
+          "description": "Real-life practice for workplace & office talk",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്",
+              "transliteration": "Mūnnŭ maṇikkŭ mīṭṭiṅg uṇṭŭ",
+              "ttsText": "മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്",
+              "options": [
+                "I have a meeting at 3",
+                "Working from home tomorrow",
+                "I am heading out now",
+                "See you tomorrow"
+              ],
+              "correctAnswer": "I have a meeting at 3",
+              "explanation": "'Maṇi' = o'clock."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഞാൻ ഇപ്പോൾ ഇറങ്ങുന്നു",
+              "transliteration": "Ñān ippōḷ iṟaṅṅunnu",
+              "ttsText": "ഞാൻ ഇപ്പോൾ ഇറങ്ങുന്നു",
+              "options": [
+                "I am heading out now",
+                "See you tomorrow",
+                "Shall we drink tea?",
+                "Work is heavy today"
+              ],
+              "correctAnswer": "I am heading out now",
+              "explanation": "Everyday exit line."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'See you tomorrow':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "നാളെ കാണാം",
+              "options": [
+                "നാളെ കാണാം (Nāḷe kāṇāṁ)",
+                "നാളെ വീട്ടിൽ നിന്ന് ജോലി (Nāḷe vīṭṭil ninnŭ jōli)",
+                "ഇന്ന് ജോലി കൂടുതലാണ് (Innŭ jōli kūṭutalāṇŭ)",
+                "ചായ കുടിക്കാം? (Chāya kuṭikkāṁ?)"
+              ],
+              "correctAnswer": "നാളെ കാണാം (Nāḷe kāṇāṁ)",
+              "explanation": "Friendly goodbye."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്",
+                  "right": "I have a meeting at 3"
+                },
+                {
+                  "left": "നാളെ വീട്ടിൽ നിന്ന് ജോലി",
+                  "right": "Working from home tomorrow"
+                },
+                {
+                  "left": "ഞാൻ ഇപ്പോൾ ഇറങ്ങുന്നു",
+                  "right": "I am heading out now"
+                },
+                {
+                  "left": "നാളെ കാണാം",
+                  "right": "See you tomorrow"
+                }
+              ],
+              "correctAnswer": "{\"മൂന്ന് മണിക്ക് മീറ്റിംഗ് ഉണ്ട്\": \"I have a meeting at 3\", \"നാളെ വീട്ടിൽ നിന്ന് ജോലി\": \"Working from home tomorrow\", \"ഞാൻ ഇപ്പോൾ ഇറങ്ങുന്നു\": \"I am heading out now\", \"നാളെ കാണാം\": \"See you tomorrow\"}",
+              "explanation": "Great work mastering Unit 16!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 17,
+      "title": "Unit 17: Health, Doctor & Pharmacy",
+      "description": "Describe symptoms and ask for medicines",
+      "colorHex": "#14B8A6",
+      "guidebook": {
+        "tip": "Pair any body part with 'vēdana' (pain): tala vēdana (headache), vayaṟŭ vēdana (stomachache).",
+        "phrases": [
+          {
+            "script": "സുഖമില്ല",
+            "transliteration": "Sukhamilla",
+            "meaning": "I'm not feeling well"
+          },
+          {
+            "script": "പനിയുണ്ട്",
+            "transliteration": "Paniyuṇṭŭ",
+            "meaning": "I have a fever"
+          },
+          {
+            "script": "തലവേദന",
+            "transliteration": "Talavēdana",
+            "meaning": "Headache"
+          },
+          {
+            "script": "ഭക്ഷണത്തിന് ശേഷം",
+            "transliteration": "Bhakṣaṇattinŭ śēṣaṁ",
+            "meaning": "After food"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Symptoms",
+          "description": "Core expressions for health, doctor & pharmacy",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "എനിക്ക് സുഖമില്ല",
+              "transliteration": "Enikkŭ sukhamilla",
+              "ttsText": "എനിക്ക് സുഖമില്ല",
+              "options": [
+                "I am not feeling well",
+                "I have fever since yesterday",
+                "I have a bad headache",
+                "Twice a day"
+              ],
+              "correctAnswer": "I am not feeling well",
+              "explanation": "Universal phrase."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I have fever since yesterday'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇന്നലെ മുതൽ പനിയുണ്ട്",
+              "options": [
+                "ഇന്നലെ മുതൽ പനിയുണ്ട് (Innale mutal paniyuṇṭŭ)",
+                "എനിക്ക് സുഖമില്ല (Enikkŭ sukhamilla)",
+                "നല്ല തലവേദനയുണ്ട് (Nalla talavēdanayuṇṭŭ)",
+                "ഈ മരുന്ന് ഉണ്ടോ? (Ī marunnŭ uṇṭō?)"
+              ],
+              "correctAnswer": "ഇന്നലെ മുതൽ പനിയുണ്ട് (Innale mutal paniyuṇṭŭ)",
+              "explanation": "'Pani' = fever."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "എനിക്ക് സുഖമില്ല",
+                  "right": "I am not feeling well"
+                },
+                {
+                  "left": "ഇന്നലെ മുതൽ പനിയുണ്ട്",
+                  "right": "I have fever since yesterday"
+                },
+                {
+                  "left": "നല്ല തലവേദനയുണ്ട്",
+                  "right": "I have a bad headache"
+                },
+                {
+                  "left": "ദിവസവും രണ്ട് തവണ",
+                  "right": "Twice a day"
+                }
+              ],
+              "correctAnswer": "{\"എനിക്ക് സുഖമില്ല\": \"I am not feeling well\", \"ഇന്നലെ മുതൽ പനിയുണ്ട്\": \"I have fever since yesterday\", \"നല്ല തലവേദനയുണ്ട്\": \"I have a bad headache\", \"ദിവസവും രണ്ട് തവണ\": \"Twice a day\"}",
+              "explanation": "Pair any body part with 'vēdana' (pain): tala vēdana (headache), vayaṟŭ vēdana (stomachache)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Doctor & Pharmacy",
+          "description": "Real-life practice for health, doctor & pharmacy",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "നല്ല തലവേദനയുണ്ട്",
+              "transliteration": "Nalla talavēdanayuṇṭŭ",
+              "ttsText": "നല്ല തലവേദനയുണ്ട്",
+              "options": [
+                "I have a bad headache",
+                "Twice a day",
+                "Do you have this medicine?",
+                "Get well soon"
+              ],
+              "correctAnswer": "I have a bad headache",
+              "explanation": "'Vēdana' = pain."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഈ മരുന്ന് ഉണ്ടോ?",
+              "transliteration": "Ī marunnŭ uṇṭō?",
+              "ttsText": "ഈ മരുന്ന് ഉണ്ടോ?",
+              "options": [
+                "Do you have this medicine?",
+                "Get well soon",
+                "I am not feeling well",
+                "I have fever since yesterday"
+              ],
+              "correctAnswer": "Do you have this medicine?",
+              "explanation": "'Marunnŭ' = medicine."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'Get well soon':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "വേഗം സുഖമാകട്ടെ",
+              "options": [
+                "വേഗം സുഖമാകട്ടെ (Vēgaṁ sukhamākaṭṭe)",
+                "ദിവസവും രണ്ട് തവണ (Divasavuṁ raṇṭŭ tavaṇa)",
+                "ഇന്നലെ മുതൽ പനിയുണ്ട് (Innale mutal paniyuṇṭŭ)",
+                "എനിക്ക് സുഖമില്ല (Enikkŭ sukhamilla)"
+              ],
+              "correctAnswer": "വേഗം സുഖമാകട്ടെ (Vēgaṁ sukhamākaṭṭe)",
+              "explanation": "Warm wish."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "നല്ല തലവേദനയുണ്ട്",
+                  "right": "I have a bad headache"
+                },
+                {
+                  "left": "ദിവസവും രണ്ട് തവണ",
+                  "right": "Twice a day"
+                },
+                {
+                  "left": "ഈ മരുന്ന് ഉണ്ടോ?",
+                  "right": "Do you have this medicine?"
+                },
+                {
+                  "left": "വേഗം സുഖമാകട്ടെ",
+                  "right": "Get well soon"
+                }
+              ],
+              "correctAnswer": "{\"നല്ല തലവേദനയുണ്ട്\": \"I have a bad headache\", \"ദിവസവും രണ്ട് തവണ\": \"Twice a day\", \"ഈ മരുന്ന് ഉണ്ടോ?\": \"Do you have this medicine?\", \"വേഗം സുഖമാകട്ടെ\": \"Get well soon\"}",
+              "explanation": "Great work mastering Unit 17!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 18,
+      "title": "Unit 18: Phone Calls & Deliveries",
+      "description": "Answer calls and guide delivery riders",
+      "colorHex": "#A855F7",
+      "guidebook": {
+        "tip": "Short directions: gēṭṭinŭ aṭuttŭ varū (come near the gate), sekyūriṭṭikkŭ koṭukkū.",
+        "phrases": [
+          {
+            "script": "ആരാണ് സംസാരിക്കുന്നത്?",
+            "transliteration": "Ārāṇŭ saṁsārikkunnatŭ?",
+            "meaning": "Who is speaking?"
+          },
+          {
+            "script": "കേൾക്കുന്നില്ല",
+            "transliteration": "Kēḷkkunnilla",
+            "meaning": "Can't hear you"
+          },
+          {
+            "script": "ഗേറ്റിനടുത്ത് വരൂ",
+            "transliteration": "Gēṭṭinaṭuttŭ varū",
+            "meaning": "Come near the gate"
+          },
+          {
+            "script": "താഴെ വരാം",
+            "transliteration": "Tāḻe varāṁ",
+            "meaning": "Coming down"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Phone Calls",
+          "description": "Core expressions for phone calls & deliveries",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്?",
+              "transliteration": "Halō, ārāṇŭ saṁsārikkunnatŭ?",
+              "ttsText": "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്?",
+              "options": [
+                "Hello, who is speaking?",
+                "I can't hear properly",
+                "I'll call in 5 minutes",
+                "Come near the main gate"
+              ],
+              "correctAnswer": "Hello, who is speaking?",
+              "explanation": "Polite opener."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'I can't hear properly'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ശരിക്ക് കേൾക്കുന്നില്ല",
+              "options": [
+                "ശരിക്ക് കേൾക്കുന്നില്ല (Śarikkŭ kēḷkkunnilla)",
+                "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്? (Halō, ārāṇŭ saṁsārikkunnatŭ?)",
+                "അഞ്ച് മിനിറ്റിൽ വിളിക്കാം (Añchŭ miniṭṭil viḷikkāṁ)",
+                "സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ (Sekyūriṭṭikkŭ koṭukkū)"
+              ],
+              "correctAnswer": "ശരിക്ക് കേൾക്കുന്നില്ല (Śarikkŭ kēḷkkunnilla)",
+              "explanation": "Bad network phrase."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്?",
+                  "right": "Hello, who is speaking?"
+                },
+                {
+                  "left": "ശരിക്ക് കേൾക്കുന്നില്ല",
+                  "right": "I can't hear properly"
+                },
+                {
+                  "left": "അഞ്ച് മിനിറ്റിൽ വിളിക്കാം",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "മെയിൻ ഗേറ്റിനടുത്ത് വരൂ",
+                  "right": "Come near the main gate"
+                }
+              ],
+              "correctAnswer": "{\"ഹലോ, ആരാണ് സംസാരിക്കുന്നത്?\": \"Hello, who is speaking?\", \"ശരിക്ക് കേൾക്കുന്നില്ല\": \"I can't hear properly\", \"അഞ്ച് മിനിറ്റിൽ വിളിക്കാം\": \"I'll call in 5 minutes\", \"മെയിൻ ഗേറ്റിനടുത്ത് വരൂ\": \"Come near the main gate\"}",
+              "explanation": "Short directions: gēṭṭinŭ aṭuttŭ varū (come near the gate), sekyūriṭṭikkŭ koṭukkū."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Deliveries",
+          "description": "Real-life practice for phone calls & deliveries",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "അഞ്ച് മിനിറ്റിൽ വിളിക്കാം",
+              "transliteration": "Añchŭ miniṭṭil viḷikkāṁ",
+              "ttsText": "അഞ്ച് മിനിറ്റിൽ വിളിക്കാം",
+              "options": [
+                "I'll call in 5 minutes",
+                "Come near the main gate",
+                "Please give it to security",
+                "I have paid online"
+              ],
+              "correctAnswer": "I'll call in 5 minutes",
+              "explanation": "Quick callback."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ",
+              "transliteration": "Sekyūriṭṭikkŭ koṭukkū",
+              "ttsText": "സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ",
+              "options": [
+                "Please give it to security",
+                "I have paid online",
+                "Hello, who is speaking?",
+                "I can't hear properly"
+              ],
+              "correctAnswer": "Please give it to security",
+              "explanation": "Easy drop-off."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I have paid online':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട്",
+              "options": [
+                "ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട് (Ōṇlain pē cheytiṭṭuṇṭŭ)",
+                "മെയിൻ ഗേറ്റിനടുത്ത് വരൂ (Meyin gēṭṭinaṭuttŭ varū)",
+                "ശരിക്ക് കേൾക്കുന്നില്ല (Śarikkŭ kēḷkkunnilla)",
+                "ഹലോ, ആരാണ് സംസാരിക്കുന്നത്? (Halō, ārāṇŭ saṁsārikkunnatŭ?)"
+              ],
+              "correctAnswer": "ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട് (Ōṇlain pē cheytiṭṭuṇṭŭ)",
+              "explanation": "Clear confirmation."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "അഞ്ച് മിനിറ്റിൽ വിളിക്കാം",
+                  "right": "I'll call in 5 minutes"
+                },
+                {
+                  "left": "മെയിൻ ഗേറ്റിനടുത്ത് വരൂ",
+                  "right": "Come near the main gate"
+                },
+                {
+                  "left": "സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ",
+                  "right": "Please give it to security"
+                },
+                {
+                  "left": "ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട്",
+                  "right": "I have paid online"
+                }
+              ],
+              "correctAnswer": "{\"അഞ്ച് മിനിറ്റിൽ വിളിക്കാം\": \"I'll call in 5 minutes\", \"മെയിൻ ഗേറ്റിനടുത്ത് വരൂ\": \"Come near the main gate\", \"സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ\": \"Please give it to security\", \"ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട്\": \"I have paid online\"}",
+              "explanation": "Great work mastering Unit 18!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 19,
+      "title": "Unit 19: Friends & Kerala Expressions",
+      "description": "Sound warm, fun, and natural with friends",
+      "colorHex": "#F97316",
+      "guidebook": {
+        "tip": "Classic friendly Malayalam: 'aṭipoḷi!' (awesome!), 'aḷiyā / machān' (bro/buddy), 'sāramilla' (no worries).",
+        "phrases": [
+          {
+            "script": "അടിപൊളി!",
+            "transliteration": "Aṭipoḷi!",
+            "meaning": "Awesome / Super!"
+          },
+          {
+            "script": "എന്തൊക്കെയുണ്ട്?",
+            "transliteration": "Entokkeyuṇṭŭ?",
+            "meaning": "What's up?"
+          },
+          {
+            "script": "വിഷമിക്കേണ്ട",
+            "transliteration": "Viṣamikkēṇṭa",
+            "meaning": "Don't worry"
+          },
+          {
+            "script": "തീർച്ചയായും",
+            "transliteration": "Tīrchchayāyuṁ",
+            "meaning": "Definitely"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Hanging Out",
+          "description": "Core expressions for friends & kerala expressions",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "ഇത് അടിപൊളിയാണ്!",
+              "transliteration": "Itŭ aṭipoḷiyāṇŭ!",
+              "ttsText": "ഇത് അടിപൊളിയാണ്!",
+              "options": [
+                "This is awesome!",
+                "Let's meet this evening",
+                "I will definitely come",
+                "Don't worry"
+              ],
+              "correctAnswer": "This is awesome!",
+              "explanation": "Iconic Kerala compliment."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Let's meet this evening'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "വൈകുന്നേരം കാണാം",
+              "options": [
+                "വൈകുന്നേരം കാണാം (Vaikunnēraṁ kāṇāṁ)",
+                "ഇത് അടിപൊളിയാണ്! (Itŭ aṭipoḷiyāṇŭ!)",
+                "തീർച്ചയായും വരാം (Tīrchchayāyuṁ varāṁ)",
+                "കണ്ടതിൽ സന്തോഷം (Kaṇṭatil santōṣaṁ)"
+              ],
+              "correctAnswer": "വൈകുന്നേരം കാണാം (Vaikunnēraṁ kāṇāṁ)",
+              "explanation": "'Vaikunnēraṁ' = evening."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "ഇത് അടിപൊളിയാണ്!",
+                  "right": "This is awesome!"
+                },
+                {
+                  "left": "വൈകുന്നേരം കാണാം",
+                  "right": "Let's meet this evening"
+                },
+                {
+                  "left": "തീർച്ചയായും വരാം",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "വിഷമിക്കേണ്ട",
+                  "right": "Don't worry"
+                }
+              ],
+              "correctAnswer": "{\"ഇത് അടിപൊളിയാണ്!\": \"This is awesome!\", \"വൈകുന്നേരം കാണാം\": \"Let's meet this evening\", \"തീർച്ചയായും വരാം\": \"I will definitely come\", \"വിഷമിക്കേണ്ട\": \"Don't worry\"}",
+              "explanation": "Classic friendly Malayalam: 'aṭipoḷi!' (awesome!), 'aḷiyā / machān' (bro/buddy), 'sāramilla' (no worries)."
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Warm Slang",
+          "description": "Real-life practice for friends & kerala expressions",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "തീർച്ചയായും വരാം",
+              "transliteration": "Tīrchchayāyuṁ varāṁ",
+              "ttsText": "തീർച്ചയായും വരാം",
+              "options": [
+                "I will definitely come",
+                "Don't worry",
+                "Nice meeting you",
+                "No problem at all"
+              ],
+              "correctAnswer": "I will definitely come",
+              "explanation": "Strong yes."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "കണ്ടതിൽ സന്തോഷം",
+              "transliteration": "Kaṇṭatil santōṣaṁ",
+              "ttsText": "കണ്ടതിൽ സന്തോഷം",
+              "options": [
+                "Nice meeting you",
+                "No problem at all",
+                "This is awesome!",
+                "Let's meet this evening"
+              ],
+              "correctAnswer": "Nice meeting you",
+              "explanation": "Warm parting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'No problem at all':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "കുഴപ്പമില്ല",
+              "options": [
+                "കുഴപ്പമില്ല (Kuḻappamilla)",
+                "വിഷമിക്കേണ്ട (Viṣamikkēṇṭa)",
+                "വൈകുന്നേരം കാണാം (Vaikunnēraṁ kāṇāṁ)",
+                "ഇത് അടിപൊളിയാണ്! (Itŭ aṭipoḷiyāṇŭ!)"
+              ],
+              "correctAnswer": "കുഴപ്പമില്ല (Kuḻappamilla)",
+              "explanation": "Everyday reply."
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "തീർച്ചയായും വരാം",
+                  "right": "I will definitely come"
+                },
+                {
+                  "left": "വിഷമിക്കേണ്ട",
+                  "right": "Don't worry"
+                },
+                {
+                  "left": "കണ്ടതിൽ സന്തോഷം",
+                  "right": "Nice meeting you"
+                },
+                {
+                  "left": "കുഴപ്പമില്ല",
+                  "right": "No problem at all"
+                }
+              ],
+              "correctAnswer": "{\"തീർച്ചയായും വരാം\": \"I will definitely come\", \"വിഷമിക്കേണ്ട\": \"Don't worry\", \"കണ്ടതിൽ സന്തോഷം\": \"Nice meeting you\", \"കുഴപ്പമില്ല\": \"No problem at all\"}",
+              "explanation": "Great work mastering Unit 19!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orderIndex": 20,
+      "title": "Unit 20: Opinions, Stories & Capstone",
+      "description": "Share opinions, tell stories, and celebrate Onam",
+      "colorHex": "#22C55E",
+      "guidebook": {
+        "tip": "Celebrate with 'Ōṇāśaṁsakaḷ!' — congrats on finishing all 20 units!",
+        "phrases": [
+          {
+            "script": "എന്റെ അഭിപ്രായത്തിൽ",
+            "transliteration": "Ente abhiprāyattil",
+            "meaning": "In my opinion"
+          },
+          {
+            "script": "നല്ല ആശയം",
+            "transliteration": "Nalla āśayaṁ",
+            "meaning": "Good idea"
+          },
+          {
+            "script": "വളരെ രസമായിരുന്നു",
+            "transliteration": "Vaḷare rasamāyirunnu",
+            "meaning": "It was so much fun"
+          },
+          {
+            "script": "ഓണാശംസകൾ!",
+            "transliteration": "Ōṇāśaṁsakaḷ!",
+            "meaning": "Happy Onam!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "orderIndex": 1,
+          "title": "Opinions & Tales",
+          "description": "Core expressions for opinions, stories & capstone",
+          "xpReward": 20,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this phrase mean?",
+              "targetScript": "എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ്",
+              "transliteration": "Ente abhiprāyattil itŭ nalla āśayamāṇŭ",
+              "ttsText": "എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ്",
+              "options": [
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?",
+                "It was so much fun",
+                "You speak Malayalam well"
+              ],
+              "correctAnswer": "In my opinion this is a good idea",
+              "explanation": "Fluent phrasing."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "How do you say 'Do you know what happened yesterday?'?",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ?",
+              "options": [
+                "ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ? (Innale entŭ sambhavichchennaṟiyāmō?)",
+                "എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ് (Ente abhiprāyattil itŭ nalla āśayamāṇŭ)",
+                "വളരെ രസമായിരുന്നു (Vaḷare rasamāyirunnu)",
+                "ഓണാശംസകൾ! (Ōṇāśaṁsakaḷ!)"
+              ],
+              "correctAnswer": "ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ? (Innale entŭ sambhavichchennaṟiyāmō?)",
+              "explanation": "Story opener."
+            },
+            {
+              "orderIndex": 3,
+              "type": "MATCH_PAIRS",
+              "promptText": "Match the phrases with their meanings",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ്",
+                  "right": "In my opinion this is a good idea"
+                },
+                {
+                  "left": "ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ?",
+                  "right": "Do you know what happened yesterday?"
+                },
+                {
+                  "left": "വളരെ രസമായിരുന്നു",
+                  "right": "It was so much fun"
+                },
+                {
+                  "left": "നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു",
+                  "right": "You speak Malayalam well"
+                }
+              ],
+              "correctAnswer": "{\"എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ്\": \"In my opinion this is a good idea\", \"ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ?\": \"Do you know what happened yesterday?\", \"വളരെ രസമായിരുന്നു\": \"It was so much fun\", \"നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു\": \"You speak Malayalam well\"}",
+              "explanation": "Celebrate with 'Ōṇāśaṁsakaḷ!' — congrats on finishing all 20 units!"
+            }
+          ]
+        },
+        {
+          "orderIndex": 2,
+          "title": "Culture Capstone",
+          "description": "Real-life practice for opinions, stories & capstone",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "orderIndex": 1,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "Translate this everyday expression:",
+              "targetScript": "വളരെ രസമായിരുന്നു",
+              "transliteration": "Vaḷare rasamāyirunnu",
+              "ttsText": "വളരെ രസമായിരുന്നു",
+              "options": [
+                "It was so much fun",
+                "You speak Malayalam well",
+                "Happy Onam!",
+                "I really love Kerala"
+              ],
+              "correctAnswer": "It was so much fun",
+              "explanation": "Great recap."
+            },
+            {
+              "orderIndex": 2,
+              "type": "TRANSLATE_TO_EN",
+              "promptText": "What does this mean in English?",
+              "targetScript": "ഓണാശംസകൾ!",
+              "transliteration": "Ōṇāśaṁsakaḷ!",
+              "ttsText": "ഓണാശംസകൾ!",
+              "options": [
+                "Happy Onam!",
+                "I really love Kerala",
+                "In my opinion this is a good idea",
+                "Do you know what happened yesterday?"
+              ],
+              "correctAnswer": "Happy Onam!",
+              "explanation": "Festival greeting."
+            },
+            {
+              "orderIndex": 3,
+              "type": "TRANSLATE_TO_TARGET",
+              "promptText": "Choose the right phrase for 'I really love Kerala':",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": "എനിക്ക് കേരളം വളരെ ഇഷ്ടമാണ്",
+              "options": [
+                "എനിക്ക് കേരളം വളരെ ഇഷ്ടമാണ് (Enikkŭ Kēraḷaṁ vaḷare iṣṭamāṇŭ)",
+                "നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു (Niṅṅaḷ Malayāḷaṁ nannāyi saṁsārikkunnu)",
+                "ഇന്നലെ എന്ത് സംഭവിച്ചെന്നറിയാമോ? (Innale entŭ sambhavichchennaṟiyāmō?)",
+                "എന്റെ അഭിപ്രായത്തിൽ ഇത് നല്ല ആശയമാണ് (Ente abhiprāyattil itŭ nalla āśayamāṇŭ)"
+              ],
+              "correctAnswer": "എനിക്ക് കേരളം വളരെ ഇഷ്ടമാണ് (Enikkŭ Kēraḷaṁ vaḷare iṣṭamāṇŭ)",
+              "explanation": "Capstone finale!"
+            },
+            {
+              "orderIndex": 4,
+              "type": "MATCH_PAIRS",
+              "promptText": "Quick review — match all 4 expressions",
+              "targetScript": null,
+              "transliteration": null,
+              "ttsText": null,
+              "options": [
+                {
+                  "left": "വളരെ രസമായിരുന്നു",
+                  "right": "It was so much fun"
+                },
+                {
+                  "left": "നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു",
+                  "right": "You speak Malayalam well"
+                },
+                {
+                  "left": "ഓണാശംസകൾ!",
+                  "right": "Happy Onam!"
+                },
+                {
+                  "left": "എനിക്ക് കേരളം വളരെ ഇഷ്ടമാണ്",
+                  "right": "I really love Kerala"
+                }
+              ],
+              "correctAnswer": "{\"വളരെ രസമായിരുന്നു\": \"It was so much fun\", \"നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു\": \"You speak Malayalam well\", \"ഓണാശംസകൾ!\": \"Happy Onam!\", \"എനിക്ക് കേരളം വളരെ ഇഷ്ടമാണ്\": \"I really love Kerala\"}",
+              "explanation": "Great work mastering Unit 20!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

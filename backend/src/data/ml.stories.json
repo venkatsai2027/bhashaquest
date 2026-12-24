@@ -1,0 +1,240 @@
+{
+  "languageCode": "ml",
+  "stories": [
+    {
+      "orderIndex": 1,
+      "title": "Evening Chaya in Kochi",
+      "nativeTitle": "കൊച്ചിയിലെ ചായ",
+      "subtitle": "Order tea and snacks smoothly",
+      "emoji": "☕",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Arun",
+          "avatar": "👨🏽",
+          "script": "നമസ്കാരം! ഒരു ചായ തരൂ.",
+          "transliteration": "Namaskāram! Oru chāya tarū.",
+          "translation": "Hello! Please give one tea."
+        },
+        {
+          "speaker": "Vendor",
+          "avatar": "🧑🏽‍🍳",
+          "script": "മധുരം കുറച്ചു മതിയോ?",
+          "transliteration": "Madhuraṁ kuṟachchŭ matiyō?",
+          "translation": "Is less sugar enough?",
+          "question": {
+            "prompt": "What does the vendor ask?",
+            "options": [
+              "Sugar level",
+              "Spice level"
+            ],
+            "correctAnswer": "Sugar level"
+          }
+        },
+        {
+          "speaker": "Arun",
+          "avatar": "👨🏽",
+          "script": "അതെ ചേട്ടാ, നന്ദി!",
+          "transliteration": "Ate chēṭṭā, nandi!",
+          "translation": "Yes brother, thank you!",
+          "question": {
+            "prompt": "How does Arun reply?",
+            "options": [
+              "Yes, thank you",
+              "No"
+            ],
+            "correctAnswer": "Yes, thank you"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Auto to Marine Drive",
+      "nativeTitle": "മറൈൻ ഡ്രൈവിലേക്ക് ഓട്ടോ",
+      "subtitle": "Give clear directions",
+      "emoji": "🛺",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "ചേട്ടാ, നേരെ പോയി ഇടത്തോട്ട് തിരിയൂ.",
+          "transliteration": "Chēṭṭā, nēre pōyi iṭattōṭṭŭ tiriyū.",
+          "translation": "Brother, go straight and turn left."
+        },
+        {
+          "speaker": "Driver",
+          "avatar": "🚕",
+          "script": "ശരി, ഇവിടെ നിർത്തട്ടെ?",
+          "transliteration": "Śari, iviṭe nirttaṭṭe?",
+          "translation": "Okay, shall I stop here?",
+          "question": {
+            "prompt": "Which turn does Meera request?",
+            "options": [
+              "Left",
+              "Right"
+            ],
+            "correctAnswer": "Left"
+          }
+        },
+        {
+          "speaker": "Meera",
+          "avatar": "👩🏽",
+          "script": "അതെ, നന്ദി!",
+          "transliteration": "Ate, nandi!",
+          "translation": "Yes, thank you!",
+          "question": {
+            "prompt": "Did they arrive?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Office Break",
+      "nativeTitle": "ഓഫീസ് ചായ ബ്രേക്ക്",
+      "subtitle": "Chat with a colleague",
+      "emoji": "💼",
+      "xpReward": 30,
+      "dialogue": [
+        {
+          "speaker": "Dev",
+          "avatar": "👨🏽",
+          "script": "ഭക്ഷണം കഴിച്ചോ?",
+          "transliteration": "Bhakṣaṇaṁ kaḻichchō?",
+          "translation": "Did you eat?"
+        },
+        {
+          "speaker": "Anju",
+          "avatar": "🧑🏽",
+          "script": "ഇല്ല, നമുക്ക് ചായ കുടിക്കാം?",
+          "transliteration": "Illa, namukkŭ chāya kuṭikkāṁ?",
+          "translation": "No, shall we have tea?",
+          "question": {
+            "prompt": "What does Anju suggest?",
+            "options": [
+              "Tea",
+              "Sleep"
+            ],
+            "correctAnswer": "Tea"
+          }
+        },
+        {
+          "speaker": "Dev",
+          "avatar": "👨🏽",
+          "script": "തീർച്ചയായും!",
+          "transliteration": "Tīrchchayāyuṁ!",
+          "translation": "Definitely!",
+          "question": {
+            "prompt": "Does Dev agree?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "correctAnswer": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Delivery at the Gate",
+      "nativeTitle": "ഗേറ്റിനടുത്ത് ഡെലിവറി",
+      "subtitle": "Guide a rider on the phone",
+      "emoji": "🛵",
+      "xpReward": 35,
+      "dialogue": [
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "സർ, ഞാൻ ഗേറ്റിനടുത്താണ്.",
+          "transliteration": "Sar, ñān gēṭṭinaṭuttāṇŭ.",
+          "translation": "Sir, I am near the gate."
+        },
+        {
+          "speaker": "Nikhil",
+          "avatar": "🧑🏽",
+          "script": "സെക്യൂരിറ്റിക്ക് കൊടുക്കൂ, ഓൺലൈൻ പേ ചെയ്തിട്ടുണ്ട്.",
+          "transliteration": "Sekyūriṭṭikkŭ koṭukkū, ōṇlain pē cheytiṭṭuṇṭŭ.",
+          "translation": "Give to security, I paid online.",
+          "question": {
+            "prompt": "How did Nikhil pay?",
+            "options": [
+              "Online",
+              "Cash"
+            ],
+            "correctAnswer": "Online"
+          }
+        },
+        {
+          "speaker": "Rider",
+          "avatar": "👨🏽",
+          "script": "ശരി സർ, നന്ദി!",
+          "transliteration": "Śari sar, nandi!",
+          "translation": "Okay sir, thanks!",
+          "question": {
+            "prompt": "Who gets the order?",
+            "options": [
+              "Security",
+              "Nobody"
+            ],
+            "correctAnswer": "Security"
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Onam Wishes",
+      "nativeTitle": "ഓണാശംസകൾ",
+      "subtitle": "Celebrate Onam in Malayalam",
+      "emoji": "🎉",
+      "xpReward": 40,
+      "dialogue": [
+        {
+          "speaker": "Diya",
+          "avatar": "👨🏽",
+          "script": "ഓണാശംസകൾ! എന്തൊക്കെയുണ്ട്?",
+          "transliteration": "Ōṇāśaṁsakaḷ! Entokkeyuṇṭŭ?",
+          "translation": "Happy Onam! What's up?"
+        },
+        {
+          "speaker": "Venkat",
+          "avatar": "🧑🏽",
+          "script": "നിങ്ങൾക്കും ആശംസകൾ! സദ്യ അടിപൊളിയാണ്!",
+          "transliteration": "Niṅṅaḷkkuṁ āśaṁsakaḷ! Sadya aṭipoḷiyāṇŭ!",
+          "translation": "Same to you! The feast is awesome!",
+          "question": {
+            "prompt": "What does Venkat compliment?",
+            "options": [
+              "The Onam feast",
+              "The road"
+            ],
+            "correctAnswer": "The Onam feast"
+          }
+        },
+        {
+          "speaker": "Diya",
+          "avatar": "👨🏽",
+          "script": "നിങ്ങൾ മലയാളം നന്നായി സംസാരിക്കുന്നു!",
+          "transliteration": "Niṅṅaḷ Malayāḷaṁ nannāyi saṁsārikkunnu!",
+          "translation": "You speak Malayalam really well!",
+          "question": {
+            "prompt": "What does Diya say?",
+            "options": [
+              "You speak well",
+              "Try later"
+            ],
+            "correctAnswer": "You speak well"
+          }
+        }
+      ]
+    }
+  ]
+}
