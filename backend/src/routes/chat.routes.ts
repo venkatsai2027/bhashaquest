@@ -13,6 +13,7 @@ import {
   purgeExpiredChatMessages,
 } from '../services/chatCrypto.service';
 import { getShinobiRank } from '../services/shinobiRank.service';
+import { sendExpoPush } from '../services/push.service';
 
 export const chatRouter = Router();
 
@@ -92,6 +93,7 @@ async function resolveFriendForChat(currentUserId: string, username: string) {
       username: true,
       displayName: true,
       nativeLanguage: true,
+      expoPushToken: true,
       avatarKey: true,
       avatarUrl: true,
       xp: true,
@@ -400,6 +402,23 @@ chatRouter.post(
         },
       });
 
+      const sender = await prisma.user.findUnique({
+        where: { id: userId },
+        select: { username: true, displayName: true },
+      });
+      void sendExpoPush({
+        to: friend.expoPushToken,
+        title: `💬 ${sender?.displayName || 'Your friend'}`,
+        body: 'Sent you an encrypted 30-min message 🔒',
+        channelId: 'messages',
+        priority: 'high',
+        data: {
+          screen: 'Chat',
+          username: sender?.username || '',
+          displayName: sender?.displayName || '',
+        },
+      });
+
       res.status(201).json({
         id: created.id,
         fromMe: true,
@@ -467,6 +486,23 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
           iv: encrypted.iv,
           authTag: encrypted.authTag,
           expiresAt: new Date(now.getTime() + CHAT_TTL_MS),
+        },
+      });
+
+      const caller = await prisma.user.findUnique({
+        where: { id: userId },
+        select: { username: true, displayName: true },
+      });
+      void sendExpoPush({
+        to: friend.expoPushToken,
+        title: `📞 Voice Call from ${caller?.displayName || 'Your friend'}`,
+        body: 'Tap to join your private BhashaQuest voice practice call!',
+        channelId: 'calls',
+        priority: 'high',
+        data: {
+          screen: 'Chat',
+          username: caller?.username || '',
+          displayName: caller?.displayName || '',
         },
       });
     }

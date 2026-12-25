@@ -5,6 +5,7 @@ import { validateBody } from '../middleware/validate';
 import { followFriendSchema } from '../validators/schemas';
 import { AppError } from '../middleware/errorHandler';
 import { getShinobiRank } from '../services/shinobiRank.service';
+import { sendExpoPush } from '../services/push.service';
 
 export const socialRouter = Router();
 
@@ -150,7 +151,7 @@ socialRouter.post(
     try {
       const target = await prisma.user.findUnique({
         where: { username: req.body.username },
-        select: { id: true, username: true, displayName: true },
+        select: { id: true, username: true, displayName: true, expoPushToken: true },
       });
 
       if (!target) {
@@ -169,6 +170,19 @@ socialRouter.post(
           followerId: req.user!.sub,
           followingId: target.id,
         },
+      });
+
+      const me = await prisma.user.findUnique({
+        where: { id: req.user!.sub },
+        select: { username: true, displayName: true },
+      });
+      void sendExpoPush({
+        to: target.expoPushToken,
+        title: '🎉 New Shinobi Friend!',
+        body: `${me?.displayName || 'A learner'} (@${me?.username || ''}) started following you on BhashaQuest.`,
+        channelId: 'social',
+        priority: 'default',
+        data: { screen: 'Friends' },
       });
 
       res.status(201).json({

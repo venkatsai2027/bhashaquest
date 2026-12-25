@@ -1,12 +1,13 @@
 import React from 'react';
 import { ActivityIndicator, View } from 'react-native';
-import { NavigationContainer, DarkTheme, DefaultTheme } from '@react-navigation/native';
+import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { AuthProvider, useAuth } from './src/context/AuthContext';
 import { ThemeProvider, useTheme } from './src/context/ThemeContext';
 import { useOtaUpdates } from './src/hooks/useOtaUpdates';
+import { usePushNotifications } from './src/hooks/usePushNotifications';
 import { AuthScreen } from './src/screens/AuthScreen';
 import { MainTabsScreen } from './src/screens/MainTabsScreen';
 import { LessonScreen } from './src/screens/LessonScreen';
@@ -22,7 +23,9 @@ const Stack = createNativeStackNavigator();
 function RootNavigator() {
   const { user, loading } = useAuth();
   const { palette, isDark } = useTheme();
+  const navigationRef = useNavigationContainerRef();
   useOtaUpdates();
+  usePushNotifications(Boolean(user), navigationRef);
 
   if (loading) {
     return (
@@ -52,7 +55,7 @@ function RootNavigator() {
   };
 
   return (
-    <NavigationContainer theme={navTheme}>
+    <NavigationContainer ref={navigationRef} theme={navTheme}>
       <StatusBar style={isDark ? 'light' : 'dark'} />
       <Stack.Navigator
         screenOptions={{

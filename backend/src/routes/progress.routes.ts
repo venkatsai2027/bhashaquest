@@ -325,3 +325,22 @@ progressRouter.get('/leaderboard', requireAuth, async (req, res, next) => {
     next(err);
   }
 });
+
+progressRouter.post('/push-token', requireAuth, async (req, res, next) => {
+  try {
+    const rawToken = typeof req.body?.token === 'string' ? req.body.token.trim() : '';
+    if (!rawToken || rawToken.length > 256) {
+      res.status(400).json({ error: 'Invalid push token' });
+      return;
+    }
+
+    await prisma.user.update({
+      where: { id: req.user!.sub },
+      data: { expoPushToken: rawToken },
+    });
+
+    res.json({ saved: true });
+  } catch (err) {
+    next(err);
+  }
+});
