@@ -9,9 +9,9 @@ import {
 } from 'react-native';
 import { RouteProp, useNavigation, useRoute } from '@react-navigation/native';
 import { apiClient } from '../services/apiClient';
+import { useTheme } from '../context/ThemeContext';
 import { LessonDetail } from '../types';
 import { ExerciseCard } from '../components/ExerciseCard';
-import { colors } from '../theme/colors';
 
 type Params = {
   Lesson: { lessonId: string; title: string; mode?: 'lesson' | 'mistakes' };
@@ -30,9 +30,19 @@ interface CompletionSummary {
   accuracy: number;
 }
 
+const LANG_CHEERS: Record<string, { correct: string; awesome: string }> = {
+  'kn-IN': { correct: 'ಸರಿ!', awesome: 'ಅದ್ಭುತ! (Adbhuta — Awesome!)' },
+  'te-IN': { correct: 'సరి!', awesome: 'అద్భుతం! (Adbhutam — Awesome!)' },
+  'ta-IN': { correct: 'சரி!', awesome: 'அருமை! (Arumai — Awesome!)' },
+  'hi-IN': { correct: 'सही!', awesome: 'शानदार! (Shāndār — Awesome!)' },
+  'ml-IN': { correct: 'ശരി!', awesome: 'അടിപൊളി! (Aḍipoḷi — Awesome!)' },
+  'mr-IN': { correct: 'बरोबर!', awesome: 'छान! (Chān — Awesome!)' },
+};
+
 export const LessonScreen: React.FC = () => {
   const route = useRoute<RouteProp<Params, 'Lesson'>>();
   const navigation = useNavigation();
+  const { palette } = useTheme();
   const isMistakeMode = route.params.mode === 'mistakes';
 
   const [lesson, setLesson] = useState<LessonDetail | null>(null);
@@ -62,43 +72,71 @@ export const LessonScreen: React.FC = () => {
 
   if (!lesson) {
     return (
-      <View style={styles.centered}>
-        <ActivityIndicator size="large" color={colors.primary} />
+      <View style={[styles.centered, { backgroundColor: palette.background }]}>
+        <ActivityIndicator size="large" color={palette.primary} />
       </View>
     );
   }
 
+  const cheer = LANG_CHEERS[lesson.ttsLocale] || {
+    correct: 'Correct!',
+    awesome: 'Awesome work!',
+  };
+
   if (summary) {
     return (
-      <View style={styles.celebrateContainer}>
+      <View style={[styles.celebrateContainer, { backgroundColor: palette.background }]}>
         <Text style={styles.celebrateEmoji}>{isMistakeMode ? '💪' : '🎉'}</Text>
-        <Text style={styles.celebrateTitle}>
+        <Text style={[styles.celebrateTitle, { color: palette.gold }]}>
           {isMistakeMode ? 'Mistakes Reviewed!' : 'Lesson Complete!'}
         </Text>
-        <Text style={styles.celebrateSub}>ಅದ್ಭುತ! (Adbhuta — Awesome!)</Text>
+        <Text style={[styles.celebrateSub, { color: palette.textSecondary }]}>
+          {cheer.awesome}
+        </Text>
 
         <View style={styles.summaryRow}>
-          <View style={[styles.summaryBox, { borderColor: colors.gold }]}>
-            <Text style={[styles.summaryVal, { color: colors.goldDark }]}>+{summary.xpEarned}</Text>
-            <Text style={styles.summaryLabel}>TOTAL XP</Text>
+          <View
+            style={[
+              styles.summaryBox,
+              { borderColor: palette.gold, backgroundColor: palette.surfaceElevated },
+            ]}
+          >
+            <Text style={[styles.summaryVal, { color: palette.gold }]}>+{summary.xpEarned}</Text>
+            <Text style={[styles.summaryLabel, { color: palette.textSecondary }]}>TOTAL XP</Text>
           </View>
-          <View style={[styles.summaryBox, { borderColor: colors.primary }]}>
-            <Text style={[styles.summaryVal, { color: colors.primaryDark }]}>
+          <View
+            style={[
+              styles.summaryBox,
+              { borderColor: palette.primary, backgroundColor: palette.surfaceElevated },
+            ]}
+          >
+            <Text style={[styles.summaryVal, { color: palette.primary }]}>
               {summary.accuracy}%
             </Text>
-            <Text style={styles.summaryLabel}>ACCURACY</Text>
+            <Text style={[styles.summaryLabel, { color: palette.textSecondary }]}>ACCURACY</Text>
           </View>
           {!isMistakeMode ? (
-            <View style={[styles.summaryBox, { borderColor: colors.blue }]}>
-              <Text style={[styles.summaryVal, { color: colors.blueDark }]}>
+            <View
+              style={[
+                styles.summaryBox,
+                { borderColor: palette.blue, backgroundColor: palette.surfaceElevated },
+              ]}
+            >
+              <Text style={[styles.summaryVal, { color: palette.blue }]}>
                 +{summary.gemsEarned} 💎
               </Text>
-              <Text style={styles.summaryLabel}>GEMS</Text>
+              <Text style={[styles.summaryLabel, { color: palette.textSecondary }]}>GEMS</Text>
             </View>
           ) : null}
         </View>
 
-        <Pressable style={styles.celebrateBtn} onPress={() => navigation.goBack()}>
+        <Pressable
+          style={[
+            styles.celebrateBtn,
+            { backgroundColor: palette.primary, borderBottomColor: palette.primaryDark },
+          ]}
+          onPress={() => navigation.goBack()}
+        >
           <Text style={styles.actionBtnText}>CONTINUE</Text>
         </Pressable>
       </View>
@@ -164,12 +202,17 @@ export const LessonScreen: React.FC = () => {
   };
 
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, { backgroundColor: palette.background }]}>
       <View style={styles.topRow}>
-        <View style={styles.progressTrack}>
-          <View style={[styles.progressFill, { width: `${progressPct}%` }]} />
+        <View style={[styles.progressTrack, { backgroundColor: palette.surfaceMuted }]}>
+          <View
+            style={[
+              styles.progressFill,
+              { width: `${progressPct}%`, backgroundColor: palette.primary },
+            ]}
+          />
         </View>
-        <Text style={styles.heartsText}>
+        <Text style={[styles.heartsText, { color: palette.danger }]}>
           {isMistakeMode ? '🛡️ Practice' : `❤️ ${hearts}`}
         </Text>
       </View>
@@ -186,24 +229,31 @@ export const LessonScreen: React.FC = () => {
         <View
           style={[
             styles.feedbackBox,
-            { backgroundColor: feedback.correct ? colors.secondaryLight : colors.dangerLight },
+            {
+              backgroundColor: feedback.correct ? palette.successBg : palette.dangerBg,
+              borderColor: feedback.correct ? palette.primary : palette.danger,
+            },
           ]}
         >
           <Text
             style={[
               styles.feedbackTitle,
-              { color: feedback.correct ? colors.secondary : colors.danger },
+              { color: feedback.correct ? palette.primary : palette.danger },
             ]}
           >
-            {feedback.correct ? 'Correct! ಸರಿ!' : `Not quite — Answer: ${feedback.correctAnswer}`}
+            {feedback.correct
+              ? `Correct! ${cheer.correct}`
+              : `Not quite — Answer: ${feedback.correctAnswer}`}
           </Text>
-          <Text style={styles.feedbackText}>{feedback.explanation}</Text>
+          <Text style={[styles.feedbackText, { color: palette.textPrimary }]}>
+            {feedback.explanation}
+          </Text>
           <Pressable
             style={[
               styles.actionBtn,
               {
-                backgroundColor: feedback.correct ? colors.primary : colors.danger,
-                borderBottomColor: feedback.correct ? colors.primaryDark : '#C62828',
+                backgroundColor: feedback.correct ? palette.primary : palette.danger,
+                borderBottomColor: feedback.correct ? palette.primaryDark : '#C62828',
               },
             ]}
             onPress={handleNext}
@@ -215,7 +265,13 @@ export const LessonScreen: React.FC = () => {
         </View>
       ) : (
         <Pressable
-          style={[styles.actionBtn, !selected && styles.actionBtnDisabled]}
+          style={[
+            styles.actionBtn,
+            {
+              backgroundColor: selected ? palette.primary : palette.locked,
+              borderBottomColor: selected ? palette.primaryDark : palette.lockedDark,
+            },
+          ]}
           disabled={!selected || checking}
           onPress={handleCheck}
         >
@@ -227,42 +283,37 @@ export const LessonScreen: React.FC = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: colors.background, padding: 16 },
+  container: { flex: 1, padding: 16 },
   centered: { flex: 1, justifyContent: 'center', alignItems: 'center' },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 },
   progressTrack: {
     flex: 1,
     height: 12,
-    backgroundColor: colors.border,
     borderRadius: 8,
     overflow: 'hidden',
   },
-  progressFill: { height: '100%', backgroundColor: colors.primary },
-  heartsText: { fontSize: 15, fontWeight: '900', color: colors.danger },
-  feedbackBox: { padding: 16, borderRadius: 16, gap: 8 },
-  feedbackTitle: { fontSize: 17, fontWeight: '800' },
-  feedbackText: { fontSize: 14, color: colors.textPrimary, marginBottom: 8 },
+  progressFill: { height: '100%' },
+  heartsText: { fontSize: 15, fontWeight: '900' },
+  feedbackBox: { padding: 16, borderRadius: 16, gap: 8, borderWidth: 1.5 },
+  feedbackTitle: { fontSize: 17, fontWeight: '900' },
+  feedbackText: { fontSize: 14, marginBottom: 8 },
   actionBtn: {
-    backgroundColor: colors.primary,
     borderBottomWidth: 4,
-    borderBottomColor: colors.primaryDark,
     padding: 16,
     borderRadius: 14,
     alignItems: 'center',
   },
-  actionBtnDisabled: { backgroundColor: '#D7CCC8', borderBottomColor: '#BCAAA4' },
   actionBtnText: { color: '#FFF', fontSize: 16, fontWeight: '800', letterSpacing: 0.6 },
   celebrateContainer: {
     flex: 1,
-    backgroundColor: colors.background,
     justifyContent: 'center',
     alignItems: 'center',
     padding: 24,
     gap: 12,
   },
   celebrateEmoji: { fontSize: 64 },
-  celebrateTitle: { fontSize: 28, fontWeight: '900', color: colors.goldDark },
-  celebrateSub: { fontSize: 16, color: colors.textSecondary, marginBottom: 18 },
+  celebrateTitle: { fontSize: 28, fontWeight: '900' },
+  celebrateSub: { fontSize: 16, marginBottom: 18, textAlign: 'center' },
   summaryRow: { flexDirection: 'row', gap: 10, width: '100%', marginBottom: 26 },
   summaryBox: {
     flex: 1,
@@ -270,15 +321,12 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     padding: 14,
     alignItems: 'center',
-    backgroundColor: colors.surface,
   },
   summaryVal: { fontSize: 20, fontWeight: '900' },
-  summaryLabel: { fontSize: 11, fontWeight: '800', color: colors.textSecondary, marginTop: 4 },
+  summaryLabel: { fontSize: 11, fontWeight: '800', marginTop: 4 },
   celebrateBtn: {
     width: '100%',
-    backgroundColor: colors.primary,
     borderBottomWidth: 4,
-    borderBottomColor: colors.primaryDark,
     padding: 16,
     borderRadius: 14,
     alignItems: 'center',

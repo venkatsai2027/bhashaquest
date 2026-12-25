@@ -30,6 +30,7 @@ publicProfileRouter.get('/:username', async (req, res, next) => {
         username: true,
         displayName: true,
         bio: true,
+        nativeLanguage: true,
         avatarKey: true,
         avatarUrl: true,
         favoriteSongTitle: true,

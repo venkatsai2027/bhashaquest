@@ -6,6 +6,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { AuthProvider, useAuth } from './src/context/AuthContext';
 import { ThemeProvider, useTheme } from './src/context/ThemeContext';
+import { useOtaUpdates } from './src/hooks/useOtaUpdates';
 import { AuthScreen } from './src/screens/AuthScreen';
 import { MainTabsScreen } from './src/screens/MainTabsScreen';
 import { LessonScreen } from './src/screens/LessonScreen';
@@ -20,6 +21,7 @@ const Stack = createNativeStackNavigator();
 function RootNavigator() {
   const { user, loading } = useAuth();
   const { palette, isDark } = useTheme();
+  useOtaUpdates();
 
   if (loading) {
     return (
@@ -76,7 +78,7 @@ function RootNavigator() {
             <Stack.Screen
               name="Story"
               component={StoryScreen}
-              options={({ route }: any) => ({ title: route.params?.title || 'Kannada Story' })}
+              options={({ route }: any) => ({ title: route.params?.title || 'Story' })}
             />
             <Stack.Screen name="Shop" component={ShopScreen} options={{ title: 'Gem Shop' }} />
             <Stack.Screen name="Settings" component={SettingsScreen} options={{ title: 'Settings' }} />

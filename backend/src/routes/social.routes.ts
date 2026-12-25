@@ -8,6 +8,66 @@ import { getShinobiRank } from '../services/shinobiRank.service';
 
 export const socialRouter = Router();
 
+// Instagram-style live dynamic user search by partial username or display name
+socialRouter.get('/search', requireAuth, async (req, res, next) => {
+  try {
+    const userId = req.user!.sub;
+    const rawQ = String(req.query.q ?? '').trim().replace(/^@/, '');
+    if (rawQ.length < 1) {
+      res.json({ users: [] });
+      return;
+    }
+
+    const [matches, myFollows] = await Promise.all([
+      prisma.user.findMany({
+        where: {
+          id: { not: userId },
+          OR: [
+            { username: { contains: rawQ, mode: 'insensitive' } },
+            { displayName: { contains: rawQ, mode: 'insensitive' } },
+          ],
+        },
+        orderBy: { xp: 'desc' },
+        take: 15,
+        select: {
+          id: true,
+          username: true,
+          displayName: true,
+          nativeLanguage: true,
+          bio: true,
+          avatarKey: true,
+          avatarUrl: true,
+          xp: true,
+          currentStreak: true,
+        },
+      }),
+      prisma.friendship.findMany({
+        where: { followerId: userId },
+        select: { followingId: true },
+      }),
+    ]);
+
+    const followingSet = new Set(myFollows.map((f) => f.followingId));
+
+    res.json({
+      users: matches.map((u) => ({
+        username: u.username,
+        displayName: u.displayName,
+        nativeLanguage: u.nativeLanguage,
+        bio: u.bio,
+        avatarKey: u.avatarKey,
+        avatarUrl: u.avatarUrl,
+        xp: u.xp,
+        currentStreak: u.currentStreak,
+        isFollowing: followingSet.has(u.id),
+        shinobiRank: getShinobiRank(u.xp),
+      })),
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+
 socialRouter.get('/friends', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
@@ -21,6 +81,7 @@ socialRouter.get('/friends', requireAuth, async (req, res, next) => {
               id: true,
               username: true,
               displayName: true,
+              nativeLanguage: true,
               bio: true,
               avatarKey: true,
               avatarUrl: true,
@@ -57,6 +118,7 @@ socialRouter.get('/friends', requireAuth, async (req, res, next) => {
       following: followingRows.map((r) => ({
         username: r.following.username,
         displayName: r.following.displayName,
+        nativeLanguage: r.following.nativeLanguage,
         bio: r.following.bio,
         avatarKey: r.following.avatarKey,
         avatarUrl: r.following.avatarUrl,
@@ -92,7 +154,7 @@ socialRouter.post(
       });
 
       if (!target) {
-        throw new AppError(404, `No learner found with username @${req.body.username}`);
+        throw new AppError(404, `No learner found with username "${req.body.username}"`);
       }
       if (target.id === req.user!.sub) {
         throw new AppError(400, 'You cannot follow yourself');
@@ -100,10 +162,7 @@ socialRouter.post(
 
       await prisma.friendship.upsert({
         where: {
-          followerId_followingId: {
-            followerId: req.user!.sub,
-            followingId: target.id,
-          },
+          followerId_followingId: { followerId: req.user!.sub, followingId: target.id },
         },
         update: {},
         create: {
@@ -113,7 +172,7 @@ socialRouter.post(
       });
 
       res.status(201).json({
-        message: `You are now following ${target.displayName} (@${target.username})!`,
+        message: `Now following ${target.displayName} (@${target.username})`,
       });
     } catch (err) {
       next(err);
@@ -121,20 +180,17 @@ socialRouter.post(
   }
 );
 
-socialRouter.delete('/unfollow/:username', requireAuth, async (req, res, next) => {
+socialRouter.delete('/follow/:username', requireAuth, async (req, res, next) => {
   try {
     const target = await prisma.user.findUnique({
       where: { username: String(req.params.username) },
       select: { id: true },
     });
-    if (!target) {
-      throw new AppError(404, 'User not found');
+    if (target) {
+      await prisma.friendship.deleteMany({
+        where: { followerId: req.user!.sub, followingId: target.id },
+      });
     }
-
-    await prisma.friendship.deleteMany({
-      where: { followerId: req.user!.sub, followingId: target.id },
-    });
-
     res.status(204).send();
   } catch (err) {
     next(err);

@@ -5,34 +5,51 @@ import {
   KeyboardAvoidingView,
   Platform,
   Pressable,
+  ScrollView,
   StyleSheet,
   Text,
   TextInput,
   View,
 } from 'react-native';
 import { useAuth } from '../context/AuthContext';
-import { colors } from '../theme/colors';
+import { useTheme } from '../context/ThemeContext';
 
 export const AuthScreen: React.FC = () => {
   const { login, register } = useAuth();
+  const { palette, isDark, toggleTheme } = useTheme();
   const [isRegister, setIsRegister] = useState(false);
   const [email, setEmail] = useState('');
   const [username, setUsername] = useState('');
   const [displayName, setDisplayName] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async () => {
+    if (!email.trim() || !password) {
+      Alert.alert('Missing details', 'Please enter your email and password.');
+      return;
+    }
+    if (isRegister && (!displayName.trim() || !username.trim())) {
+      Alert.alert('Missing details', 'Please enter your display name and username.');
+      return;
+    }
     setSubmitting(true);
     try {
       if (isRegister) {
-        await register({ email, username, displayName, password });
+        await register({
+          email: email.trim(),
+          username: username.trim(),
+          displayName: displayName.trim(),
+          password,
+        });
       } else {
-        await login(email, password);
+        await login(email.trim(), password);
       }
     } catch (err: any) {
       const msg =
         err?.response?.data?.error ||
+        err?.message ||
         'Authentication failed. Check your details and network connection.';
       Alert.alert('Unable to continue', msg);
     } finally {
@@ -40,126 +57,253 @@ export const AuthScreen: React.FC = () => {
     }
   };
 
+  const inputStyle = [
+    styles.input,
+    {
+      backgroundColor: palette.surfaceMuted,
+      borderColor: palette.border,
+      color: palette.textPrimary,
+    },
+  ];
+
   return (
     <KeyboardAvoidingView
-      style={styles.container}
+      style={[styles.container, { backgroundColor: palette.background }]}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
-      <View style={styles.card}>
-        <Text style={styles.brand}>BhashaQuest</Text>
-        <Text style={styles.tagline}>ಕನ್ನಡ ಕಲಿಯಿರಿ • Learn Indian Languages</Text>
-
-        {isRegister && (
-          <>
-            <TextInput
-              style={styles.input}
-              placeholder="Display Name (e.g., Asha)"
-              value={displayName}
-              onChangeText={setDisplayName}
-              autoCapitalize="words"
-            />
-            <TextInput
-              style={styles.input}
-              placeholder="Username (letters, numbers, _)"
-              value={username}
-              onChangeText={setUsername}
-              autoCapitalize="none"
-            />
-          </>
-        )}
-
-        <TextInput
-          style={styles.input}
-          placeholder="Email address"
-          value={email}
-          onChangeText={setEmail}
-          keyboardType="email-address"
-          autoCapitalize="none"
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Password (10+ chars, Aa1!)"
-          value={password}
-          onChangeText={setPassword}
-          secureTextEntry
-        />
-
-        <Pressable style={styles.primaryBtn} onPress={handleSubmit} disabled={submitting}>
-          {submitting ? (
-            <ActivityIndicator color="#FFF" />
-          ) : (
-            <Text style={styles.primaryBtnText}>
-              {isRegister ? 'Create Account' : 'Sign In'}
-            </Text>
-          )}
-        </Pressable>
-
-        <Pressable onPress={() => setIsRegister((prev) => !prev)} style={styles.toggleBtn}>
-          <Text style={styles.toggleText}>
-            {isRegister
-              ? 'Already have an account? Sign In'
-              : 'New to BhashaQuest? Create an account'}
+      <ScrollView
+        contentContainerStyle={styles.scrollContent}
+        keyboardShouldPersistTaps="handled"
+        showsVerticalScrollIndicator={false}
+      >
+        <Pressable
+          style={[
+            styles.themeToggle,
+            { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+          ]}
+          onPress={toggleTheme}
+        >
+          <Text style={[styles.themeToggleText, { color: palette.textPrimary }]}>
+            {isDark ? '☀️ Light' : '🌙 Dark'}
           </Text>
         </Pressable>
-      </View>
+
+        <View
+          style={[
+            styles.card,
+            { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+          ]}
+        >
+          <Text style={styles.logoEmoji}>🔥</Text>
+          <Text style={[styles.brand, { color: palette.primary }]}>BhashaQuest</Text>
+          <Text style={[styles.tagline, { color: palette.textSecondary }]}>
+            Master 6 Indian Languages • Shinobi Path
+          </Text>
+          <View
+            style={[
+              styles.langStrip,
+              { backgroundColor: palette.surface, borderColor: palette.border },
+            ]}
+          >
+            <Text style={[styles.langStripText, { color: palette.accent }]}>
+              ಕನ್ನಡ • తెలుగు • தமிழ் • हिन्दी • മലയാളം • मराठी
+            </Text>
+          </View>
+
+          {isRegister && (
+            <>
+              <Text style={[styles.label, { color: palette.textSecondary }]}>Display Name</Text>
+              <TextInput
+                style={inputStyle}
+                placeholder="e.g. Venkat"
+                placeholderTextColor={palette.textSecondary}
+                value={displayName}
+                onChangeText={setDisplayName}
+                autoCapitalize="words"
+              />
+
+              <Text style={[styles.label, { color: palette.textSecondary }]}>Username</Text>
+              <TextInput
+                style={inputStyle}
+                placeholder="letters, numbers, underscore"
+                placeholderTextColor={palette.textSecondary}
+                value={username}
+                onChangeText={setUsername}
+                autoCapitalize="none"
+              />
+            </>
+          )}
+
+          <Text style={[styles.label, { color: palette.textSecondary }]}>Email Address</Text>
+          <TextInput
+            style={inputStyle}
+            placeholder="you@example.com"
+            placeholderTextColor={palette.textSecondary}
+            value={email}
+            onChangeText={setEmail}
+            keyboardType="email-address"
+            autoCapitalize="none"
+          />
+
+          <Text style={[styles.label, { color: palette.textSecondary }]}>Password</Text>
+          <View style={styles.passwordWrap}>
+            <TextInput
+              style={[...inputStyle, styles.passwordInput]}
+              placeholder={isRegister ? 'Min 10 chars (Aa1!)' : 'Enter your password'}
+              placeholderTextColor={palette.textSecondary}
+              value={password}
+              onChangeText={setPassword}
+              secureTextEntry={!showPassword}
+              autoCapitalize="none"
+            />
+            <Pressable
+              style={styles.eyeBtn}
+              onPress={() => setShowPassword((prev) => !prev)}
+            >
+              <Text style={[styles.eyeText, { color: palette.textSecondary }]}>
+                {showPassword ? 'Hide' : 'Show'}
+              </Text>
+            </Pressable>
+          </View>
+
+          {isRegister && (
+            <Text style={[styles.hint, { color: palette.textSecondary }]}>
+              Use 10+ characters with uppercase, lowercase, number, and symbol (e.g. Shinobi@2026).
+            </Text>
+          )}
+
+          <Pressable
+            style={[
+              styles.primaryBtn,
+              { backgroundColor: palette.primary, borderBottomColor: palette.primaryDark },
+            ]}
+            onPress={handleSubmit}
+            disabled={submitting}
+          >
+            {submitting ? (
+              <ActivityIndicator color="#FFF" />
+            ) : (
+              <Text style={styles.primaryBtnText}>
+                {isRegister ? 'CREATE ACCOUNT' : 'SIGN IN'}
+              </Text>
+            )}
+          </Pressable>
+
+          <Pressable onPress={() => setIsRegister((prev) => !prev)} style={styles.toggleBtn}>
+            <Text style={[styles.toggleText, { color: palette.blue }]}>
+              {isRegister
+                ? 'Already have an account? Sign In'
+                : 'New to BhashaQuest? Create an account'}
+            </Text>
+          </Pressable>
+        </View>
+      </ScrollView>
     </KeyboardAvoidingView>
   );
 };
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.background,
+  container: { flex: 1 },
+  scrollContent: {
+    flexGrow: 1,
     justifyContent: 'center',
     padding: 20,
+    paddingTop: 52,
   },
-  card: {
-    backgroundColor: colors.surface,
-    borderRadius: 20,
-    padding: 24,
+  themeToggle: {
+    alignSelf: 'flex-end',
+    paddingHorizontal: 12,
+    paddingVertical: 7,
+    borderRadius: 999,
     borderWidth: 1,
-    borderColor: colors.border,
+    marginBottom: 14,
   },
+  themeToggleText: { fontSize: 12, fontWeight: '800' },
+  card: {
+    borderRadius: 24,
+    padding: 22,
+    borderWidth: 1.5,
+  },
+  logoEmoji: { fontSize: 38, textAlign: 'center', marginBottom: 4 },
   brand: {
     fontSize: 30,
-    fontWeight: '800',
-    color: colors.primary,
+    fontWeight: '900',
     textAlign: 'center',
+    letterSpacing: -0.4,
   },
   tagline: {
-    fontSize: 15,
-    color: colors.textSecondary,
+    fontSize: 13,
+    fontWeight: '700',
     textAlign: 'center',
     marginTop: 4,
-    marginBottom: 24,
+  },
+  langStrip: {
+    marginTop: 12,
+    marginBottom: 20,
+    paddingVertical: 8,
+    paddingHorizontal: 10,
+    borderRadius: 12,
+    borderWidth: 1,
+  },
+  langStripText: {
+    fontSize: 12,
+    fontWeight: '800',
+    textAlign: 'center',
+  },
+  label: {
+    fontSize: 12,
+    fontWeight: '800',
+    marginBottom: 5,
+    marginLeft: 2,
   },
   input: {
     borderWidth: 1.5,
-    borderColor: colors.border,
-    borderRadius: 12,
-    padding: 14,
-    fontSize: 16,
+    borderRadius: 13,
+    paddingHorizontal: 14,
+    paddingVertical: 13,
+    fontSize: 15,
     marginBottom: 12,
-    backgroundColor: '#FFFDFB',
+  },
+  passwordWrap: {
+    position: 'relative',
+    justifyContent: 'center',
+  },
+  passwordInput: {
+    paddingRight: 64,
+  },
+  eyeBtn: {
+    position: 'absolute',
+    right: 14,
+    top: 13,
+    paddingVertical: 2,
+    paddingHorizontal: 4,
+  },
+  eyeText: { fontSize: 13, fontWeight: '800' },
+  hint: {
+    fontSize: 11,
+    lineHeight: 16,
+    marginTop: -4,
+    marginBottom: 12,
   },
   primaryBtn: {
-    backgroundColor: colors.primary,
-    padding: 16,
+    borderBottomWidth: 4,
+    paddingVertical: 15,
     borderRadius: 14,
     alignItems: 'center',
-    marginTop: 8,
+    marginTop: 6,
   },
   primaryBtnText: {
     color: '#FFF',
-    fontSize: 16,
-    fontWeight: '700',
+    fontSize: 15,
+    fontWeight: '900',
+    letterSpacing: 0.6,
   },
   toggleBtn: {
     marginTop: 16,
     alignItems: 'center',
   },
   toggleText: {
-    color: colors.primaryDark,
-    fontWeight: '600',
+    fontSize: 14,
+    fontWeight: '800',
   },
 });

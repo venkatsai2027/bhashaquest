@@ -34,6 +34,17 @@ const LANGUAGE_VOICE_META: Record<string, { name: string; locale: string; sample
   mr: { name: 'Marathi', locale: 'mr-IN', sample: 'नमस्कार, मी मराठी शिकत आहे' },
 };
 
+const NATIVE_LANGUAGE_OPTIONS = [
+  'Telugu',
+  'Kannada',
+  'Tamil',
+  'Hindi',
+  'Malayalam',
+  'Marathi',
+  'English',
+  'Other',
+];
+
 export const ProfileScreen: React.FC = () => {
   const { user, refreshProfile } = useAuth();
   const { palette, isDark, toggleTheme } = useTheme();
@@ -43,6 +54,7 @@ export const ProfileScreen: React.FC = () => {
   const [editOpen, setEditOpen] = useState(false);
   const [saving, setSaving] = useState(false);
   const [bioInput, setBioInput] = useState('');
+  const [nativeLangInput, setNativeLangInput] = useState('');
   const [avatarKeyInput, setAvatarKeyInput] = useState('flame_shinobi');
   const [avatarUrlInput, setAvatarUrlInput] = useState('');
   const [songTitleInput, setSongTitleInput] = useState('');
@@ -71,6 +83,7 @@ export const ProfileScreen: React.FC = () => {
   const openEditModal = () => {
     if (!user) return;
     setBioInput(user.bio || '');
+    setNativeLangInput(user.nativeLanguage || '');
     setAvatarKeyInput(user.avatarKey || 'flame_shinobi');
     setAvatarUrlInput(user.avatarUrl || '');
     setSongTitleInput(user.favoriteSongTitle || '');
@@ -84,6 +97,7 @@ export const ProfileScreen: React.FC = () => {
     try {
       await apiClient.patch('/progress/profile', {
         bio: bioInput.trim(),
+        nativeLanguage: nativeLangInput.trim(),
         avatarKey: avatarKeyInput,
         avatarUrl: avatarUrlInput.trim(),
         favoriteSongTitle: songTitleInput.trim(),
@@ -193,7 +207,27 @@ export const ProfileScreen: React.FC = () => {
         </Pressable>
 
         <Text style={[styles.name, { color: palette.textPrimary }]}>{user.displayName}</Text>
-        <Text style={[styles.handle, { color: palette.textSecondary }]}>@{user.username}</Text>
+        <View style={styles.handleRow}>
+          <Text style={[styles.handle, { color: palette.textSecondary }]}>@{user.username}</Text>
+          {user.nativeLanguage ? (
+            <View
+              style={[
+                styles.nativeBadge,
+                { backgroundColor: palette.infoBg, borderColor: palette.infoBorder },
+              ]}
+            >
+              <Text style={[styles.nativeBadgeText, { color: palette.blue }]}>
+                🗣️ Native: {user.nativeLanguage}
+              </Text>
+            </View>
+          ) : (
+            <Pressable onPress={openEditModal}>
+              <Text style={[styles.addNativeLink, { color: palette.blue }]}>
+                • + Set Native Language
+              </Text>
+            </Pressable>
+          )}
+        </View>
 
         <View style={[styles.rankBadge, { backgroundColor: rank.colorHex }]}>
           <Text style={styles.rankBadgeText}>
@@ -494,6 +528,37 @@ export const ProfileScreen: React.FC = () => {
           />
 
           <Text style={[styles.fieldLabel, { color: palette.textPrimary }]}>
+            🗣️ Native Language (shown beside your username)
+          </Text>
+          <View style={styles.nativeGrid}>
+            {NATIVE_LANGUAGE_OPTIONS.map((lang) => {
+              const selected = nativeLangInput === lang;
+              return (
+                <Pressable
+                  key={lang}
+                  style={[
+                    styles.nativeChip,
+                    {
+                      backgroundColor: selected ? palette.infoBg : palette.surfaceElevated,
+                      borderColor: selected ? palette.blue : palette.border,
+                    },
+                  ]}
+                  onPress={() => setNativeLangInput(selected ? '' : lang)}
+                >
+                  <Text
+                    style={[
+                      styles.nativeChipText,
+                      { color: selected ? palette.blue : palette.textPrimary },
+                    ]}
+                  >
+                    {lang}
+                  </Text>
+                </Pressable>
+              );
+            })}
+          </View>
+
+          <Text style={[styles.fieldLabel, { color: palette.textPrimary }]}>
             Bio (max 160 chars)
           </Text>
           <TextInput
@@ -624,7 +689,14 @@ const styles = StyleSheet.create({
   },
   settingsIcon: { fontSize: 16 },
   name: { fontSize: 22, fontWeight: '900', marginTop: 10 },
-  handle: { fontSize: 13, marginTop: 2 },
+  handleRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', justifyContent: 'center', gap: 6, marginTop: 4 },
+  handle: { fontSize: 13 },
+  nativeBadge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 10, borderWidth: 1 },
+  nativeBadgeText: { fontSize: 11, fontWeight: '800' },
+  addNativeLink: { fontSize: 12, fontWeight: '800' },
+  nativeGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  nativeChip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 12, borderWidth: 1.5 },
+  nativeChipText: { fontSize: 12, fontWeight: '800' },
   rankBadge: { marginTop: 10, paddingHorizontal: 14, paddingVertical: 6, borderRadius: 16 },
   rankBadgeText: { color: '#FFF', fontWeight: '900', fontSize: 13 },
   rankProgressWrap: { width: '84%', marginTop: 8, alignItems: 'center' },

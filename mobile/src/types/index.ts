@@ -15,6 +15,7 @@ export interface UserProfile {
   username: string;
   displayName: string;
   bio?: string | null;
+  nativeLanguage?: string | null;
   avatarKey?: string;
   avatarUrl?: string | null;
   favoriteSongTitle?: string | null;
@@ -137,6 +138,7 @@ export interface LeaderboardEntry {
   rank: number;
   username: string;
   displayName: string;
+  nativeLanguage?: string | null;
   avatarKey?: string;
   avatarUrl?: string | null;
   xp: number;

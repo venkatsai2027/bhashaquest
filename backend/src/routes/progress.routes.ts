@@ -35,6 +35,7 @@ progressRouter.get('/me', requireAuth, async (req, res, next) => {
       username: user.username,
       displayName: user.displayName,
       bio: user.bio,
+      nativeLanguage: user.nativeLanguage,
       avatarKey: user.avatarKey,
       avatarUrl: user.avatarUrl,
       favoriteSongTitle: user.favoriteSongTitle,
@@ -72,6 +73,7 @@ progressRouter.patch(
         data: {
           ...(req.body.displayName !== undefined ? { displayName: req.body.displayName } : {}),
           ...(req.body.bio !== undefined ? { bio: req.body.bio || null } : {}),
+          ...(req.body.nativeLanguage !== undefined ? { nativeLanguage: req.body.nativeLanguage || null } : {}),
           ...(req.body.avatarKey !== undefined ? { avatarKey: req.body.avatarKey } : {}),
           ...(req.body.avatarUrl !== undefined ? { avatarUrl: req.body.avatarUrl || null } : {}),
           ...(req.body.favoriteSongTitle !== undefined
@@ -87,6 +89,7 @@ progressRouter.patch(
         select: {
           displayName: true,
           bio: true,
+          nativeLanguage: true,
           avatarKey: true,
           avatarUrl: true,
           favoriteSongTitle: true,
@@ -265,39 +268,57 @@ progressRouter.get('/quests', requireAuth, async (req, res, next) => {
 
 progressRouter.get('/leaderboard', requireAuth, async (req, res, next) => {
   try {
-    const [me, topLearners] = await Promise.all([
-      prisma.user.findUniqueOrThrow({ where: { id: req.user!.sub }, select: { xp: true } }),
-      prisma.user.findMany({
-        orderBy: { xp: 'desc' },
-        take: 25,
-        select: {
-          id: true,
-          username: true,
-          displayName: true,
-          avatarKey: true,
-          avatarUrl: true,
-          xp: true,
-          currentStreak: true,
+    const userId = req.user!.sub;
+    const [me, connections] = await Promise.all([
+      prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { xp: true } }),
+      prisma.friendship.findMany({
+        where: {
+          OR: [{ followerId: userId }, { followingId: userId }],
         },
+        select: { followerId: true, followingId: true },
       }),
     ]);
+
+    const friendIdSet = new Set<string>([userId]);
+    for (const c of connections) {
+      friendIdSet.add(c.followerId);
+      friendIdSet.add(c.followingId);
+    }
+
+    const friendsOnly = await prisma.user.findMany({
+      where: { id: { in: Array.from(friendIdSet) } },
+      orderBy: { xp: 'desc' },
+      take: 50,
+      select: {
+        id: true,
+        username: true,
+        displayName: true,
+        nativeLanguage: true,
+        avatarKey: true,
+        avatarUrl: true,
+        xp: true,
+        currentStreak: true,
+      },
+    });
 
     const myRank = getShinobiRank(me.xp);
 
     res.json({
-      leagueName: `Shinobi Rankings • ${myRank.badge} ${myRank.name}`,
+      leagueName: `Friends Shinobi Ranks • ${myRank.badge} ${myRank.name}`,
       myRank,
       rankTiers: SHINOBI_RANKS,
-      leaderboard: topLearners.map((u, idx) => ({
+      friendsOnly: true,
+      leaderboard: friendsOnly.map((u, idx) => ({
         rank: idx + 1,
         username: u.username,
         displayName: u.displayName,
+        nativeLanguage: u.nativeLanguage,
         avatarKey: u.avatarKey,
         avatarUrl: u.avatarUrl,
         xp: u.xp,
         currentStreak: u.currentStreak,
         shinobiRank: getShinobiRank(u.xp),
-        isCurrentUser: u.id === req.user!.sub,
+        isCurrentUser: u.id === userId,
       })),
     });
   } catch (err) {

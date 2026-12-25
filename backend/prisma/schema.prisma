@@ -24,6 +24,7 @@ model User {
   passwordHash        String
   displayName         String
   bio                 String?
+  nativeLanguage      String?
   avatarKey           String           @default("flame_shinobi")
   avatarUrl           String?
   favoriteSongTitle   String?
@@ -58,6 +59,8 @@ model User {
   followers           Friendship[]     @relation("UserFollowers")
   sentMessages        ChatMessage[]    @relation("SentMessages")
   receivedMessages    ChatMessage[]    @relation("ReceivedMessages")
+  callsStarted        VoiceCallSession[] @relation("CallsStarted")
+  callsReceived       VoiceCallSession[] @relation("CallsReceived")
   auditLogs           SecurityAuditLog[]
 
   @@index([email])
@@ -248,4 +251,22 @@ model Friendship {
   @@unique([followerId, followingId])
   @@index([followerId])
   @@index([followingId])
+}
+
+model VoiceCallSession {
+  id              String    @id @default(cuid())
+  callerId        String
+  calleeId        String
+  roomToken       String    @unique
+  durationSeconds Int       @default(0)
+  startedAt       DateTime  @default(now())
+  endedAt         DateTime?
+  expiresAt       DateTime
+
+  caller          User      @relation("CallsStarted", fields: [callerId], references: [id], onDelete: Cascade)
+  callee          User      @relation("CallsReceived", fields: [calleeId], references: [id], onDelete: Cascade)
+
+  @@index([callerId, startedAt])
+  @@index([calleeId, startedAt])
+  @@index([expiresAt])
 }

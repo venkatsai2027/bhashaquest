@@ -3,6 +3,7 @@ import {
   ActivityIndicator,
   Alert,
   KeyboardAvoidingView,
+  Linking,
   Platform,
   Pressable,
   ScrollView,
@@ -29,9 +30,23 @@ interface ChatMsg {
 interface ChatFriend {
   username: string;
   displayName: string;
+  nativeLanguage?: string | null;
   avatarKey?: string;
   avatarUrl?: string | null;
   shinobiRank?: ShinobiRankInfo;
+}
+
+interface VoiceQuota {
+  dailyLimitMinutes: number;
+  usedSecondsToday: number;
+  remainingSecondsToday: number;
+}
+
+interface ActiveCallInfo {
+  id: string;
+  roomUrl: string;
+  startedByMe: boolean;
+  expiresAt: string;
 }
 
 function formatCountdown(expiresAtIso: string, nowMs: number): string {
@@ -50,9 +65,12 @@ export const ChatScreen: React.FC = () => {
 
   const [friend, setFriend] = useState<ChatFriend | null>(null);
   const [messages, setMessages] = useState<ChatMsg[]>([]);
+  const [voiceQuota, setVoiceQuota] = useState<VoiceQuota | null>(null);
+  const [activeCall, setActiveCall] = useState<ActiveCallInfo | null>(null);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(true);
   const [sending, setSending] = useState(false);
+  const [calling, setCalling] = useState(false);
   const [nowMs, setNowMs] = useState(Date.now());
 
   const loadMessages = useCallback(async () => {
@@ -60,6 +78,8 @@ export const ChatScreen: React.FC = () => {
       const { data } = await apiClient.get(`/chat/${username}`);
       setFriend(data.friend);
       setMessages(data.messages);
+      if (data.voiceQuota) setVoiceQuota(data.voiceQuota);
+      setActiveCall(data.activeCall || null);
     } catch (err: any) {
       if (loading) {
         Alert.alert('Chat unavailable', err?.response?.data?.error || 'Could not load chat.');
@@ -80,19 +100,74 @@ export const ChatScreen: React.FC = () => {
   }, [loadMessages]);
 
   const handleSend = async () => {
-    const clean = input.trim();
-    if (!clean || sending) return;
+    const text = input.trim();
+    if (!text || sending) return;
     setSending(true);
     try {
-      const { data } = await apiClient.post(`/chat/${username}`, { text: clean });
-      setMessages((prev) => [...prev, data.message]);
+      const { data } = await apiClient.post<ChatMsg>(`/chat/${username}`, { text });
+      setMessages((prev) => [...prev, data]);
       setInput('');
       setTimeout(() => scrollRef.current?.scrollToEnd({ animated: true }), 80);
     } catch (err: any) {
-      Alert.alert('Could not send', err?.response?.data?.error || 'Try again.');
+      Alert.alert('Failed to send', err?.response?.data?.error || 'Try again.');
     } finally {
       setSending(false);
     }
+  };
+
+  const openVoiceRoom = async (roomUrl: string) => {
+    try {
+      await Linking.openURL(roomUrl);
+    } catch {
+      Alert.alert('Cannot open voice room', 'Please make sure a browser is installed.');
+    }
+  };
+
+  const handleStartVoiceCall = async () => {
+    if (calling) return;
+    setCalling(true);
+    try {
+      const { data } = await apiClient.post(`/chat/${username}/call/start`);
+      setActiveCall(data.call);
+      if (data.voiceQuota) setVoiceQuota(data.voiceQuota);
+      await loadMessages();
+      await openVoiceRoom(data.call.roomUrl);
+    } catch (err: any) {
+      Alert.alert(
+        'Voice Practice Limit',
+        err?.response?.data?.error || 'Could not start voice practice call.'
+      );
+    } finally {
+      setCalling(false);
+    }
+  };
+
+  const handleEndVoiceCall = async () => {
+    try {
+      const { data } = await apiClient.post(`/chat/${username}/call/end`);
+      setActiveCall(null);
+      if (data.voiceQuota) setVoiceQuota(data.voiceQuota);
+    } catch {
+      setActiveCall(null);
+    }
+  };
+
+  const handleClearChat = () => {
+    Alert.alert(
+      'Clear disappearing chat?',
+      'This deletes all active messages between you and this friend immediately.',
+      [
+        { text: 'Cancel', style: 'cancel' },
+        {
+          text: 'Clear Now',
+          style: 'destructive',
+          onPress: async () => {
+            await apiClient.delete(`/chat/${username}`);
+            setMessages([]);
+          },
+        },
+      ]
+    );
   };
 
   if (loading) {
@@ -103,9 +178,9 @@ export const ChatScreen: React.FC = () => {
     );
   }
 
-  const activeMessages = messages.filter(
-    (m) => new Date(m.expiresAt).getTime() > nowMs
-  );
+  const remainingMins = voiceQuota
+    ? Math.ceil(voiceQuota.remainingSecondsToday / 60)
+    : 10;
 
   return (
     <KeyboardAvoidingView
@@ -113,59 +188,110 @@ export const ChatScreen: React.FC = () => {
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       keyboardVerticalOffset={90}
     >
-      <View style={styles.securityBanner}>
-        <Text style={styles.securityText}>
-          🔒 AES-256 Encrypted • Auto-disappears after 30 mins
+      <View
+        style={[
+          styles.securityBanner,
+          { backgroundColor: palette.surface, borderBottomColor: palette.border },
+        ]}
+      >
+        <View style={styles.bannerTopRow}>
+          {friend ? (
+            <View style={styles.friendHeader}>
+              <AvatarView
+                avatarKey={friend.avatarKey}
+                avatarUrl={friend.avatarUrl}
+                size={38}
+                borderColor={friend.shinobiRank?.colorHex}
+              />
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.friendTitle, { color: palette.textPrimary }]} numberOfLines={1}>
+                  {friend.displayName}
+                </Text>
+                <Text style={[styles.friendSub, { color: palette.textSecondary }]} numberOfLines={1}>
+                  @{friend.username}
+                  {friend.nativeLanguage ? ` • 🗣️ ${friend.nativeLanguage}` : ''}
+                </Text>
+              </View>
+            </View>
+          ) : null}
+
+          <View style={styles.headerActions}>
+            <Pressable
+              style={[styles.callBtn, { backgroundColor: palette.primary }]}
+              onPress={handleStartVoiceCall}
+              disabled={calling}
+            >
+              <Text style={styles.callBtnText}>
+                {calling ? '...' : `📞 Call (${remainingMins}m)`}
+              </Text>
+            </Pressable>
+            <Pressable
+              style={[styles.clearBtn, { backgroundColor: palette.dangerBg }]}
+              onPress={handleClearChat}
+            >
+              <Text style={[styles.clearText, { color: palette.danger }]}>Clear</Text>
+            </Pressable>
+          </View>
+        </View>
+
+        <Text style={[styles.bannerNote, { color: palette.primary }]}>
+          🔒 AES-256 encrypted • 30-min messages • Private Voice Call (no phone # shared)
         </Text>
       </View>
 
-      {friend ? (
+      {activeCall ? (
         <View
           style={[
-            styles.friendBar,
-            { backgroundColor: palette.surface, borderBottomColor: palette.border },
+            styles.activeCallBanner,
+            { backgroundColor: palette.successBg, borderColor: palette.primary },
           ]}
         >
-          <AvatarView
-            avatarKey={friend.avatarKey}
-            avatarUrl={friend.avatarUrl}
-            size={42}
-            borderColor={friend.shinobiRank?.colorHex || palette.accent}
-          />
           <View style={{ flex: 1 }}>
-            <Text style={[styles.friendName, { color: palette.textPrimary }]}>
-              {friend.displayName}
+            <Text style={[styles.activeCallTitle, { color: palette.textPrimary }]}>
+              🎙️ Voice Practice Call Live
             </Text>
-            <Text style={[styles.friendSub, { color: palette.textSecondary }]}>
-              @{friend.username} • {friend.shinobiRank?.badge} {friend.shinobiRank?.name}
+            <Text style={[styles.activeCallSub, { color: palette.textSecondary }]}>
+              Private audio room • {formatCountdown(activeCall.expiresAt, nowMs)}
             </Text>
           </View>
+          <Pressable
+            style={[styles.joinCallBtn, { backgroundColor: palette.primary }]}
+            onPress={() => openVoiceRoom(activeCall.roomUrl)}
+          >
+            <Text style={styles.joinCallText}>Join Call</Text>
+          </Pressable>
+          <Pressable
+            style={[styles.endCallBtn, { backgroundColor: palette.danger }]}
+            onPress={handleEndVoiceCall}
+          >
+            <Text style={styles.joinCallText}>End</Text>
+          </Pressable>
         </View>
       ) : null}
 
       <ScrollView
         ref={scrollRef}
-        style={styles.list}
-        contentContainerStyle={styles.listContent}
-        onContentSizeChange={() => scrollRef.current?.scrollToEnd({ animated: false })}
+        style={styles.messagesScroll}
+        contentContainerStyle={styles.messagesContent}
+        onContentSizeChange={() => scrollRef.current?.scrollToEnd({ animated: true })}
       >
-        {activeMessages.length === 0 ? (
-          <View style={styles.emptyBox}>
+        {messages.length === 0 ? (
+          <View style={styles.emptyWrap}>
             <Text style={styles.emptyEmoji}>👻</Text>
             <Text style={[styles.emptyTitle, { color: palette.textPrimary }]}>
-              Disappearing Shinobi Chat
+              No active messages
             </Text>
             <Text style={[styles.emptySub, { color: palette.textSecondary }]}>
-              Practice with @{username}! Every message is encrypted and auto-deleted 30 minutes after sending.
+              Practice with @{username}! Messages auto-delete after 30 minutes, or tap 📞 Call above for a private voice practice session (no phone numbers shared).
             </Text>
           </View>
         ) : (
-          activeMessages.map((msg) => (
+          messages.map((m) => (
             <View
-              key={msg.id}
+              key={m.id}
               style={[
                 styles.bubble,
-                msg.fromMe
+                m.fromMe
                   ? [styles.bubbleMe, { backgroundColor: palette.blue }]
                   : [
                       styles.bubbleThem,
@@ -175,22 +301,19 @@ export const ChatScreen: React.FC = () => {
             >
               <Text
                 style={[
-                  styles.msgText,
-                  { color: msg.fromMe ? '#FFF' : palette.textPrimary },
+                  styles.bubbleText,
+                  { color: m.fromMe ? '#FFFFFF' : palette.textPrimary },
                 ]}
               >
-                {msg.text}
+                {m.text}
               </Text>
               <Text
                 style={[
-                  styles.timer,
-                  {
-                    color: msg.fromMe ? 'rgba(255,255,255,0.85)' : palette.textSecondary,
-                    textAlign: msg.fromMe ? 'right' : 'left',
-                  },
+                  styles.timerText,
+                  { color: m.fromMe ? 'rgba(255,255,255,0.82)' : palette.textSecondary },
                 ]}
               >
-                ⏳ {formatCountdown(msg.expiresAt, nowMs)}
+                ⏳ {formatCountdown(m.expiresAt, nowMs)}
               </Text>
             </View>
           ))
@@ -207,7 +330,7 @@ export const ChatScreen: React.FC = () => {
           style={[
             styles.input,
             {
-              backgroundColor: palette.surfaceElevated,
+              backgroundColor: palette.surfaceMuted,
               borderColor: palette.border,
               color: palette.textPrimary,
             },
@@ -222,13 +345,12 @@ export const ChatScreen: React.FC = () => {
         <Pressable
           style={[
             styles.sendBtn,
-            { backgroundColor: palette.primary, borderBottomColor: palette.primaryDark },
-            (!input.trim() || sending) && { opacity: 0.45 },
+            { backgroundColor: !input.trim() || sending ? palette.locked : palette.primary },
           ]}
           onPress={handleSend}
           disabled={!input.trim() || sending}
         >
-          <Text style={styles.sendBtnText}>{sending ? '...' : 'SEND'}</Text>
+          <Text style={styles.sendText}>{sending ? '...' : 'Send'}</Text>
         </Pressable>
       </View>
     </KeyboardAvoidingView>
@@ -239,50 +361,107 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   centered: { flex: 1, justifyContent: 'center', alignItems: 'center' },
   securityBanner: {
-    backgroundColor: '#1E293B',
-    paddingVertical: 8,
+    borderBottomWidth: 1,
     paddingHorizontal: 14,
-    alignItems: 'center',
+    paddingVertical: 10,
+    gap: 6,
   },
-  securityText: { color: '#FDE68A', fontSize: 12, fontWeight: '800' },
-  friendBar: {
+  bannerTopRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+  },
+  friendHeader: { flexDirection: 'row', alignItems: 'center', gap: 9, flex: 1 },
+  friendTitle: { fontWeight: '900', fontSize: 14 },
+  friendSub: { fontSize: 11, fontWeight: '600' },
+  headerActions: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  callBtn: {
+    paddingHorizontal: 10,
+    paddingVertical: 7,
+    borderRadius: 10,
+  },
+  callBtnText: { color: '#FFF', fontWeight: '900', fontSize: 11 },
+  clearBtn: {
+    paddingHorizontal: 9,
+    paddingVertical: 7,
+    borderRadius: 10,
+  },
+  clearText: { fontWeight: '800', fontSize: 11 },
+  bannerNote: { fontSize: 11, fontWeight: '700' },
+  activeCallBanner: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
-    paddingHorizontal: 16,
-    paddingVertical: 10,
-    borderBottomWidth: 1,
+    gap: 8,
+    marginHorizontal: 12,
+    marginTop: 10,
+    padding: 12,
+    borderRadius: 14,
+    borderWidth: 1.5,
   },
-  friendName: { fontSize: 15, fontWeight: '900' },
-  friendSub: { fontSize: 12 },
-  list: { flex: 1 },
-  listContent: { padding: 16, gap: 10, paddingBottom: 24 },
-  emptyBox: { marginTop: 40, alignItems: 'center', paddingHorizontal: 24, gap: 8 },
+  activeCallTitle: { fontSize: 13, fontWeight: '900' },
+  activeCallSub: { fontSize: 11, marginTop: 1 },
+  joinCallBtn: {
+    paddingHorizontal: 11,
+    paddingVertical: 8,
+    borderRadius: 10,
+  },
+  endCallBtn: {
+    paddingHorizontal: 10,
+    paddingVertical: 8,
+    borderRadius: 10,
+  },
+  joinCallText: { color: '#FFF', fontWeight: '900', fontSize: 12 },
+  messagesScroll: { flex: 1 },
+  messagesContent: { padding: 14, gap: 10, flexGrow: 1 },
+  emptyWrap: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 28,
+    paddingTop: 56,
+  },
   emptyEmoji: { fontSize: 44 },
-  emptyTitle: { fontSize: 17, fontWeight: '900' },
-  emptySub: { fontSize: 13, textAlign: 'center', lineHeight: 19 },
-  bubble: { maxWidth: '80%', borderRadius: 18, paddingHorizontal: 14, paddingVertical: 10 },
-  bubbleMe: { alignSelf: 'flex-end', borderBottomRightRadius: 4 },
-  bubbleThem: { alignSelf: 'flex-start', borderWidth: 1, borderBottomLeftRadius: 4 },
-  msgText: { fontSize: 15, lineHeight: 20 },
-  timer: { fontSize: 10, marginTop: 4, fontWeight: '700' },
+  emptyTitle: { fontSize: 17, fontWeight: '900', marginTop: 8 },
+  emptySub: { fontSize: 13, textAlign: 'center', marginTop: 6, lineHeight: 19 },
+  bubble: {
+    maxWidth: '82%',
+    borderRadius: 18,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    gap: 4,
+  },
+  bubbleMe: {
+    alignSelf: 'flex-end',
+    borderBottomRightRadius: 4,
+  },
+  bubbleThem: {
+    alignSelf: 'flex-start',
+    borderWidth: 1.5,
+    borderBottomLeftRadius: 4,
+  },
+  bubbleText: { fontSize: 15, lineHeight: 20 },
+  timerText: { fontSize: 10, fontWeight: '700', alignSelf: 'flex-end' },
   composer: {
     flexDirection: 'row',
     alignItems: 'flex-end',
-    gap: 10,
-    padding: 12,
+    gap: 8,
+    padding: 10,
     borderTopWidth: 1,
   },
   input: {
     flex: 1,
-    minHeight: 42,
-    maxHeight: 110,
-    borderRadius: 16,
     borderWidth: 1.5,
-    paddingHorizontal: 14,
-    paddingVertical: 10,
-    fontSize: 15,
+    borderRadius: 14,
+    paddingHorizontal: 12,
+    paddingVertical: 9,
+    fontSize: 14,
+    maxHeight: 100,
   },
-  sendBtn: { borderBottomWidth: 3, borderRadius: 14, paddingHorizontal: 16, paddingVertical: 12 },
-  sendBtnText: { color: '#FFF', fontWeight: '900', fontSize: 13 },
+  sendBtn: {
+    paddingHorizontal: 16,
+    paddingVertical: 11,
+    borderRadius: 14,
+  },
+  sendText: { color: '#FFF', fontWeight: '900', fontSize: 14 },
 });

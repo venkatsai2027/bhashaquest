@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -20,6 +20,7 @@ import { computeShinobiRank } from '../utils/shinobiRank';
 interface FriendItem {
   username: string;
   displayName: string;
+  nativeLanguage?: string | null;
   bio?: string | null;
   avatarKey?: string;
   avatarUrl?: string | null;
@@ -27,6 +28,7 @@ interface FriendItem {
   favoriteSongArtist?: string | null;
   xp: number;
   currentStreak: number;
+  isFollowing?: boolean;
   shinobiRank?: ShinobiRankInfo;
 }
 
@@ -40,12 +42,14 @@ interface FeedItem {
 export const FriendsScreen: React.FC = () => {
   const { palette } = useTheme();
   const navigation = useNavigation<NativeStackNavigationProp<any>>();
-  const [usernameInput, setUsernameInput] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchResults, setSearchResults] = useState<FriendItem[]>([]);
+  const [searching, setSearching] = useState(false);
   const [following, setFollowing] = useState<FriendItem[]>([]);
   const [followersCount, setFollowersCount] = useState(0);
   const [feed, setFeed] = useState<FeedItem[]>([]);
   const [loading, setLoading] = useState(true);
-  const [adding, setAdding] = useState(false);
+  const [busyUser, setBusyUser] = useState<string | null>(null);
 
   const loadFriends = useCallback(async () => {
     try {
@@ -64,25 +68,58 @@ export const FriendsScreen: React.FC = () => {
     }, [loadFriends])
   );
 
-  const handleFollow = async () => {
-    const clean = usernameInput.trim().replace(/^@/, '');
-    if (!clean) return;
-    setAdding(true);
+  // Live Instagram-style debounced search as user types
+  useEffect(() => {
+    const clean = searchQuery.trim().replace(/^@/, '');
+    if (!clean) {
+      setSearchResults([]);
+      setSearching(false);
+      return;
+    }
+
+    setSearching(true);
+    const timer = setTimeout(async () => {
+      try {
+        const { data } = await apiClient.get<{ users: FriendItem[] }>(
+          `/social/search?q=${encodeURIComponent(clean)}`
+        );
+        setSearchResults(data.users || []);
+      } catch {
+        setSearchResults([]);
+      } finally {
+        setSearching(false);
+      }
+    }, 250);
+
+    return () => clearTimeout(timer);
+  }, [searchQuery]);
+
+  const handleFollowUsername = async (username: string) => {
+    setBusyUser(username);
     try {
-      const { data } = await apiClient.post('/social/follow', { username: clean });
-      Alert.alert('Friend Added! 🎉', data.message);
-      setUsernameInput('');
+      await apiClient.post('/social/follow', { username });
+      setSearchResults((prev) =>
+        prev.map((u) => (u.username === username ? { ...u, isFollowing: true } : u))
+      );
       await loadFriends();
     } catch (err: any) {
-      Alert.alert('Could not follow', err?.response?.data?.error || 'Check the username.');
+      Alert.alert('Cannot follow', err?.response?.data?.error || 'Try again.');
     } finally {
-      setAdding(false);
+      setBusyUser(null);
     }
   };
 
   const handleUnfollow = async (username: string) => {
-    await apiClient.delete(`/social/unfollow/${username}`);
-    await loadFriends();
+    setBusyUser(username);
+    try {
+      await apiClient.delete(`/social/follow/${username}`);
+      setSearchResults((prev) =>
+        prev.map((u) => (u.username === username ? { ...u, isFollowing: false } : u))
+      );
+      await loadFriends();
+    } finally {
+      setBusyUser(null);
+    }
   };
 
   if (loading) {
@@ -97,46 +134,127 @@ export const FriendsScreen: React.FC = () => {
     <ScrollView
       style={[styles.container, { backgroundColor: palette.background }]}
       contentContainerStyle={styles.content}
+      keyboardShouldPersistTaps="handled"
+      showsVerticalScrollIndicator={false}
     >
-      <Text style={[styles.statsLine, { color: palette.textSecondary }]}>
-        Following {following.length} • Followers {followersCount}
-      </Text>
-
-      <View style={styles.addRow}>
-        <TextInput
+      <View
+        style={[
+          styles.searchBox,
+          { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+        ]}
+      >
+        <Text style={[styles.label, { color: palette.textPrimary }]}>
+          🔍 Find Friends (Instant Search)
+        </Text>
+        <View
           style={[
-            styles.input,
-            {
-              backgroundColor: palette.surfaceElevated,
-              borderColor: palette.border,
-              color: palette.textPrimary,
-            },
+            styles.inputWrap,
+            { backgroundColor: palette.surfaceMuted, borderColor: palette.border },
           ]}
-          placeholder="Add friend by @username"
-          placeholderTextColor={palette.textSecondary}
-          value={usernameInput}
-          onChangeText={setUsernameInput}
-          autoCapitalize="none"
-        />
-        <Pressable
-          style={[
-            styles.addBtn,
-            { backgroundColor: palette.blue, borderBottomColor: palette.blueDark },
-          ]}
-          onPress={handleFollow}
-          disabled={adding}
         >
-          <Text style={styles.addBtnText}>{adding ? '...' : 'FOLLOW'}</Text>
-        </Pressable>
+          <TextInput
+            style={[styles.input, { color: palette.textPrimary }]}
+            placeholder="Type any part of a name or @username..."
+            placeholderTextColor={palette.textSecondary}
+            value={searchQuery}
+            onChangeText={setSearchQuery}
+            autoCapitalize="none"
+          />
+          {searching ? (
+            <ActivityIndicator size="small" color={palette.blue} />
+          ) : searchQuery.length > 0 ? (
+            <Pressable onPress={() => setSearchQuery('')} style={styles.clearBtn}>
+              <Text style={[styles.clearText, { color: palette.textSecondary }]}>✕</Text>
+            </Pressable>
+          ) : null}
+        </View>
+
+        {searchQuery.trim().length > 0 ? (
+          <View style={styles.resultsWrap}>
+            {!searching && searchResults.length === 0 ? (
+              <Text style={[styles.noMatch, { color: palette.textSecondary }]}>
+                No learners matched "{searchQuery.trim()}".
+              </Text>
+            ) : (
+              searchResults.map((u) => {
+                const rank = u.shinobiRank || computeShinobiRank(u.xp);
+                return (
+                  <View
+                    key={u.username}
+                    style={[
+                      styles.resultRow,
+                      { backgroundColor: palette.surface, borderColor: palette.border },
+                    ]}
+                  >
+                    <AvatarView
+                      avatarKey={u.avatarKey}
+                      avatarUrl={u.avatarUrl}
+                      size={42}
+                      borderColor={rank.colorHex}
+                    />
+                    <View style={{ flex: 1 }}>
+                      <Text style={[styles.friendName, { color: palette.textPrimary }]} numberOfLines={1}>
+                        {u.displayName}
+                      </Text>
+                      <Text style={[styles.friendMeta, { color: palette.textSecondary }]} numberOfLines={1}>
+                        @{u.username}
+                        {u.nativeLanguage ? ` • 🗣️ ${u.nativeLanguage}` : ''}
+                      </Text>
+                      <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                        {rank.badge} {rank.name} • ⚡ {u.xp} XP
+                      </Text>
+                    </View>
+                    {u.isFollowing ? (
+                      <Pressable
+                        style={[
+                          styles.followingPill,
+                          { backgroundColor: palette.successBg, borderColor: palette.primary },
+                        ]}
+                        onPress={() =>
+                          navigation.navigate('Chat', {
+                            username: u.username,
+                            displayName: u.displayName,
+                          })
+                        }
+                      >
+                        <Text style={[styles.followingPillText, { color: palette.primary }]}>
+                          💬 Chat
+                        </Text>
+                      </Pressable>
+                    ) : (
+                      <Pressable
+                        style={[styles.followBtn, { backgroundColor: palette.blue }]}
+                        disabled={busyUser === u.username}
+                        onPress={() => handleFollowUsername(u.username)}
+                      >
+                        <Text style={styles.followBtnText}>
+                          {busyUser === u.username ? '...' : '+ Follow'}
+                        </Text>
+                      </Pressable>
+                    )}
+                  </View>
+                );
+              })
+            )}
+          </View>
+        ) : null}
       </View>
 
-      <Text style={[styles.sectionTitle, { color: palette.textPrimary }]}>
-        Following (30m Encrypted Chat)
+      <Text style={[styles.section, { color: palette.textPrimary }]}>
+        Following ({following.length}) • Followers ({followersCount})
       </Text>
+
       {following.length === 0 ? (
-        <Text style={[styles.empty, { color: palette.textSecondary }]}>
-          No friends yet—follow another BhashaQuest learner by @username!
-        </Text>
+        <View
+          style={[
+            styles.emptyCard,
+            { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+          ]}
+        >
+          <Text style={[styles.emptyText, { color: palette.textSecondary }]}>
+            Search above to follow friends, unlock 30-min encrypted chat, voice practice calls, and compete on Friends Ranks!
+          </Text>
+        </View>
       ) : (
         following.map((f) => {
           const rank = f.shinobiRank || computeShinobiRank(f.xp);
@@ -148,38 +266,33 @@ export const FriendsScreen: React.FC = () => {
                 { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
               ]}
             >
-              <View style={styles.friendTop}>
-                <AvatarView
-                  avatarKey={f.avatarKey}
-                  avatarUrl={f.avatarUrl}
-                  size={48}
-                  borderColor={rank.colorHex}
-                />
-                <View style={{ flex: 1 }}>
-                  <Text style={[styles.name, { color: palette.textPrimary }]}>{f.displayName}</Text>
-                  <Text style={[styles.meta, { color: palette.textSecondary }]}>
-                    @{f.username} • {rank.badge} {rank.name} • ⚡ {f.xp} XP
+              <AvatarView
+                avatarKey={f.avatarKey}
+                avatarUrl={f.avatarUrl}
+                size={48}
+                borderColor={rank.colorHex}
+              />
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.friendName, { color: palette.textPrimary }]}>
+                  {f.displayName}
+                </Text>
+                <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                  @{f.username}
+                  {f.nativeLanguage ? ` • 🗣️ Native: ${f.nativeLanguage}` : ''}
+                </Text>
+                <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                  {rank.badge} {rank.name} • 🔥 {f.currentStreak} • ⚡ {f.xp} XP
+                </Text>
+                {f.favoriteSongTitle ? (
+                  <Text style={[styles.friendSong, { color: palette.accent }]} numberOfLines={1}>
+                    🎵 {f.favoriteSongTitle}
+                    {f.favoriteSongArtist ? ` — ${f.favoriteSongArtist}` : ''}
                   </Text>
-                  {f.bio ? (
-                    <Text style={[styles.bio, { color: palette.textPrimary }]} numberOfLines={2}>
-                      {f.bio}
-                    </Text>
-                  ) : null}
-                  {f.favoriteSongTitle ? (
-                    <Text style={[styles.song, { color: palette.accent }]} numberOfLines={1}>
-                      🎵 {f.favoriteSongTitle}
-                      {f.favoriteSongArtist ? ` — ${f.favoriteSongArtist}` : ''}
-                    </Text>
-                  ) : null}
-                </View>
+                ) : null}
               </View>
-
-              <View style={styles.actionsRow}>
+              <View style={styles.friendActions}>
                 <Pressable
-                  style={[
-                    styles.chatBtn,
-                    { backgroundColor: palette.primary, borderBottomColor: palette.primaryDark },
-                  ]}
+                  style={[styles.chatBtn, { backgroundColor: palette.blue }]}
                   onPress={() =>
                     navigation.navigate('Chat', {
                       username: f.username,
@@ -187,15 +300,10 @@ export const FriendsScreen: React.FC = () => {
                     })
                   }
                 >
-                  <Text style={styles.chatBtnText}>💬 30m Chat</Text>
+                  <Text style={styles.chatBtnText}>💬 Chat</Text>
                 </Pressable>
-                <Pressable
-                  onPress={() => handleUnfollow(f.username)}
-                  style={[styles.unfollowBtn, { backgroundColor: palette.surfaceMuted }]}
-                >
-                  <Text style={[styles.unfollowText, { color: palette.textSecondary }]}>
-                    Unfollow
-                  </Text>
+                <Pressable onPress={() => handleUnfollow(f.username)}>
+                  <Text style={[styles.unfollow, { color: palette.danger }]}>Remove</Text>
                 </Pressable>
               </View>
             </View>
@@ -203,24 +311,32 @@ export const FriendsScreen: React.FC = () => {
         })
       )}
 
-      <Text style={[styles.sectionTitle, { color: palette.textPrimary }]}>
-        Friends Activity Feed
-      </Text>
+      <Text style={[styles.section, { color: palette.textPrimary }]}>Friend Activity Feed</Text>
       {feed.length === 0 ? (
-        <Text style={[styles.empty, { color: palette.textSecondary }]}>
-          Completed lessons from friends you follow will appear here.
-        </Text>
+        <View
+          style={[
+            styles.emptyCard,
+            { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+          ]}
+        >
+          <Text style={[styles.emptyText, { color: palette.textSecondary }]}>
+            Recent lessons completed by friends you follow will appear here.
+          </Text>
+        </View>
       ) : (
         feed.map((item) => (
           <View
             key={item.id}
             style={[
-              styles.feedCard,
-              { backgroundColor: palette.successBg, borderColor: palette.primary },
+              styles.feedRow,
+              { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
             ]}
           >
             <Text style={[styles.feedTitle, { color: palette.textPrimary }]}>
-              {item.displayName}
+              🎉 {item.displayName}{' '}
+              <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                @{item.username}
+              </Text>
             </Text>
             <Text style={[styles.feedMsg, { color: palette.textSecondary }]}>{item.message}</Text>
           </View>
@@ -232,39 +348,81 @@ export const FriendsScreen: React.FC = () => {
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
-  centered: { flex: 1, justifyContent: 'center', alignItems: 'center' },
   content: { padding: 16, gap: 14, paddingBottom: 32 },
-  statsLine: { fontSize: 13, fontWeight: '800' },
-  addRow: { flexDirection: 'row', gap: 10 },
-  input: {
-    flex: 1,
+  centered: { flex: 1, justifyContent: 'center', alignItems: 'center' },
+  searchBox: {
+    borderRadius: 18,
+    padding: 14,
+    borderWidth: 1.5,
+    gap: 10,
+  },
+  label: { fontSize: 14, fontWeight: '800' },
+  inputWrap: {
+    flexDirection: 'row',
+    alignItems: 'center',
     borderWidth: 1.5,
     borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 10,
+    paddingHorizontal: 12,
+    gap: 8,
+  },
+  input: {
+    flex: 1,
+    paddingVertical: 11,
     fontSize: 14,
   },
-  addBtn: {
-    borderBottomWidth: 3,
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    justifyContent: 'center',
+  clearBtn: { padding: 4 },
+  clearText: { fontSize: 15, fontWeight: '900' },
+  resultsWrap: { gap: 8, marginTop: 4 },
+  noMatch: { fontSize: 13, textAlign: 'center', paddingVertical: 8 },
+  resultRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 10,
+    borderRadius: 14,
+    borderWidth: 1,
   },
-  addBtnText: { color: '#FFF', fontWeight: '900', fontSize: 13 },
-  sectionTitle: { fontSize: 16, fontWeight: '900', marginTop: 6 },
-  empty: { fontSize: 13 },
-  friendCard: { borderWidth: 1.5, borderRadius: 18, padding: 14, gap: 10 },
-  friendTop: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  name: { fontSize: 15, fontWeight: '900' },
-  meta: { fontSize: 12, marginTop: 2, fontWeight: '600' },
-  bio: { fontSize: 12, marginTop: 4 },
-  song: { fontSize: 11, fontWeight: '700', marginTop: 3 },
-  actionsRow: { flexDirection: 'row', gap: 10, justifyContent: 'flex-end' },
-  chatBtn: { borderBottomWidth: 3, paddingHorizontal: 14, paddingVertical: 8, borderRadius: 10 },
+  followBtn: {
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 10,
+  },
+  followBtnText: { color: '#FFF', fontWeight: '900', fontSize: 12 },
+  followingPill: {
+    paddingHorizontal: 11,
+    paddingVertical: 7,
+    borderRadius: 10,
+    borderWidth: 1.5,
+  },
+  followingPillText: { fontWeight: '900', fontSize: 12 },
+  section: { fontSize: 17, fontWeight: '900', marginTop: 4 },
+  emptyCard: {
+    borderRadius: 16,
+    padding: 16,
+    borderWidth: 1.5,
+  },
+  emptyText: { fontSize: 13, lineHeight: 19 },
+  friendCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    borderRadius: 16,
+    padding: 14,
+    borderWidth: 1.5,
+  },
+  friendName: { fontSize: 15, fontWeight: '800' },
+  friendMeta: { fontSize: 12, marginTop: 1 },
+  friendSong: { fontSize: 11, marginTop: 3, fontWeight: '700' },
+  friendActions: { alignItems: 'flex-end', gap: 8 },
+  chatBtn: { paddingHorizontal: 12, paddingVertical: 7, borderRadius: 10 },
   chatBtnText: { color: '#FFF', fontWeight: '900', fontSize: 12 },
-  unfollowBtn: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10 },
-  unfollowText: { fontSize: 12, fontWeight: '700' },
-  feedCard: { borderWidth: 1.5, borderRadius: 14, padding: 14 },
+  unfollow: { fontWeight: '800', fontSize: 11 },
+  feedRow: {
+    borderRadius: 14,
+    padding: 14,
+    borderWidth: 1,
+    gap: 4,
+  },
   feedTitle: { fontSize: 14, fontWeight: '800' },
-  feedMsg: { fontSize: 13, marginTop: 2 },
+  feedMsg: { fontSize: 13 },
 });

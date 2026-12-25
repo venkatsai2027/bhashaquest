@@ -73,6 +73,7 @@ export const updateSettingsSchema = z.object({
 export const updateProfileSchema = z.object({
   displayName: z.string().trim().min(1).max(60).optional(),
   bio: z.string().trim().max(160).optional(),
+  nativeLanguage: z.string().trim().max(40).optional(),
   avatarKey: z
     .enum([
       'flame_shinobi',
