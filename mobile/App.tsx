@@ -15,6 +15,7 @@ import { SettingsScreen } from './src/screens/SettingsScreen';
 import { StoryScreen } from './src/screens/StoryScreen';
 import { FriendsScreen } from './src/screens/FriendsScreen';
 import { ChatScreen } from './src/screens/ChatScreen';
+import { VoiceCallScreen } from './src/screens/VoiceCallScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -93,6 +94,11 @@ function RootNavigator() {
               options={({ route }: any) => ({
                 title: `${route.params?.displayName || route.params?.username || 'Chat'}`,
               })}
+            />
+            <Stack.Screen
+              name="VoiceCall"
+              component={VoiceCallScreen}
+              options={{ headerShown: false, gestureEnabled: false }}
             />
           </>
         ) : (

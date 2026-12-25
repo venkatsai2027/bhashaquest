@@ -3,7 +3,6 @@ import {
   ActivityIndicator,
   Alert,
   KeyboardAvoidingView,
-  Linking,
   Platform,
   Pressable,
   ScrollView,
@@ -12,7 +11,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import { useRoute } from '@react-navigation/native';
+import { useNavigation, useRoute } from '@react-navigation/native';
 import { apiClient } from '../services/apiClient';
 import { useTheme } from '../context/ThemeContext';
 import { AvatarView } from '../components/AvatarView';
@@ -44,9 +43,9 @@ interface VoiceQuota {
 
 interface ActiveCallInfo {
   id: string;
-  roomUrl: string;
   startedByMe: boolean;
   expiresAt: string;
+  iceServers?: Array<Record<string, unknown>>;
 }
 
 function formatCountdown(expiresAtIso: string, nowMs: number): string {
@@ -59,6 +58,7 @@ function formatCountdown(expiresAtIso: string, nowMs: number): string {
 
 export const ChatScreen: React.FC = () => {
   const { palette } = useTheme();
+  const navigation = useNavigation<any>();
   const route = useRoute<any>();
   const username: string = route.params?.username;
   const scrollRef = useRef<ScrollView>(null);
@@ -115,12 +115,19 @@ export const ChatScreen: React.FC = () => {
     }
   };
 
-  const openVoiceRoom = async (roomUrl: string) => {
-    try {
-      await Linking.openURL(roomUrl);
-    } catch {
-      Alert.alert('Cannot open voice room', 'Please make sure a browser is installed.');
-    }
+  const enterInAppCall = (call: ActiveCallInfo) => {
+    navigation.navigate('VoiceCall', {
+      username,
+      displayName: friend?.displayName || username,
+      nativeLanguage: friend?.nativeLanguage,
+      avatarKey: friend?.avatarKey,
+      avatarUrl: friend?.avatarUrl,
+      rankColor: friend?.shinobiRank?.colorHex,
+      callId: call.id,
+      isCaller: call.startedByMe,
+      expiresAt: call.expiresAt,
+      iceServers: call.iceServers || [{ urls: 'stun:stun.l.google.com:19302' }],
+    });
   };
 
   const handleStartVoiceCall = async () => {
@@ -131,7 +138,7 @@ export const ChatScreen: React.FC = () => {
       setActiveCall(data.call);
       if (data.voiceQuota) setVoiceQuota(data.voiceQuota);
       await loadMessages();
-      await openVoiceRoom(data.call.roomUrl);
+      enterInAppCall(data.call);
     } catch (err: any) {
       Alert.alert(
         'Voice Practice Limit',
@@ -256,7 +263,7 @@ export const ChatScreen: React.FC = () => {
           </View>
           <Pressable
             style={[styles.joinCallBtn, { backgroundColor: palette.primary }]}
-            onPress={() => openVoiceRoom(activeCall.roomUrl)}
+            onPress={() => enterInAppCall(activeCall)}
           >
             <Text style={styles.joinCallText}>Join Call</Text>
           </Pressable>

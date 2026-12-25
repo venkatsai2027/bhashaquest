@@ -16,16 +16,49 @@ import { getShinobiRank } from '../services/shinobiRank.service';
 
 export const chatRouter = Router();
 
-// Free tier daily voice practice call limit (ready for Pro tier monetization later)
+// Free tier daily voice practice limit (ready for Pro tier monetization later)
 const FREE_DAILY_VOICE_MINUTES = 10;
 const FREE_DAILY_VOICE_SECONDS = FREE_DAILY_VOICE_MINUTES * 60;
 
-function startOfUtcDay(now: Date): Date {
-  return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+// In-memory WebRTC signaling mailbox keyed by callId (auto-purged after call ends/expires)
+interface SignalEvent {
+  seq: number;
+  senderId: string;
+  type: 'offer' | 'answer' | 'ice' | 'bye';
+  payload: unknown;
+  createdAt: number;
+}
+const signalStore = new Map<string, SignalEvent[]>();
+
+function pruneSignalStore() {
+  const cutoff = Date.now() - 20 * 60 * 1000;
+  for (const [callId, events] of signalStore.entries()) {
+    const last = events[events.length - 1];
+    if (!last || last.createdAt < cutoff) {
+      signalStore.delete(callId);
+    }
+  }
 }
 
-function buildVoiceRoomUrl(roomToken: string): string {
-  return `https://meet.jit.si/${roomToken}#config.startWithVideoMuted=true&config.startWithAudioMuted=false&config.prejoinPageEnabled=false&config.disableDeepLinking=true`;
+function getIceServers() {
+  const servers: Array<Record<string, unknown>> = [
+    { urls: 'stun:stun.l.google.com:19302' },
+    { urls: 'stun:stun1.l.google.com:19302' },
+    { urls: 'stun:stun2.l.google.com:19302' },
+    { urls: 'stun:stun.cloudflare.com:3478' },
+  ];
+  if (process.env.TURN_URL) {
+    servers.push({
+      urls: process.env.TURN_URL,
+      username: process.env.TURN_USERNAME || undefined,
+      credential: process.env.TURN_CREDENTIAL || undefined,
+    });
+  }
+  return servers;
+}
+
+function startOfUtcDay(now: Date): Date {
+  return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
 }
 
 async function getDailyVoiceUsedSeconds(userId: string, now: Date): Promise<number> {
@@ -88,6 +121,176 @@ async function resolveFriendForChat(currentUserId: string, username: string) {
 
   return friend;
 }
+
+// Self-hosted invisible WebRTC audio-only bridge loaded inside BhashaQuest's VoiceCallScreen WebView
+// Runs strictly audio-only (no video) with HD Opus + echoCancellation + noiseSuppression + autoGainControl
+chatRouter.get('/voice-bridge', (_req, res) => {
+  res.setHeader(
+    'Content-Security-Policy',
+    "default-src 'self'; script-src 'unsafe-inline'; connect-src 'self' https:; media-src 'self' blob:;"
+  );
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.send(`<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="background:#0B1220;color:#fff;margin:0;padding:0;">
+<audio id="remoteAudio" autoplay playsinline></audio>
+<script>
+(function() {
+  let pc = null;
+  let localStream = null;
+  let pollTimer = null;
+  let lastSeq = 0;
+  let stopped = false;
+
+  function emit(type, data) {
+    if (window.ReactNativeWebView && window.ReactNativeWebView.postMessage) {
+      window.ReactNativeWebView.postMessage(JSON.stringify({ type, ...(data || {}) }));
+    }
+  }
+
+  function preferHighQualityOpus(sdp) {
+    // Tune Opus for crystal-clear voice (FEC, DTX, 48kHz, 40kbps)
+    return sdp.replace(/a=fmtp:111 /g, 'a=fmtp:111 minptime=10;useinbandfec=1;usedtx=1;maxaveragebitrate=40000;');
+  }
+
+  async function postSignal(cfg, type, payload) {
+    await fetch(cfg.apiBaseUrl + '/chat/' + encodeURIComponent(cfg.username) + '/call/signal', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': 'Bearer ' + cfg.token
+      },
+      body: JSON.stringify({ callId: cfg.callId, type, payload })
+    });
+  }
+
+  window.startBhashaVoice = async function(cfg) {
+    try {
+      emit('status', { state: 'mic' });
+      localStream = await navigator.mediaDevices.getUserMedia({
+        video: false,
+        audio: {
+          echoCancellation: true,
+          noiseSuppression: true,
+          autoGainControl: true,
+          channelCount: 1,
+          sampleRate: 48000
+        }
+      });
+
+      pc = new RTCPeerConnection({ iceServers: cfg.iceServers || [] });
+      localStream.getAudioTracks().forEach(track => pc.addTrack(track, localStream));
+
+      pc.ontrack = (event) => {
+        const audioEl = document.getElementById('remoteAudio');
+        if (audioEl && event.streams && event.streams[0]) {
+          audioEl.srcObject = event.streams[0];
+          audioEl.play().catch(() => {});
+        }
+        emit('status', { state: 'connected' });
+      };
+
+      pc.onicecandidate = (event) => {
+        if (event.candidate) {
+          postSignal(cfg, 'ice', event.candidate).catch(() => {});
+        }
+      };
+
+      pc.onconnectionstatechange = () => {
+        const st = pc.connectionState;
+        if (st === 'connected') emit('status', { state: 'connected' });
+        else if (st === 'disconnected' || st === 'failed' || st === 'closed') {
+          emit('status', { state: st });
+        }
+      };
+
+      if (cfg.isCaller) {
+        emit('status', { state: 'ringing' });
+        const offer = await pc.createOffer({ offerToReceiveAudio: true, offerToReceiveVideo: false });
+        offer.sdp = preferHighQualityOpus(offer.sdp);
+        await pc.setLocalDescription(offer);
+        await postSignal(cfg, 'offer', offer);
+      } else {
+        emit('status', { state: 'connecting' });
+      }
+
+      const pendingIce = [];
+
+      const poll = async () => {
+        if (stopped) return;
+        try {
+          const resp = await fetch(
+            cfg.apiBaseUrl + '/chat/' + encodeURIComponent(cfg.username) + '/call/signal?callId=' + encodeURIComponent(cfg.callId) + '&after=' + lastSeq,
+            { headers: { 'Authorization': 'Bearer ' + cfg.token } }
+          );
+          if (!resp.ok) return;
+          const data = await resp.json();
+          if (data.ended) {
+            emit('status', { state: 'ended' });
+            window.stopBhashaVoice();
+            return;
+          }
+          for (const ev of (data.events || [])) {
+            if (ev.seq > lastSeq) lastSeq = ev.seq;
+            if (ev.type === 'bye') {
+              emit('status', { state: 'ended' });
+              window.stopBhashaVoice();
+              return;
+            }
+            if (ev.type === 'offer' && !cfg.isCaller) {
+              await pc.setRemoteDescription(new RTCSessionDescription(ev.payload));
+              for (const c of pendingIce.splice(0)) {
+                await pc.addIceCandidate(new RTCIceCandidate(c)).catch(() => {});
+              }
+              const answer = await pc.createAnswer();
+              answer.sdp = preferHighQualityOpus(answer.sdp);
+              await pc.setLocalDescription(answer);
+              await postSignal(cfg, 'answer', answer);
+            } else if (ev.type === 'answer' && cfg.isCaller) {
+              await pc.setRemoteDescription(new RTCSessionDescription(ev.payload));
+              for (const c of pendingIce.splice(0)) {
+                await pc.addIceCandidate(new RTCIceCandidate(c)).catch(() => {});
+              }
+            } else if (ev.type === 'ice') {
+              if (pc.remoteDescription && pc.remoteDescription.type) {
+                await pc.addIceCandidate(new RTCIceCandidate(ev.payload)).catch(() => {});
+              } else {
+                pendingIce.push(ev.payload);
+              }
+            }
+          }
+        } catch (e) {}
+      };
+
+      await poll();
+      pollTimer = setInterval(poll, 700);
+    } catch (err) {
+      emit('error', { message: err && err.message ? err.message : 'Microphone or WebRTC error' });
+    }
+  };
+
+  window.setBhashaMuted = function(muted) {
+    if (!localStream) return;
+    localStream.getAudioTracks().forEach(t => { t.enabled = !muted; });
+  };
+
+  window.stopBhashaVoice = function() {
+    stopped = true;
+    if (pollTimer) clearInterval(pollTimer);
+    if (pc) { try { pc.close(); } catch {} pc = null; }
+    if (localStream) {
+      localStream.getTracks().forEach(t => { try { t.stop(); } catch {} });
+      localStream = null;
+    }
+  };
+
+  emit('ready', {});
+})();
+</script>
+</body>
+</html>`);
+});
 
 chatRouter.get('/:username', requireAuth, async (req, res, next) => {
   try {
@@ -160,9 +363,9 @@ chatRouter.get('/:username', requireAuth, async (req, res, next) => {
       activeCall: activeCall
         ? {
             id: activeCall.id,
-            roomUrl: buildVoiceRoomUrl(activeCall.roomToken),
             startedByMe: activeCall.callerId === userId,
             expiresAt: activeCall.expiresAt.toISOString(),
+            iceServers: getIceServers(),
           }
         : null,
       messages,
@@ -211,9 +414,10 @@ chatRouter.post(
   }
 );
 
-// Start a private, zero-phone-number WebRTC voice practice call (free tier: 10 mins/day)
+// Start or join an in-app audio-only WebRTC voice practice call (free tier: 10 mins/day)
 chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => {
   try {
+    pruneSignalStore();
     const userId = req.user!.sub;
     const friend = await resolveFriendForChat(userId, String(req.params.username));
     const now = new Date();
@@ -228,7 +432,6 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
       );
     }
 
-    // Reuse an already-live call between these two friends if one exists
     let session = await prisma.voiceCallSession.findFirst({
       where: {
         endedAt: null,
@@ -242,7 +445,7 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
     });
 
     if (!session) {
-      const roomToken = `BhashaQuestVoice-${crypto.randomBytes(16).toString('hex')}`;
+      const roomToken = `bqvoice_${crypto.randomBytes(16).toString('hex')}`;
       const expiresAt = new Date(now.getTime() + remainingSeconds * 1000);
       session = await prisma.voiceCallSession.create({
         data: {
@@ -252,9 +455,9 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
           expiresAt,
         },
       });
+      signalStore.set(session.id, []);
 
-      // Drop an encrypted 30-min chat notification so the friend sees it immediately
-      const inviteText = '📞 Started a private Voice Practice Call — tap "Join Call" above to speak!';
+      const inviteText = '📞 Started an in-app Voice Practice Call — tap "Join Call" above to speak!';
       const encrypted = encryptChatText(inviteText);
       await prisma.chatMessage.create({
         data: {
@@ -271,9 +474,9 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
     res.status(201).json({
       call: {
         id: session.id,
-        roomUrl: buildVoiceRoomUrl(session.roomToken),
         startedByMe: session.callerId === userId,
         expiresAt: session.expiresAt.toISOString(),
+        iceServers: getIceServers(),
       },
       voiceQuota: {
         dailyLimitMinutes: FREE_DAILY_VOICE_MINUTES,
@@ -281,6 +484,68 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
         remainingSecondsToday: remainingSeconds,
       },
     });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Post WebRTC SDP offer / answer / ICE candidate for active call
+chatRouter.post('/:username/call/signal', requireAuth, async (req, res, next) => {
+  try {
+    const userId = req.user!.sub;
+    const friend = await resolveFriendForChat(userId, String(req.params.username));
+    const { callId, type, payload } = req.body || {};
+    if (!callId || !['offer', 'answer', 'ice', 'bye'].includes(type)) {
+      throw new AppError(400, 'Invalid signal payload');
+    }
+
+    const session = await prisma.voiceCallSession.findUnique({ where: { id: String(callId) } });
+    if (
+      !session ||
+      !((session.callerId === userId && session.calleeId === friend.id) ||
+        (session.callerId === friend.id && session.calleeId === userId))
+    ) {
+      throw new AppError(404, 'Call session not found');
+    }
+
+    const list = signalStore.get(session.id) || [];
+    const seq = list.length + 1;
+    list.push({ seq, senderId: userId, type, payload, createdAt: Date.now() });
+    signalStore.set(session.id, list);
+
+    res.status(201).json({ seq });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Poll WebRTC signals sent by the other participant
+chatRouter.get('/:username/call/signal', requireAuth, async (req, res, next) => {
+  try {
+    const userId = req.user!.sub;
+    const friend = await resolveFriendForChat(userId, String(req.params.username));
+    const callId = String(req.query.callId || '');
+    const after = Number(req.query.after || 0);
+
+    const session = await prisma.voiceCallSession.findUnique({ where: { id: callId } });
+    if (
+      !session ||
+      !((session.callerId === userId && session.calleeId === friend.id) ||
+        (session.callerId === friend.id && session.calleeId === userId))
+    ) {
+      res.json({ ended: true, events: [] });
+      return;
+    }
+
+    const now = new Date();
+    if (session.endedAt || session.expiresAt <= now) {
+      res.json({ ended: true, events: [] });
+      return;
+    }
+
+    const list = signalStore.get(session.id) || [];
+    const events = list.filter((e) => e.seq > after && e.senderId !== userId);
+    res.json({ ended: false, events });
   } catch (err) {
     next(err);
   }
@@ -312,6 +577,9 @@ chatRouter.post('/:username/call/end', requireAuth, async (req, res, next) => {
         where: { id: active.id },
         data: { endedAt: now, durationSeconds: elapsed },
       });
+      const list = signalStore.get(active.id) || [];
+      list.push({ seq: list.length + 1, senderId: userId, type: 'bye', payload: null, createdAt: Date.now() });
+      signalStore.set(active.id, list);
     }
 
     const usedSecondsToday = await getDailyVoiceUsedSeconds(userId, now);
