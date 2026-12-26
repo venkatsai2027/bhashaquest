@@ -30,6 +30,8 @@ import { VoiceCallScreen } from './src/screens/VoiceCallScreen';
 import { GroupsSpacesScreen } from './src/screens/GroupsSpacesScreen';
 import { GroupChatScreen } from './src/screens/GroupChatScreen';
 import { AudioSpaceScreen } from './src/screens/AudioSpaceScreen';
+import { PlusUpgradeScreen } from './src/screens/PlusUpgradeScreen';
+import { SpeakingMatchScreen } from './src/screens/SpeakingMatchScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -179,6 +181,16 @@ function RootNavigator() {
               name="AudioSpace"
               component={AudioSpaceScreen}
               options={{ headerShown: false, gestureEnabled: false }}
+            />
+            <Stack.Screen
+              name="PlusUpgrade"
+              component={PlusUpgradeScreen}
+              options={{ title: 'BhashaQuest Plus' }}
+            />
+            <Stack.Screen
+              name="SpeakingMatch"
+              component={SpeakingMatchScreen}
+              options={{ title: 'Speaking Partner Match' }}
             />
           </>
         ) : (

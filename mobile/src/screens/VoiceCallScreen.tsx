@@ -28,6 +28,9 @@ interface RouteParams {
   isCaller: boolean;
   expiresAt: string;
   iceServers: Array<Record<string, unknown>>;
+  isMatchCall?: boolean;
+  matchLanguage?: string;
+  isPlus?: boolean;
 }
 
 function formatDuration(totalSec: number): string {
@@ -113,7 +116,16 @@ export const VoiceCallScreen: React.FC = () => {
       const left = Math.max(0, Math.floor((new Date(params.expiresAt).getTime() - Date.now()) / 1000));
       setRemainingSec(left);
       if (left <= 0 && !endedRef.current) {
-        Alert.alert('Daily Free Limit Reached', 'Your 10-minute free daily voice practice session has ended.');
+        Alert.alert(
+          params.isMatchCall ? 'Practice Match Ended' : 'Daily Free Limit Reached',
+          params.isMatchCall
+            ? 'Your 5-minute free Speaking Partner match ended. Upgrade to BhashaQuest Plus for unlimited calls!'
+            : 'Your daily free voice allowance ended. Claim +15 extra minutes with a quick ad or upgrade to Plus!',
+          [
+            { text: 'OK' },
+            { text: 'Get +15m / Plus', onPress: () => navigation.navigate('PlusUpgrade') },
+          ]
+        );
         void handleHangUp();
       }
     }, 1000);
@@ -129,7 +141,32 @@ export const VoiceCallScreen: React.FC = () => {
     } catch {
       // ignore network error on hangup
     } finally {
-      if (navigation.canGoBack()) navigation.goBack();
+      if (params.isMatchCall && params.username) {
+        Alert.alert(
+          'Great Practice Call! 🤝',
+          `Want to send a Friend Request to ${params.displayName} (@${params.username})?`,
+          [
+            {
+              text: 'No Thanks',
+              style: 'cancel',
+              onPress: () => {
+                if (navigation.canGoBack()) navigation.goBack();
+              },
+            },
+            {
+              text: 'Add Friend',
+              onPress: async () => {
+                try {
+                  await apiClient.post(`/social/follow/${params.username}`);
+                } catch {}
+                if (navigation.canGoBack()) navigation.goBack();
+              },
+            },
+          ]
+        );
+      } else if (navigation.canGoBack()) {
+        navigation.goBack();
+      }
     }
   };
 
@@ -217,7 +254,7 @@ export const VoiceCallScreen: React.FC = () => {
           </Text>
         </View>
         <Text style={[styles.quotaText, { color: palette.textSecondary }]}>
-          Free practice time left today: {formatDuration(remainingSec)}
+          {params.isPlus ? '👑 Plus Unlimited Voice Call' : `${params.isMatchCall ? '🤝 Match time left' : 'Free practice time left today'}: ${formatDuration(remainingSec)}`}
         </Text>
       </View>
 

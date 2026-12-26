@@ -61,6 +61,18 @@ export const MainTabsScreen: React.FC = () => {
         <Text style={[styles.brandTitle, { color: palette.primary }]}>🔥 BhashaQuest</Text>
 
         <View style={styles.topActions}>
+          {/* BhashaQuest Plus & Daily Voice Minutes */}
+          <Pressable
+            style={[
+              styles.iconBtn,
+              { backgroundColor: 'rgba(245,158,11,0.16)', borderColor: '#F59E0B' },
+            ]}
+            onPress={() => navigation.navigate('PlusUpgrade')}
+            accessibilityLabel="BhashaQuest Plus"
+          >
+            <Text style={styles.iconEmoji}>👑</Text>
+          </Pressable>
+
           {/* Language Groups & Live Audio Spaces Icon */}
           <Pressable
             style={[

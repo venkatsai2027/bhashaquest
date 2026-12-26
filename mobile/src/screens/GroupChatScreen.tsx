@@ -100,7 +100,16 @@ export const GroupChatScreen: React.FC = () => {
         title: data.space.title,
       });
     } catch (err: any) {
-      Alert.alert('Cannot start Space', err?.response?.data?.error || 'Try again.');
+      const code = err?.response?.data?.code;
+      const msg = err?.response?.data?.error || 'Try again.';
+      if (code === 'SPACE_HOST_LIMIT') {
+        Alert.alert('👑 BhashaQuest Plus Perk', msg, [
+          { text: 'Not Now', style: 'cancel' },
+          { text: 'Upgrade to Plus', onPress: () => { setSpaceModal(false); navigation.navigate('PlusUpgrade'); } },
+        ]);
+      } else {
+        Alert.alert('Cannot start Space', msg);
+      }
     } finally {
       setStartingSpace(false);
     }

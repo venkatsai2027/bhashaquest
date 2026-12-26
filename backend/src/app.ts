@@ -18,6 +18,7 @@ import { socialRouter } from './routes/social.routes';
 import { chatRouter } from './routes/chat.routes';
 import { notificationsRouter } from './routes/notifications.routes';
 import { groupsRouter } from './routes/groups.routes';
+import { monetizationRouter } from './routes/monetization.routes';
 import { publicProfileRouter } from './routes/publicProfile.routes';
 import { startChatCleanupWorker } from './services/chatCrypto.service';
 
@@ -76,6 +77,7 @@ export function createApp() {
   app.use('/api/chat', chatRouter);
   app.use('/api/notifications', notificationsRouter);
   app.use('/api/groups', groupsRouter);
+  app.use('/api/monetization', monetizationRouter);
 
   startChatCleanupWorker();
 

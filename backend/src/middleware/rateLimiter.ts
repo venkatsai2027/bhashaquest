@@ -15,7 +15,8 @@ export const generalLimiter = rateLimit({
       p.includes('/voice-bridge') ||
       p.includes('/space-bridge') ||
       p.includes('/spaces/') && p.endsWith('/signal') ||
-      p === '/api/notifications/summary'
+      p === '/api/notifications/summary' ||
+      p.includes('/match/status')
     );
   },
   message: { error: 'Too many requests. Please slow down and try again shortly.' },

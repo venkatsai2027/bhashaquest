@@ -15,12 +15,13 @@ import {
 } from '../services/chatCrypto.service';
 import { getShinobiRank } from '../services/shinobiRank.service';
 import { sendExpoPush } from '../services/push.service';
+import { FREE_DAILY_CALL_MINUTES, REWARDED_BONUS_MINUTES, getUserEntitlements } from '../services/plus.service';
 import { createAppNotification } from './notifications.routes';
 
 export const chatRouter = Router();
 
 // Free tier daily voice practice limit (ready for Pro tier monetization later)
-const FREE_DAILY_VOICE_MINUTES = 10;
+const FREE_DAILY_VOICE_MINUTES = FREE_DAILY_CALL_MINUTES;
 const FREE_DAILY_VOICE_SECONDS = FREE_DAILY_VOICE_MINUTES * 60;
 
 // In-memory WebRTC signaling mailbox keyed by callId (auto-purged after call ends/expires)
@@ -86,6 +87,52 @@ async function getDailyVoiceUsedSeconds(userId: string, now: Date): Promise<numb
     }
   }
   return used;
+}
+
+async function resolveVoicePeer(currentUserId: string, username: string) {
+  const peer = await prisma.user.findUnique({
+    where: { username },
+    select: {
+      id: true,
+      username: true,
+      displayName: true,
+      nativeLanguage: true,
+      avatarKey: true,
+      avatarUrl: true,
+      xp: true,
+      expoPushToken: true,
+    },
+  });
+  if (!peer) throw new AppError(404, 'User not found');
+  if (peer.id === currentUserId) throw new AppError(400, 'Cannot call yourself');
+
+  const now = new Date();
+  const [friendRel, activeSession] = await Promise.all([
+    prisma.friendship.findFirst({
+      where: {
+        status: 'ACCEPTED',
+        OR: [
+          { followerId: currentUserId, followingId: peer.id },
+          { followerId: peer.id, followingId: currentUserId },
+        ],
+      },
+    }),
+    prisma.voiceCallSession.findFirst({
+      where: {
+        OR: [
+          { callerId: currentUserId, calleeId: peer.id },
+          { callerId: peer.id, calleeId: currentUserId },
+        ],
+        startedAt: { gte: new Date(now.getTime() - 6 * 60 * 60 * 1000) },
+      },
+      orderBy: { startedAt: 'desc' },
+    }),
+  ]);
+
+  if (!friendRel && !activeSession) {
+    throw new AppError(403, 'You must be friends or matched in Speaking Partner to use voice call');
+  }
+  return peer;
 }
 
 async function resolveFriendForChat(currentUserId: string, username: string) {
@@ -247,6 +294,7 @@ chatRouter.get('/conversations/list', requireAuth, async (req, res, next) => {
                 startedByMe: call.callerId === userId,
                 expiresAt: call.expiresAt.toISOString(),
                 iceServers: getIceServers(),
+        isPlus: entitlements.isPlus,
               }
             : null,
           _sortTs: sortTs,
@@ -705,14 +753,15 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
     const friend = await resolveFriendForChat(userId, String(req.params.username));
     const now = new Date();
 
-    const usedSecondsToday = await getDailyVoiceUsedSeconds(userId, now);
-    const remainingSeconds = Math.max(0, FREE_DAILY_VOICE_SECONDS - usedSecondsToday);
+    const entitlements = await getUserEntitlements(userId);
+    const remainingSeconds = entitlements.dailyCallRemainingSeconds;
 
-    if (remainingSeconds < 30) {
-      throw new AppError(
-        403,
-        `Daily free voice practice limit reached (${FREE_DAILY_VOICE_MINUTES} mins/day). Unlimited Pro voice calls coming soon!`
-      );
+    if (!entitlements.isPlus && remainingSeconds < 30) {
+      res.status(403).json({
+        error: `Daily free voice limit reached (${FREE_DAILY_CALL_MINUTES} mins/day). Watch a quick rewarded ad for +${REWARDED_BONUS_MINUTES} extra mins or upgrade to BhashaQuest Plus (₹99/mo) for unlimited calling!`,
+        code: 'CALL_LIMIT_REACHED',
+      });
+      return;
     }
 
     let session = await prisma.voiceCallSession.findFirst({
@@ -819,7 +868,7 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
 chatRouter.post('/:username/call/signal', realtimeLimiter, requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const friend = await resolveFriendForChat(userId, String(req.params.username));
+    const friend = await resolveVoicePeer(userId, String(req.params.username));
     const { callId, type, payload } = req.body || {};
     if (!callId || !['offer', 'answer', 'ice', 'bye'].includes(type)) {
       throw new AppError(400, 'Invalid signal payload');
@@ -849,7 +898,7 @@ chatRouter.post('/:username/call/signal', realtimeLimiter, requireAuth, async (r
 chatRouter.get('/:username/call/signal', realtimeLimiter, requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const friend = await resolveFriendForChat(userId, String(req.params.username));
+    const friend = await resolveVoicePeer(userId, String(req.params.username));
     const callId = String(req.query.callId || '');
     const after = Number(req.query.after || 0);
 
@@ -880,7 +929,7 @@ chatRouter.get('/:username/call/signal', realtimeLimiter, requireAuth, async (re
 chatRouter.post('/:username/call/end', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const friend = await resolveFriendForChat(userId, String(req.params.username));
+    const friend = await resolveVoicePeer(userId, String(req.params.username));
     const now = new Date();
 
     const active = await prisma.voiceCallSession.findFirst({

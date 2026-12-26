@@ -49,6 +49,14 @@ model User {
   lastPracticedDate   DateTime?
   failedLoginAttempts Int              @default(0)
   lockedUntil         DateTime?
+  isPlus              Boolean          @default(false)
+  plusPlan            String?
+  plusExpiresAt       DateTime?
+  speakingLevel       String           @default("beginner")
+  dailyCallBonusSeconds Int            @default(0)
+  dailyMatchesUsed    Int              @default(0)
+  dailySpacesHosted   Int              @default(0)
+  usageResetDate      DateTime?
   createdAt           DateTime         @default(now())
   updatedAt           DateTime         @updatedAt
 
@@ -70,6 +78,7 @@ model User {
   groupMessages       GroupMessage[]
   hostedSpaces        AudioSpace[]             @relation("SpaceHost")
   spaceParticipations AudioSpaceParticipant[]
+  voiceMatchTickets   VoiceMatchTicket[]
 
   @@index([email])
 }
@@ -382,4 +391,22 @@ model AudioSpaceParticipant {
 
   @@unique([spaceId, userId])
   @@index([spaceId, lastSeenAt])
+}
+
+model VoiceMatchTicket {
+  id             String   @id @default(cuid())
+  userId         String
+  languageCode   String
+  userLevel      String   @default("beginner")
+  preferredLevel String   @default("any")
+  status         String   @default("WAITING") // WAITING | MATCHED | CANCELLED
+  matchedUserId  String?
+  callSessionId  String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([status, languageCode, createdAt])
+  @@index([userId, status])
 }

@@ -140,10 +140,16 @@ export const ChatScreen: React.FC = () => {
       await loadMessages();
       enterInAppCall(data.call);
     } catch (err: any) {
-      Alert.alert(
-        'Voice Practice Limit',
-        err?.response?.data?.error || 'Could not start voice practice call.'
-      );
+      const code = err?.response?.data?.code;
+      const msg = err?.response?.data?.error || 'Could not start voice practice call.';
+      if (code === 'CALL_LIMIT_REACHED') {
+        Alert.alert('Daily Free Call Limit', msg, [
+          { text: 'Not Now', style: 'cancel' },
+          { text: 'Get +15m Ad / Plus 👑', onPress: () => navigation.navigate('PlusUpgrade') },
+        ]);
+      } else {
+        Alert.alert('Voice Practice Limit', msg);
+      }
     } finally {
       setCalling(false);
     }

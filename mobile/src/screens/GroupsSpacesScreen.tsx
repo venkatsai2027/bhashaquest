@@ -464,6 +464,18 @@ export const GroupsSpacesScreen: React.FC = () => {
 };
 
 const styles = StyleSheet.create({
+  matchBanner: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: 14,
+    borderRadius: 16,
+    borderWidth: 1.5,
+    gap: 10,
+    marginBottom: 4,
+  },
+  matchBannerPill: { color: '#A5B4FC', fontSize: 11, fontWeight: '900' },
+  matchBannerTitle: { color: '#FFFFFF', fontSize: 16, fontWeight: '900' },
+  matchBannerSub: { color: '#CBD5E1', fontSize: 12 },
   container: { flex: 1 },
   content: { padding: 14, gap: 12, paddingBottom: 32 },
   centered: { flex: 1, justifyContent: 'center', alignItems: 'center' },

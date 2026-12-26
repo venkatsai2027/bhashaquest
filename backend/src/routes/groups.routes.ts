@@ -7,6 +7,7 @@ import { AppError } from '../middleware/errorHandler';
 import { decryptChatText, encryptChatText } from '../services/chatCrypto.service';
 import { getShinobiRank } from '../services/shinobiRank.service';
 import { sendExpoPush } from '../services/push.service';
+import { FREE_DAILY_SPACES_HOSTED, getUserEntitlements, isUserPlusActive } from '../services/plus.service';
 import { createAppNotification } from './notifications.routes';
 
 export const groupsRouter = Router();
@@ -419,7 +420,7 @@ groupsRouter.get('/', requireAuth, async (req, res, next) => {
                 where: { isLive: true },
                 take: 1,
                 include: {
-                  host: { select: { username: true, displayName: true, avatarKey: true, avatarUrl: true } },
+                  host: { select: { username: true, displayName: true, avatarKey: true, avatarUrl: true, isPlus: true, plusExpiresAt: true } },
                   participants: {
                     where: { lastSeenAt: { gte: staleCutoff } },
                     select: { id: true, role: true },
@@ -464,7 +465,7 @@ groupsRouter.get('/', requireAuth, async (req, res, next) => {
         },
         include: {
           group: { select: { id: true, name: true, languageCode: true } },
-          host: { select: { username: true, displayName: true, avatarKey: true, avatarUrl: true, xp: true } },
+          host: { select: { username: true, displayName: true, avatarKey: true, avatarUrl: true, xp: true, isPlus: true, plusExpiresAt: true } },
           participants: {
             where: { lastSeenAt: { gte: staleCutoff } },
             include: {
@@ -552,6 +553,17 @@ groupsRouter.post('/', requireAuth, async (req, res, next) => {
     if (name.length < 2 || name.length > 50) {
       throw new AppError(400, 'Group name must be 2 to 50 characters');
     }
+    if (!isPublic) {
+      const entitlements = await getUserEntitlements(userId);
+      if (!entitlements.canCreatePrivateGroups) {
+        res.status(403).json({
+          error: 'Private invite-only Language Groups are a BhashaQuest Plus perk (₹99/mo).',
+          code: 'PLUS_REQUIRED',
+        });
+        return;
+      }
+    }
+
     const safeLang = VALID_LANGS.has(languageCode) ? languageCode : 'kn';
     const inviteCode = generateInviteCode(safeLang);
 
@@ -846,6 +858,22 @@ groupsRouter.post('/:groupId/spaces/start', requireAuth, async (req, res, next) 
     });
 
     if (!space) {
+      const entitlements = await getUserEntitlements(userId);
+      if (!entitlements.isPlus && (entitlements.dailySpacesRemaining ?? 0) <= 0) {
+        res.status(403).json({
+          error: `Free users can host ${FREE_DAILY_SPACES_HOSTED} Live Space per day. Upgrade to BhashaQuest Plus (₹99/mo) for unlimited Space hosting & a Pro Host badge!`,
+          code: 'SPACE_HOST_LIMIT',
+        });
+        return;
+      }
+
+      if (!entitlements.isPlus) {
+        await prisma.user.update({
+          where: { id: userId },
+          data: { dailySpacesHosted: { increment: 1 } },
+        });
+      }
+
       const title = rawTitle || `${group.name} Live Voice Practice 🎙️`;
       space = await prisma.audioSpace.create({
         data: {
