@@ -6,10 +6,11 @@ import { followFriendSchema } from '../validators/schemas';
 import { AppError } from '../middleware/errorHandler';
 import { getShinobiRank } from '../services/shinobiRank.service';
 import { sendExpoPush } from '../services/push.service';
+import { createAppNotification } from './notifications.routes';
 
 export const socialRouter = Router();
 
-// Instagram-style live dynamic user search by partial username or display name
+// Live dynamic user search with Facebook-style friendship status
 socialRouter.get('/search', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
@@ -19,7 +20,7 @@ socialRouter.get('/search', requireAuth, async (req, res, next) => {
       return;
     }
 
-    const [matches, myFollows] = await Promise.all([
+    const [matches, relations] = await Promise.all([
       prisma.user.findMany({
         where: {
           id: { not: userId },
@@ -43,26 +44,43 @@ socialRouter.get('/search', requireAuth, async (req, res, next) => {
         },
       }),
       prisma.friendship.findMany({
-        where: { followerId: userId },
-        select: { followingId: true },
+        where: {
+          OR: [{ followerId: userId }, { followingId: userId }],
+        },
+        select: { followerId: true, followingId: true, status: true },
       }),
     ]);
 
-    const followingSet = new Set(myFollows.map((f) => f.followingId));
+    const statusByUser = new Map<string, 'ACCEPTED' | 'PENDING_SENT' | 'PENDING_RECEIVED'>();
+    for (const r of relations) {
+      const otherId = r.followerId === userId ? r.followingId : r.followerId;
+      if (r.status === 'ACCEPTED') {
+        statusByUser.set(otherId, 'ACCEPTED');
+      } else if (r.status === 'PENDING' && statusByUser.get(otherId) !== 'ACCEPTED') {
+        statusByUser.set(
+          otherId,
+          r.followerId === userId ? 'PENDING_SENT' : 'PENDING_RECEIVED'
+        );
+      }
+    }
 
     res.json({
-      users: matches.map((u) => ({
-        username: u.username,
-        displayName: u.displayName,
-        nativeLanguage: u.nativeLanguage,
-        bio: u.bio,
-        avatarKey: u.avatarKey,
-        avatarUrl: u.avatarUrl,
-        xp: u.xp,
-        currentStreak: u.currentStreak,
-        isFollowing: followingSet.has(u.id),
-        shinobiRank: getShinobiRank(u.xp),
-      })),
+      users: matches.map((u) => {
+        const friendStatus = statusByUser.get(u.id) || 'NONE';
+        return {
+          username: u.username,
+          displayName: u.displayName,
+          nativeLanguage: u.nativeLanguage,
+          bio: u.bio,
+          avatarKey: u.avatarKey,
+          avatarUrl: u.avatarUrl,
+          xp: u.xp,
+          currentStreak: u.currentStreak,
+          friendStatus,
+          isFollowing: friendStatus === 'ACCEPTED',
+          shinobiRank: getShinobiRank(u.xp),
+        };
+      }),
     });
   } catch (err) {
     next(err);
@@ -73,33 +91,53 @@ socialRouter.get('/friends', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
 
-    const [followingRows, followersCount] = await Promise.all([
-      prisma.friendship.findMany({
-        where: { followerId: userId },
-        include: {
-          following: {
-            select: {
-              id: true,
-              username: true,
-              displayName: true,
-              nativeLanguage: true,
-              bio: true,
-              avatarKey: true,
-              avatarUrl: true,
-              favoriteSongTitle: true,
-              favoriteSongArtist: true,
-              xp: true,
-              currentStreak: true,
-              activeLanguageCode: true,
-            },
-          },
-        },
-        orderBy: { createdAt: 'desc' },
-      }),
-      prisma.friendship.count({ where: { followingId: userId } }),
-    ]);
+    const userSelect = {
+      id: true,
+      username: true,
+      displayName: true,
+      nativeLanguage: true,
+      bio: true,
+      avatarKey: true,
+      avatarUrl: true,
+      favoriteSongTitle: true,
+      favoriteSongArtist: true,
+      xp: true,
+      currentStreak: true,
+      activeLanguageCode: true,
+    };
 
-    const friendIds = followingRows.map((r) => r.following.id);
+    const allRelations = await prisma.friendship.findMany({
+      where: {
+        OR: [{ followerId: userId }, { followingId: userId }],
+      },
+      include: {
+        follower: { select: userSelect },
+        following: { select: userSelect },
+      },
+      orderBy: { createdAt: 'desc' },
+    });
+
+    const acceptedMap = new Map<string, typeof allRelations[number]['follower']>();
+    const incomingRequests: Array<typeof allRelations[number]['follower']> = [];
+    const sentRequests: Array<typeof allRelations[number]['following']> = [];
+
+    for (const rel of allRelations) {
+      if (rel.status === 'ACCEPTED') {
+        const other = rel.followerId === userId ? rel.following : rel.follower;
+        if (!acceptedMap.has(other.id)) {
+          acceptedMap.set(other.id, other);
+        }
+      } else if (rel.status === 'PENDING') {
+        if (rel.followingId === userId && !acceptedMap.has(rel.follower.id)) {
+          incomingRequests.push(rel.follower);
+        } else if (rel.followerId === userId && !acceptedMap.has(rel.following.id)) {
+          sentRequests.push(rel.following);
+        }
+      }
+    }
+
+    const acceptedUsers = Array.from(acceptedMap.values());
+    const friendIds = acceptedUsers.map((u) => u.id);
 
     const recentProgress =
       friendIds.length > 0
@@ -114,22 +152,29 @@ socialRouter.get('/friends', requireAuth, async (req, res, next) => {
           })
         : [];
 
+    const serialize = (u: typeof allRelations[number]['follower']) => ({
+      username: u.username,
+      displayName: u.displayName,
+      nativeLanguage: u.nativeLanguage,
+      bio: u.bio,
+      avatarKey: u.avatarKey,
+      avatarUrl: u.avatarUrl,
+      favoriteSongTitle: u.favoriteSongTitle,
+      favoriteSongArtist: u.favoriteSongArtist,
+      xp: u.xp,
+      currentStreak: u.currentStreak,
+      activeLanguageCode: u.activeLanguageCode,
+      shinobiRank: getShinobiRank(u.xp),
+    });
+
+    const friendsList = acceptedUsers.map(serialize);
+
     res.json({
-      followersCount,
-      following: followingRows.map((r) => ({
-        username: r.following.username,
-        displayName: r.following.displayName,
-        nativeLanguage: r.following.nativeLanguage,
-        bio: r.following.bio,
-        avatarKey: r.following.avatarKey,
-        avatarUrl: r.following.avatarUrl,
-        favoriteSongTitle: r.following.favoriteSongTitle,
-        favoriteSongArtist: r.following.favoriteSongArtist,
-        xp: r.following.xp,
-        currentStreak: r.following.currentStreak,
-        activeLanguageCode: r.following.activeLanguageCode,
-        shinobiRank: getShinobiRank(r.following.xp),
-      })),
+      followersCount: friendsList.length,
+      following: friendsList,
+      friends: friendsList,
+      incomingRequests: incomingRequests.map(serialize),
+      sentRequests: sentRequests.map(serialize),
       feed: recentProgress.map((p) => ({
         id: p.id,
         username: p.user.username,
@@ -143,66 +188,233 @@ socialRouter.get('/friends', requireAuth, async (req, res, next) => {
   }
 });
 
+// Send a Facebook-style Friend Request (auto-accepts if they already requested you)
+async function handleSendRequest(userId: string, username: string) {
+  const target = await prisma.user.findUnique({
+    where: { username },
+    select: { id: true, username: true, displayName: true, expoPushToken: true },
+  });
+
+  if (!target) {
+    throw new AppError(404, `No learner found with username "${username}"`);
+  }
+  if (target.id === userId) {
+    throw new AppError(400, 'You cannot send a friend request to yourself');
+  }
+
+  const me = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { username: true, displayName: true },
+  });
+
+  // Check if already accepted friends
+  const existingAccepted = await prisma.friendship.findFirst({
+    where: {
+      status: 'ACCEPTED',
+      OR: [
+        { followerId: userId, followingId: target.id },
+        { followerId: target.id, followingId: userId },
+      ],
+    },
+  });
+  if (existingAccepted) {
+    return { status: 'ACCEPTED', message: `You and ${target.displayName} are already friends!` };
+  }
+
+  // Check if target ALREADY sent a pending request to me -> accept immediately
+  const reversePending = await prisma.friendship.findFirst({
+    where: { followerId: target.id, followingId: userId, status: 'PENDING' },
+  });
+  if (reversePending) {
+    await prisma.friendship.update({
+      where: { id: reversePending.id },
+      data: { status: 'ACCEPTED' },
+    });
+
+    await createAppNotification({
+      userId: target.id,
+      actorId: userId,
+      type: 'FRIEND_ACCEPTED',
+      title: '🤝 Friend Request Accepted!',
+      body: `${me?.displayName || 'Your friend'} (@${me?.username || ''}) accepted your friend request.`,
+      data: { screen: 'Chat', username: me?.username || '', displayName: me?.displayName || '' },
+    });
+
+    void sendExpoPush({
+      to: target.expoPushToken,
+      title: '🤝 Friend Request Accepted!',
+      body: `${me?.displayName || 'Your friend'} (@${me?.username || ''}) is now your BhashaQuest friend!`,
+      channelId: 'social',
+      priority: 'high',
+      data: { screen: 'Friends' },
+    });
+
+    return { status: 'ACCEPTED', message: `You and ${target.displayName} are now friends!` };
+  }
+
+  // Otherwise create/keep PENDING request
+  await prisma.friendship.upsert({
+    where: {
+      followerId_followingId: { followerId: userId, followingId: target.id },
+    },
+    update: { status: 'PENDING' },
+    create: {
+      followerId: userId,
+      followingId: target.id,
+      status: 'PENDING',
+    },
+  });
+
+  await createAppNotification({
+    userId: target.id,
+    actorId: userId,
+    type: 'FRIEND_REQUEST',
+    title: '👋 New Friend Request',
+    body: `${me?.displayName || 'A learner'} (@${me?.username || ''}) sent you a friend request.`,
+    data: { screen: 'Friends', username: me?.username || '' },
+  });
+
+  void sendExpoPush({
+    to: target.expoPushToken,
+    title: '👋 New Friend Request',
+    body: `${me?.displayName || 'A learner'} (@${me?.username || ''}) wants to be friends on BhashaQuest.`,
+    channelId: 'social',
+    priority: 'high',
+    data: { screen: 'Friends' },
+  });
+
+  return {
+    status: 'PENDING_SENT',
+    message: `Friend request sent to ${target.displayName} (@${target.username})`,
+  };
+}
+
 socialRouter.post(
   '/follow',
   requireAuth,
   validateBody(followFriendSchema),
   async (req, res, next) => {
     try {
-      const target = await prisma.user.findUnique({
-        where: { username: req.body.username },
-        select: { id: true, username: true, displayName: true, expoPushToken: true },
-      });
-
-      if (!target) {
-        throw new AppError(404, `No learner found with username "${req.body.username}"`);
-      }
-      if (target.id === req.user!.sub) {
-        throw new AppError(400, 'You cannot follow yourself');
-      }
-
-      await prisma.friendship.upsert({
-        where: {
-          followerId_followingId: { followerId: req.user!.sub, followingId: target.id },
-        },
-        update: {},
-        create: {
-          followerId: req.user!.sub,
-          followingId: target.id,
-        },
-      });
-
-      const me = await prisma.user.findUnique({
-        where: { id: req.user!.sub },
-        select: { username: true, displayName: true },
-      });
-      void sendExpoPush({
-        to: target.expoPushToken,
-        title: '🎉 New Shinobi Friend!',
-        body: `${me?.displayName || 'A learner'} (@${me?.username || ''}) started following you on BhashaQuest.`,
-        channelId: 'social',
-        priority: 'default',
-        data: { screen: 'Friends' },
-      });
-
-      res.status(201).json({
-        message: `Now following ${target.displayName} (@${target.username})`,
-      });
+      const result = await handleSendRequest(req.user!.sub, req.body.username);
+      res.status(201).json(result);
     } catch (err) {
       next(err);
     }
   }
 );
 
+socialRouter.post(
+  '/request',
+  requireAuth,
+  validateBody(followFriendSchema),
+  async (req, res, next) => {
+    try {
+      const result = await handleSendRequest(req.user!.sub, req.body.username);
+      res.status(201).json(result);
+    } catch (err) {
+      next(err);
+    }
+  }
+);
+
+// Accept an incoming friend request
+socialRouter.post('/requests/:username/accept', requireAuth, async (req, res, next) => {
+  try {
+    const userId = req.user!.sub;
+    const requester = await prisma.user.findUnique({
+      where: { username: String(req.params.username) },
+      select: { id: true, username: true, displayName: true, expoPushToken: true },
+    });
+    if (!requester) {
+      throw new AppError(404, 'User not found');
+    }
+
+    const reqRow = await prisma.friendship.findFirst({
+      where: { followerId: requester.id, followingId: userId, status: 'PENDING' },
+    });
+    if (!reqRow) {
+      throw new AppError(404, 'No pending friend request from this user');
+    }
+
+    await prisma.friendship.update({
+      where: { id: reqRow.id },
+      data: { status: 'ACCEPTED' },
+    });
+
+    // Mark related friend request notifications as read
+    await prisma.appNotification.updateMany({
+      where: { userId, actorId: requester.id, type: 'FRIEND_REQUEST', isRead: false },
+      data: { isRead: true },
+    });
+
+    const me = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { username: true, displayName: true },
+    });
+
+    await createAppNotification({
+      userId: requester.id,
+      actorId: userId,
+      type: 'FRIEND_ACCEPTED',
+      title: '🤝 Friend Request Accepted!',
+      body: `${me?.displayName || 'Your friend'} (@${me?.username || ''}) accepted your friend request.`,
+      data: { screen: 'Chat', username: me?.username || '', displayName: me?.displayName || '' },
+    });
+
+    void sendExpoPush({
+      to: requester.expoPushToken,
+      title: '🤝 Friend Request Accepted!',
+      body: `${me?.displayName || 'Your friend'} (@${me?.username || ''}) accepted your friend request!`,
+      channelId: 'social',
+      priority: 'high',
+      data: { screen: 'Friends' },
+    });
+
+    res.json({ status: 'ACCEPTED', message: `You and ${requester.displayName} are now friends!` });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Decline an incoming friend request
+socialRouter.post('/requests/:username/decline', requireAuth, async (req, res, next) => {
+  try {
+    const userId = req.user!.sub;
+    const requester = await prisma.user.findUnique({
+      where: { username: String(req.params.username) },
+      select: { id: true },
+    });
+    if (requester) {
+      await prisma.friendship.deleteMany({
+        where: { followerId: requester.id, followingId: userId, status: 'PENDING' },
+      });
+      await prisma.appNotification.updateMany({
+        where: { userId, actorId: requester.id, type: 'FRIEND_REQUEST', isRead: false },
+        data: { isRead: true },
+      });
+    }
+    res.json({ declined: true });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Cancel sent request or unfriend (deletes friendship in either direction)
 socialRouter.delete('/follow/:username', requireAuth, async (req, res, next) => {
   try {
+    const userId = req.user!.sub;
     const target = await prisma.user.findUnique({
       where: { username: String(req.params.username) },
       select: { id: true },
     });
     if (target) {
       await prisma.friendship.deleteMany({
-        where: { followerId: req.user!.sub, followingId: target.id },
+        where: {
+          OR: [
+            { followerId: userId, followingId: target.id },
+            { followerId: target.id, followingId: userId },
+          ],
+        },
       });
     }
     res.status(204).send();

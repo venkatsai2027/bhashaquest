@@ -48,16 +48,18 @@ export const VoiceCallScreen: React.FC = () => {
 
   const [permissionGranted, setPermissionGranted] = useState(false);
   const [token, setToken] = useState<string | null>(null);
-  const [status, setStatus] = useState<'mic' | 'ringing' | 'connecting' | 'connected' | 'ended'>(
-    params.isCaller ? 'ringing' : 'connecting'
-  );
+  const [status, setStatus] = useState<
+    'mic' | 'ringing' | 'connecting' | 'reconnecting' | 'connected' | 'ended'
+  >(params.isCaller ? 'ringing' : 'connecting');
   const [muted, setMuted] = useState(false);
+  const [speakerOn, setSpeakerOn] = useState(true);
+  const [micReady, setMicReady] = useState(false);
+  const [remoteReady, setRemoteReady] = useState(false);
   const [elapsedSec, setElapsedSec] = useState(0);
   const [remainingSec, setRemainingSec] = useState(() =>
     Math.max(0, Math.floor((new Date(params.expiresAt).getTime() - Date.now()) / 1000))
   );
 
-  // Subtle pulsing ring animation behind avatar
   useEffect(() => {
     const loop = Animated.loop(
       Animated.sequence([
@@ -69,7 +71,6 @@ export const VoiceCallScreen: React.FC = () => {
     return () => loop.stop();
   }, [pulseAnim]);
 
-  // Request Android RECORD_AUDIO runtime permission + load JWT
   useEffect(() => {
     (async () => {
       if (Platform.OS === 'android') {
@@ -88,6 +89,12 @@ export const VoiceCallScreen: React.FC = () => {
           return;
         }
       }
+      // Ensure access token is fresh before starting WebRTC signaling
+      try {
+        await apiClient.get('/progress/me');
+      } catch {
+        // use existing token
+      }
       const accessToken = await getAccessToken();
       if (!accessToken) {
         navigation.goBack();
@@ -98,7 +105,6 @@ export const VoiceCallScreen: React.FC = () => {
     })();
   }, []);
 
-  // Call duration & daily quota countdown
   useEffect(() => {
     const timer = setInterval(() => {
       if (status === 'connected') {
@@ -108,7 +114,7 @@ export const VoiceCallScreen: React.FC = () => {
       setRemainingSec(left);
       if (left <= 0 && !endedRef.current) {
         Alert.alert('Daily Free Limit Reached', 'Your 10-minute free daily voice practice session has ended.');
-        handleHangUp();
+        void handleHangUp();
       }
     }, 1000);
     return () => clearInterval(timer);
@@ -127,7 +133,6 @@ export const VoiceCallScreen: React.FC = () => {
     }
   };
 
-  // Cleanup if user navigates away
   useEffect(() => {
     return () => {
       if (!endedRef.current) {
@@ -145,6 +150,14 @@ export const VoiceCallScreen: React.FC = () => {
     );
   };
 
+  const toggleSpeaker = () => {
+    const next = !speakerOn;
+    setSpeakerOn(next);
+    webViewRef.current?.injectJavaScript(
+      `window.setBhashaSpeaker && window.setBhashaSpeaker(${next ? 'true' : 'false'}); true;`
+    );
+  };
+
   const handleWebViewMessage = (event: any) => {
     try {
       const msg = JSON.parse(event.nativeEvent.data);
@@ -158,11 +171,15 @@ export const VoiceCallScreen: React.FC = () => {
           iceServers: params.iceServers,
         });
         webViewRef.current?.injectJavaScript(`window.startBhashaVoice(${cfg}); true;`);
+      } else if (msg.type === 'audio') {
+        if (msg.micReady) setMicReady(true);
+        if (msg.remoteReady) setRemoteReady(true);
       } else if (msg.type === 'status') {
         if (msg.state === 'connected') setStatus('connected');
         else if (msg.state === 'ringing') setStatus('ringing');
         else if (msg.state === 'connecting') setStatus('connecting');
-        else if (msg.state === 'ended' || msg.state === 'disconnected' || msg.state === 'failed') {
+        else if (msg.state === 'reconnecting') setStatus('reconnecting');
+        else if (msg.state === 'ended') {
           if (!endedRef.current) {
             endedRef.current = true;
             if (navigation.canGoBack()) navigation.goBack();
@@ -170,7 +187,7 @@ export const VoiceCallScreen: React.FC = () => {
         }
       } else if (msg.type === 'error') {
         Alert.alert('Voice Call Error', msg.message || 'Could not access microphone.');
-        handleHangUp();
+        void handleHangUp();
       }
     } catch {
       // ignore malformed messages
@@ -180,9 +197,11 @@ export const VoiceCallScreen: React.FC = () => {
   const statusLabel =
     status === 'connected'
       ? `🔒 Connected • ${formatDuration(elapsedSec)}`
-      : status === 'ringing'
-        ? 'Ringing friend... Waiting for them to tap Join Call'
-        : 'Connecting encrypted audio...';
+      : status === 'reconnecting'
+        ? '🔄 Reconnecting audio...'
+        : status === 'ringing'
+          ? 'Ringing friend... Waiting for them to answer'
+          : 'Connecting encrypted audio...';
 
   return (
     <View style={[styles.container, { backgroundColor: palette.background }]}>
@@ -234,7 +253,8 @@ export const VoiceCallScreen: React.FC = () => {
           {statusLabel}
         </Text>
         <Text style={[styles.qualityPill, { color: palette.textSecondary }]}>
-          🎙️ HD Opus Audio • Echo & Noise Cancellation On
+          {micReady ? '🎙️ Mic Live' : '🎙️ Starting Mic...'} •{' '}
+          {remoteReady ? '🔊 Two-Way Audio Active' : '⏳ Waiting for friend audio'}
         </Text>
       </View>
 
@@ -260,11 +280,26 @@ export const VoiceCallScreen: React.FC = () => {
           onPress={handleHangUp}
         >
           <Text style={styles.endEmoji}>📞</Text>
-          <Text style={styles.endLabel}>End Call</Text>
+          <Text style={styles.endLabel}>End</Text>
+        </Pressable>
+
+        <Pressable
+          style={[
+            styles.controlBtn,
+            {
+              backgroundColor: speakerOn ? palette.infoBg : palette.surfaceElevated,
+              borderColor: speakerOn ? palette.blue : palette.border,
+            },
+          ]}
+          onPress={toggleSpeaker}
+        >
+          <Text style={styles.controlEmoji}>{speakerOn ? '🔊' : '🔈'}</Text>
+          <Text style={[styles.controlLabel, { color: palette.textPrimary }]}>
+            {speakerOn ? 'Speaker' : 'Soft'}
+          </Text>
         </Pressable>
       </View>
 
-      {/* Hidden self-hosted HTTPS WebRTC audio engine */}
       {permissionGranted && token ? (
         <View style={styles.hiddenEngine} pointerEvents="none">
           <WebView
@@ -288,7 +323,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     justifyContent: 'space-between',
-    paddingHorizontal: 24,
+    paddingHorizontal: 20,
     paddingTop: 58,
     paddingBottom: 46,
   },
@@ -319,29 +354,29 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    gap: 28,
+    gap: 20,
   },
   controlBtn: {
-    width: 84,
-    height: 84,
-    borderRadius: 42,
+    width: 78,
+    height: 78,
+    borderRadius: 39,
     borderWidth: 1.5,
     justifyContent: 'center',
     alignItems: 'center',
     gap: 4,
   },
-  controlEmoji: { fontSize: 24 },
-  controlLabel: { fontSize: 12, fontWeight: '800' },
+  controlEmoji: { fontSize: 22 },
+  controlLabel: { fontSize: 11, fontWeight: '800' },
   endBtn: {
-    width: 92,
-    height: 92,
-    borderRadius: 46,
+    width: 88,
+    height: 88,
+    borderRadius: 44,
     justifyContent: 'center',
     alignItems: 'center',
     gap: 4,
     elevation: 6,
   },
-  endEmoji: { fontSize: 26, transform: [{ rotate: '135deg' }] },
+  endEmoji: { fontSize: 24, transform: [{ rotate: '135deg' }] },
   endLabel: { color: '#FFF', fontSize: 12, fontWeight: '900' },
   hiddenEngine: {
     position: 'absolute',

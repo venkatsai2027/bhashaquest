@@ -22,7 +22,7 @@ interface ActiveLang {
 export const HeaderStats: React.FC<Props> = ({ nativeLanguageName, streak, gems, hearts }) => {
   const navigation = useNavigation<NativeStackNavigationProp<any>>();
   const { user, refreshProfile } = useAuth();
-  const { palette, isDark, toggleTheme } = useTheme();
+  const { palette } = useTheme();
   const [modalOpen, setModalOpen] = useState(false);
   const [languages, setLanguages] = useState<ActiveLang[]>([]);
 
@@ -85,16 +85,7 @@ export const HeaderStats: React.FC<Props> = ({ nativeLanguageName, streak, gems,
           >
             <Text style={[styles.stat, { color: palette.danger }]}>❤️ {hearts}</Text>
           </Pressable>
-          <Pressable
-            onPress={toggleTheme}
-            style={[
-              styles.themeBtn,
-              { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
-            ]}
-            accessibilityLabel="Toggle dark mode"
-          >
-            <Text style={styles.themeIcon}>{isDark ? '☀️' : '🌙'}</Text>
-          </Pressable>
+
         </View>
       </View>
 

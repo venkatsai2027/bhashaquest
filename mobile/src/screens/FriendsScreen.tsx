@@ -13,9 +13,12 @@ import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { apiClient } from '../services/apiClient';
 import { useTheme } from '../context/ThemeContext';
+import { useNotifications } from '../context/NotificationsContext';
 import { AvatarView } from '../components/AvatarView';
 import { ShinobiRankInfo } from '../types';
 import { computeShinobiRank } from '../utils/shinobiRank';
+
+type FriendStatus = 'NONE' | 'PENDING_SENT' | 'PENDING_RECEIVED' | 'ACCEPTED';
 
 interface FriendItem {
   username: string;
@@ -28,7 +31,7 @@ interface FriendItem {
   favoriteSongArtist?: string | null;
   xp: number;
   currentStreak: number;
-  isFollowing?: boolean;
+  friendStatus?: FriendStatus;
   shinobiRank?: ShinobiRankInfo;
 }
 
@@ -42,11 +45,13 @@ interface FeedItem {
 export const FriendsScreen: React.FC = () => {
   const { palette } = useTheme();
   const navigation = useNavigation<NativeStackNavigationProp<any>>();
+  const { refreshSummary } = useNotifications();
   const [searchQuery, setSearchQuery] = useState('');
   const [searchResults, setSearchResults] = useState<FriendItem[]>([]);
   const [searching, setSearching] = useState(false);
-  const [following, setFollowing] = useState<FriendItem[]>([]);
-  const [followersCount, setFollowersCount] = useState(0);
+  const [friends, setFriends] = useState<FriendItem[]>([]);
+  const [incomingRequests, setIncomingRequests] = useState<FriendItem[]>([]);
+  const [sentRequests, setSentRequests] = useState<FriendItem[]>([]);
   const [feed, setFeed] = useState<FeedItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [busyUser, setBusyUser] = useState<string | null>(null);
@@ -54,21 +59,23 @@ export const FriendsScreen: React.FC = () => {
   const loadFriends = useCallback(async () => {
     try {
       const { data } = await apiClient.get('/social/friends');
-      setFollowing(data.following);
-      setFollowersCount(data.followersCount);
-      setFeed(data.feed);
+      setFriends(data.friends || data.following || []);
+      setIncomingRequests(data.incomingRequests || []);
+      setSentRequests(data.sentRequests || []);
+      setFeed(data.feed || []);
+      void refreshSummary();
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [refreshSummary]);
 
   useFocusEffect(
     useCallback(() => {
-      loadFriends();
+      void loadFriends();
     }, [loadFriends])
   );
 
-  // Live Instagram-style debounced search as user types
+  // Live instant search as user types
   useEffect(() => {
     const clean = searchQuery.trim().replace(/^@/, '');
     if (!clean) {
@@ -94,27 +101,56 @@ export const FriendsScreen: React.FC = () => {
     return () => clearTimeout(timer);
   }, [searchQuery]);
 
-  const handleFollowUsername = async (username: string) => {
+  const handleSendRequest = async (username: string) => {
     setBusyUser(username);
     try {
-      await apiClient.post('/social/follow', { username });
+      const { data } = await apiClient.post('/social/request', { username });
+      const nextStatus: FriendStatus = data.status === 'ACCEPTED' ? 'ACCEPTED' : 'PENDING_SENT';
       setSearchResults((prev) =>
-        prev.map((u) => (u.username === username ? { ...u, isFollowing: true } : u))
+        prev.map((u) => (u.username === username ? { ...u, friendStatus: nextStatus } : u))
       );
       await loadFriends();
     } catch (err: any) {
-      Alert.alert('Cannot follow', err?.response?.data?.error || 'Try again.');
+      Alert.alert('Cannot send request', err?.response?.data?.error || 'Try again.');
     } finally {
       setBusyUser(null);
     }
   };
 
-  const handleUnfollow = async (username: string) => {
+  const handleAcceptRequest = async (username: string) => {
+    setBusyUser(username);
+    try {
+      await apiClient.post(`/social/requests/${username}/accept`);
+      setSearchResults((prev) =>
+        prev.map((u) => (u.username === username ? { ...u, friendStatus: 'ACCEPTED' } : u))
+      );
+      await loadFriends();
+    } catch (err: any) {
+      Alert.alert('Cannot accept', err?.response?.data?.error || 'Try again.');
+    } finally {
+      setBusyUser(null);
+    }
+  };
+
+  const handleDeclineRequest = async (username: string) => {
+    setBusyUser(username);
+    try {
+      await apiClient.post(`/social/requests/${username}/decline`);
+      setSearchResults((prev) =>
+        prev.map((u) => (u.username === username ? { ...u, friendStatus: 'NONE' } : u))
+      );
+      await loadFriends();
+    } finally {
+      setBusyUser(null);
+    }
+  };
+
+  const handleRemoveOrCancel = async (username: string) => {
     setBusyUser(username);
     try {
       await apiClient.delete(`/social/follow/${username}`);
       setSearchResults((prev) =>
-        prev.map((u) => (u.username === username ? { ...u, isFollowing: false } : u))
+        prev.map((u) => (u.username === username ? { ...u, friendStatus: 'NONE' } : u))
       );
       await loadFriends();
     } finally {
@@ -137,6 +173,7 @@ export const FriendsScreen: React.FC = () => {
       keyboardShouldPersistTaps="handled"
       showsVerticalScrollIndicator={false}
     >
+      {/* Search box */}
       <View
         style={[
           styles.searchBox,
@@ -178,6 +215,7 @@ export const FriendsScreen: React.FC = () => {
             ) : (
               searchResults.map((u) => {
                 const rank = u.shinobiRank || computeShinobiRank(u.xp);
+                const st = u.friendStatus || 'NONE';
                 return (
                   <View
                     key={u.username}
@@ -204,7 +242,8 @@ export const FriendsScreen: React.FC = () => {
                         {rank.badge} {rank.name} • ⚡ {u.xp} XP
                       </Text>
                     </View>
-                    {u.isFollowing ? (
+
+                    {st === 'ACCEPTED' ? (
                       <Pressable
                         style={[
                           styles.followingPill,
@@ -221,14 +260,37 @@ export const FriendsScreen: React.FC = () => {
                           💬 Chat
                         </Text>
                       </Pressable>
+                    ) : st === 'PENDING_SENT' ? (
+                      <Pressable
+                        style={[
+                          styles.pendingPill,
+                          { backgroundColor: palette.surfaceMuted, borderColor: palette.border },
+                        ]}
+                        disabled={busyUser === u.username}
+                        onPress={() => handleRemoveOrCancel(u.username)}
+                      >
+                        <Text style={[styles.pendingPillText, { color: palette.textSecondary }]}>
+                          Requested ✕
+                        </Text>
+                      </Pressable>
+                    ) : st === 'PENDING_RECEIVED' ? (
+                      <Pressable
+                        style={[styles.followBtn, { backgroundColor: palette.primary }]}
+                        disabled={busyUser === u.username}
+                        onPress={() => handleAcceptRequest(u.username)}
+                      >
+                        <Text style={styles.followBtnText}>
+                          {busyUser === u.username ? '...' : '✓ Accept'}
+                        </Text>
+                      </Pressable>
                     ) : (
                       <Pressable
                         style={[styles.followBtn, { backgroundColor: palette.blue }]}
                         disabled={busyUser === u.username}
-                        onPress={() => handleFollowUsername(u.username)}
+                        onPress={() => handleSendRequest(u.username)}
                       >
                         <Text style={styles.followBtnText}>
-                          {busyUser === u.username ? '...' : '+ Follow'}
+                          {busyUser === u.username ? '...' : '+ Add Friend'}
                         </Text>
                       </Pressable>
                     )}
@@ -240,11 +302,102 @@ export const FriendsScreen: React.FC = () => {
         ) : null}
       </View>
 
+      {/* Facebook-style Incoming Friend Requests */}
+      {incomingRequests.length > 0 ? (
+        <View style={{ gap: 10 }}>
+          <Text style={[styles.section, { color: palette.blue }]}>
+            👋 Friend Requests ({incomingRequests.length})
+          </Text>
+          {incomingRequests.map((reqUser) => {
+            const rank = reqUser.shinobiRank || computeShinobiRank(reqUser.xp);
+            return (
+              <View
+                key={reqUser.username}
+                style={[
+                  styles.requestCard,
+                  { backgroundColor: palette.infoBg, borderColor: palette.blue },
+                ]}
+              >
+                <AvatarView
+                  avatarKey={reqUser.avatarKey}
+                  avatarUrl={reqUser.avatarUrl}
+                  size={48}
+                  borderColor={rank.colorHex}
+                />
+                <View style={{ flex: 1 }}>
+                  <Text style={[styles.friendName, { color: palette.textPrimary }]}>
+                    {reqUser.displayName}
+                  </Text>
+                  <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                    @{reqUser.username}
+                    {reqUser.nativeLanguage ? ` • 🗣️ ${reqUser.nativeLanguage}` : ''}
+                  </Text>
+                  <View style={styles.reqBtnsRow}>
+                    <Pressable
+                      style={[styles.acceptBtn, { backgroundColor: palette.primary }]}
+                      disabled={busyUser === reqUser.username}
+                      onPress={() => handleAcceptRequest(reqUser.username)}
+                    >
+                      <Text style={styles.followBtnText}>
+                        {busyUser === reqUser.username ? '...' : '✓ Accept'}
+                      </Text>
+                    </Pressable>
+                    <Pressable
+                      style={[
+                        styles.declineBtn,
+                        { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+                      ]}
+                      disabled={busyUser === reqUser.username}
+                      onPress={() => handleDeclineRequest(reqUser.username)}
+                    >
+                      <Text style={[styles.declineBtnText, { color: palette.textSecondary }]}>
+                        Decline
+                      </Text>
+                    </Pressable>
+                  </View>
+                </View>
+              </View>
+            );
+          })}
+        </View>
+      ) : null}
+
+      {/* Pending Sent Requests */}
+      {sentRequests.length > 0 ? (
+        <View style={{ gap: 8 }}>
+          <Text style={[styles.subSection, { color: palette.textSecondary }]}>
+            ⏳ Sent Requests ({sentRequests.length})
+          </Text>
+          {sentRequests.map((u) => (
+            <View
+              key={u.username}
+              style={[
+                styles.sentRow,
+                { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+              ]}
+            >
+              <Text style={[styles.friendName, { color: palette.textPrimary, flex: 1 }]}>
+                {u.displayName}{' '}
+                <Text style={[styles.friendMeta, { color: palette.textSecondary }]}>
+                  @{u.username}
+                </Text>
+              </Text>
+              <Pressable
+                onPress={() => handleRemoveOrCancel(u.username)}
+                disabled={busyUser === u.username}
+              >
+                <Text style={[styles.unfollow, { color: palette.danger }]}>Cancel</Text>
+              </Pressable>
+            </View>
+          ))}
+        </View>
+      ) : null}
+
       <Text style={[styles.section, { color: palette.textPrimary }]}>
-        Following ({following.length}) • Followers ({followersCount})
+        🤝 Friends ({friends.length})
       </Text>
 
-      {following.length === 0 ? (
+      {friends.length === 0 ? (
         <View
           style={[
             styles.emptyCard,
@@ -252,11 +405,11 @@ export const FriendsScreen: React.FC = () => {
           ]}
         >
           <Text style={[styles.emptyText, { color: palette.textSecondary }]}>
-            Search above to follow friends, unlock 30-min encrypted chat, voice practice calls, and compete on Friends Ranks!
+            Search above to send friend requests. Once accepted, you unlock 30-min encrypted chat, private voice calls, and Friends Ranks!
           </Text>
         </View>
       ) : (
-        following.map((f) => {
+        friends.map((f) => {
           const rank = f.shinobiRank || computeShinobiRank(f.xp);
           return (
             <View
@@ -302,8 +455,8 @@ export const FriendsScreen: React.FC = () => {
                 >
                   <Text style={styles.chatBtnText}>💬 Chat</Text>
                 </Pressable>
-                <Pressable onPress={() => handleUnfollow(f.username)}>
-                  <Text style={[styles.unfollow, { color: palette.danger }]}>Remove</Text>
+                <Pressable onPress={() => handleRemoveOrCancel(f.username)}>
+                  <Text style={[styles.unfollow, { color: palette.danger }]}>Unfriend</Text>
                 </Pressable>
               </View>
             </View>
@@ -320,7 +473,7 @@ export const FriendsScreen: React.FC = () => {
           ]}
         >
           <Text style={[styles.emptyText, { color: palette.textSecondary }]}>
-            Recent lessons completed by friends you follow will appear here.
+            Recent lessons completed by your accepted friends will appear here.
           </Text>
         </View>
       ) : (
@@ -365,11 +518,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     gap: 8,
   },
-  input: {
-    flex: 1,
-    paddingVertical: 11,
-    fontSize: 14,
-  },
+  input: { flex: 1, paddingVertical: 11, fontSize: 14 },
   clearBtn: { padding: 4 },
   clearText: { fontSize: 15, fontWeight: '900' },
   resultsWrap: { gap: 8, marginTop: 4 },
@@ -382,25 +531,35 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
   },
-  followBtn: {
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-    borderRadius: 10,
-  },
+  followBtn: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 10 },
   followBtnText: { color: '#FFF', fontWeight: '900', fontSize: 12 },
-  followingPill: {
-    paddingHorizontal: 11,
-    paddingVertical: 7,
-    borderRadius: 10,
-    borderWidth: 1.5,
-  },
+  followingPill: { paddingHorizontal: 11, paddingVertical: 7, borderRadius: 10, borderWidth: 1.5 },
   followingPillText: { fontWeight: '900', fontSize: 12 },
-  section: { fontSize: 17, fontWeight: '900', marginTop: 4 },
-  emptyCard: {
+  pendingPill: { paddingHorizontal: 10, paddingVertical: 7, borderRadius: 10, borderWidth: 1 },
+  pendingPillText: { fontWeight: '800', fontSize: 11 },
+  requestCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
     borderRadius: 16,
-    padding: 16,
+    padding: 14,
     borderWidth: 1.5,
   },
+  reqBtnsRow: { flexDirection: 'row', gap: 8, marginTop: 8 },
+  acceptBtn: { paddingHorizontal: 16, paddingVertical: 8, borderRadius: 10 },
+  declineBtn: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 10, borderWidth: 1 },
+  declineBtnText: { fontWeight: '800', fontSize: 12 },
+  sentRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 14,
+    paddingVertical: 11,
+    borderRadius: 12,
+    borderWidth: 1,
+  },
+  section: { fontSize: 17, fontWeight: '900', marginTop: 4 },
+  subSection: { fontSize: 13, fontWeight: '800', marginTop: 2 },
+  emptyCard: { borderRadius: 16, padding: 16, borderWidth: 1.5 },
   emptyText: { fontSize: 13, lineHeight: 19 },
   friendCard: {
     flexDirection: 'row',
@@ -417,12 +576,7 @@ const styles = StyleSheet.create({
   chatBtn: { paddingHorizontal: 12, paddingVertical: 7, borderRadius: 10 },
   chatBtnText: { color: '#FFF', fontWeight: '900', fontSize: 12 },
   unfollow: { fontWeight: '800', fontSize: 11 },
-  feedRow: {
-    borderRadius: 14,
-    padding: 14,
-    borderWidth: 1,
-    gap: 4,
-  },
+  feedRow: { borderRadius: 14, padding: 14, borderWidth: 1, gap: 4 },
   feedTitle: { fontSize: 14, fontWeight: '800' },
   feedMsg: { fontSize: 13 },
 });

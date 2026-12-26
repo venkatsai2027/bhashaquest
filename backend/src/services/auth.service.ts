@@ -5,20 +5,23 @@ import { prisma } from '../db/prisma';
 import { env } from '../config/env';
 import { AppError } from '../middleware/errorHandler';
 
-const MAX_FAILED_LOGINS = 5;
-const LOCKOUT_MINUTES = 15;
+const MAX_FAILED_LOGINS = 8;
+const LOCKOUT_MINUTES = 10;
 
 function hashToken(rawToken: string): string {
   return crypto.createHash('sha256').update(rawToken).digest('hex');
 }
 
 function signAccessToken(userId: string, email: string): string {
+  // Enforce a long-lived session (minimum 30d unless overridden to something longer)
+  const expiresIn =
+    env.JWT_ACCESS_EXPIRES_IN === '15m' ? '30d' : env.JWT_ACCESS_EXPIRES_IN;
   return jwt.sign(
     { sub: userId, email, type: 'access' },
     env.JWT_ACCESS_SECRET,
     {
       algorithm: 'HS256',
-      expiresIn: env.JWT_ACCESS_EXPIRES_IN as jwt.SignOptions['expiresIn'],
+      expiresIn: expiresIn as jwt.SignOptions['expiresIn'],
     }
   );
 }
@@ -29,7 +32,8 @@ async function issueRefreshToken(
   meta: { ipAddress?: string; userAgent?: string }
 ): Promise<string> {
   const rawToken = crypto.randomBytes(48).toString('base64url');
-  const expiresAt = new Date(Date.now() + env.JWT_REFRESH_EXPIRES_DAYS * 86_400_000);
+  const expiresDays = Math.max(env.JWT_REFRESH_EXPIRES_DAYS, 90);
+  const expiresAt = new Date(Date.now() + expiresDays * 86_400_000);
 
   await prisma.refreshToken.create({
     data: {
@@ -71,11 +75,9 @@ export async function registerUser(
   });
 
   if (existing) {
-    // Generic message avoids enumerating whether email or username exists
-    throw new AppError(409, 'An account with those credentials already exists');
+    throw new AppError(409, 'An account with that email or username already exists');
   }
 
-  // Argon2id: memory-hard password hashing recommended by OWASP
   const passwordHash = await argon2.hash(input.password, {
     type: argon2.argon2id,
     memoryCost: 65536,
@@ -97,6 +99,7 @@ export async function registerUser(
       displayName: true,
       activeLanguageCode: true,
       xp: true,
+      gems: true,
       hearts: true,
       currentStreak: true,
     },
@@ -124,7 +127,7 @@ export async function loginUser(
 
   if (user.lockedUntil && user.lockedUntil > new Date()) {
     await recordAudit('LOGIN_BLOCKED_LOCKED', user.id, meta);
-    throw new AppError(423, 'Account temporarily locked due to failed logins. Try again later.');
+    throw new AppError(423, 'Account temporarily locked due to failed logins. Try again in a few minutes.');
   }
 
   const valid = await argon2.verify(user.passwordHash, input.password);
@@ -168,8 +171,12 @@ export async function loginUser(
       email: user.email,
       username: user.username,
       displayName: user.displayName,
+      nativeLanguage: user.nativeLanguage,
+      avatarKey: user.avatarKey,
+      avatarUrl: user.avatarUrl,
       activeLanguageCode: user.activeLanguageCode,
       xp: user.xp,
+      gems: user.gems,
       hearts: user.hearts,
       currentStreak: user.currentStreak,
     },
@@ -178,7 +185,7 @@ export async function loginUser(
   };
 }
 
-// Refresh Token Rotation with Reuse Detection (revokes entire token family if stolen token is replayed)
+// Refresh Token Rotation with benign concurrent-request grace window
 export async function rotateRefreshToken(
   rawToken: string,
   meta: { ipAddress?: string; userAgent?: string }
@@ -194,20 +201,33 @@ export async function rotateRefreshToken(
   }
 
   if (stored.isRevoked) {
-    // Possible token theft! Revoke the entire family immediately.
+    // Allow a 30-second grace window when parallel mobile requests race to refresh
+    const recentSibling = await prisma.refreshToken.findFirst({
+      where: {
+        familyId: stored.familyId,
+        isRevoked: false,
+        createdAt: { gte: new Date(Date.now() - 30_000) },
+      },
+      orderBy: { createdAt: 'desc' },
+    });
+    if (recentSibling) {
+      const newAccessToken = signAccessToken(stored.user.id, stored.user.email);
+      const newRefreshToken = await issueRefreshToken(stored.user.id, stored.familyId, meta);
+      return { accessToken: newAccessToken, refreshToken: newRefreshToken };
+    }
+
     await prisma.refreshToken.updateMany({
       where: { familyId: stored.familyId },
       data: { isRevoked: true },
     });
     await recordAudit('REFRESH_TOKEN_REUSE_DETECTED', stored.userId, meta);
-    throw new AppError(401, 'Session compromised. Please log in again.');
+    throw new AppError(401, 'Session expired. Please sign in again.');
   }
 
   if (stored.expiresAt < new Date()) {
     throw new AppError(401, 'Refresh token expired');
   }
 
-  // Mark old token revoked and issue a fresh token in the same family
   await prisma.refreshToken.update({
     where: { id: stored.id },
     data: { isRevoked: true },

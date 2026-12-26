@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192329422236",
+    "project_id": "bhashaquest-86f4e",
+    "storage_bucket": "bhashaquest-86f4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192329422236:android:10453733c14c3098ec6459",
+        "android_client_info": {
+          "package_name": "com.bhashaquest.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWWKH9hkjvIFLXhYjLhFFBCZPkugouicc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

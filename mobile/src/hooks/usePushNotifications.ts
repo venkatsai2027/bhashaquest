@@ -1,5 +1,5 @@
-import { useEffect } from 'react';
-import { Platform } from 'react-native';
+import { useEffect, useRef } from 'react';
+import { Alert, Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import Constants from 'expo-constants';
 import { NavigationContainerRefWithCurrent } from '@react-navigation/native';
@@ -21,7 +21,7 @@ async function setupAndroidChannels() {
   await Notifications.setNotificationChannelAsync('calls', {
     name: 'Voice Practice Calls',
     importance: Notifications.AndroidImportance.MAX,
-    vibrationPattern: [0, 400, 250, 400],
+    vibrationPattern: [0, 500, 250, 500],
     lightColor: '#22C55E',
     sound: 'default',
   });
@@ -64,10 +64,62 @@ async function scheduleDailyStreakReminder() {
   }
 }
 
+async function handleNotificationNavigation(
+  data: Record<string, string> | undefined,
+  navigationRef: NavigationContainerRefWithCurrent<any>,
+  onRefreshSummary?: () => void
+) {
+  if (!data?.screen) return;
+
+  // Wait briefly for navigation container to mount on cold start
+  for (let i = 0; i < 15 && !navigationRef.isReady(); i++) {
+    await new Promise((r) => setTimeout(r, 150));
+  }
+  if (!navigationRef.isReady()) return;
+
+  onRefreshSummary?.();
+
+  if (data.screen === 'VoiceCall' && data.username) {
+    try {
+      const { data: callResp } = await apiClient.post(`/chat/${data.username}/call/start`);
+      navigationRef.navigate('VoiceCall', {
+        username: data.username,
+        displayName: callResp.friend?.displayName || data.displayName || data.username,
+        nativeLanguage: callResp.friend?.nativeLanguage,
+        avatarKey: callResp.friend?.avatarKey,
+        avatarUrl: callResp.friend?.avatarUrl,
+        rankColor: callResp.friend?.rankColor,
+        callId: callResp.call.id,
+        isCaller: callResp.call.startedByMe,
+        expiresAt: callResp.call.expiresAt,
+        iceServers: callResp.call.iceServers,
+      });
+    } catch {
+      // Fallback to Chat screen if call already ended
+      navigationRef.navigate('Chat', {
+        username: data.username,
+        displayName: data.displayName || data.username,
+      });
+    }
+  } else if (data.screen === 'Chat' && data.username) {
+    navigationRef.navigate('Chat', {
+      username: data.username,
+      displayName: data.displayName || data.username,
+    });
+  } else if (data.screen === 'Friends') {
+    navigationRef.navigate('Friends');
+  } else if (data.screen === 'Notifications') {
+    navigationRef.navigate('Notifications');
+  }
+}
+
 export function usePushNotifications(
   isAuthenticated: boolean,
-  navigationRef: NavigationContainerRefWithCurrent<any>
+  navigationRef: NavigationContainerRefWithCurrent<any>,
+  onRefreshSummary?: () => void
 ) {
+  const handledColdStartRef = useRef<string | null>(null);
+
   useEffect(() => {
     if (!isAuthenticated) return;
 
@@ -96,25 +148,36 @@ export function usePushNotifications(
           await apiClient.post('/progress/push-token', { token: tokenResp.data });
         }
       } catch {
-        // Silently ignore if running on emulator or FCM isn't configured yet
+        // Silently ignore if FCM isn't configured yet
       }
     })();
 
-    // Deep-link straight to Chat or Friends when user taps a notification
-    const sub = Notifications.addNotificationResponseReceivedListener((response) => {
-      const data = response.notification.request.content.data as Record<string, string> | undefined;
-      if (!data?.screen || !navigationRef.isReady()) return;
+    // Handle cold-start notification tap (app was closed when user tapped notification)
+    Notifications.getLastNotificationResponseAsync()
+      .then((response) => {
+        if (!response) return;
+        const notifId = response.notification.request.identifier;
+        if (handledColdStartRef.current === notifId) return;
+        handledColdStartRef.current = notifId;
+        const data = response.notification.request.content.data as Record<string, string> | undefined;
+        void handleNotificationNavigation(data, navigationRef, onRefreshSummary);
+      })
+      .catch(() => {});
 
-      if (data.screen === 'Chat' && data.username) {
-        navigationRef.navigate('Chat', {
-          username: data.username,
-          displayName: data.displayName || data.username,
-        });
-      } else if (data.screen === 'Friends') {
-        navigationRef.navigate('Friends');
-      }
+    // Refresh badges & incoming call immediately when notification arrives in foreground
+    const recvSub = Notifications.addNotificationReceivedListener(() => {
+      onRefreshSummary?.();
     });
 
-    return () => sub.remove();
-  }, [isAuthenticated, navigationRef]);
+    // Direct deep-link when user taps a notification (WhatsApp / Instagram style)
+    const tapSub = Notifications.addNotificationResponseReceivedListener((response) => {
+      const data = response.notification.request.content.data as Record<string, string> | undefined;
+      void handleNotificationNavigation(data, navigationRef, onRefreshSummary);
+    });
+
+    return () => {
+      recvSub.remove();
+      tapSub.remove();
+    };
+  }, [isAuthenticated, navigationRef, onRefreshSummary]);
 }

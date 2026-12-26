@@ -36,7 +36,8 @@ authRouter.post('/login', authLimiter, validateBody(loginSchema), async (req, re
   }
 });
 
-authRouter.post('/refresh', authLimiter, validateBody(refreshSchema), async (req, res, next) => {
+// Never block silent token refresh with strict login rate limits
+authRouter.post('/refresh', validateBody(refreshSchema), async (req, res, next) => {
   try {
     const tokens = await rotateRefreshToken(req.body.refreshToken, {
       ipAddress: req.ip,

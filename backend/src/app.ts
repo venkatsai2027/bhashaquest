@@ -16,6 +16,7 @@ import { shopRouter } from './routes/shop.routes';
 import { storiesRouter } from './routes/stories.routes';
 import { socialRouter } from './routes/social.routes';
 import { chatRouter } from './routes/chat.routes';
+import { notificationsRouter } from './routes/notifications.routes';
 import { publicProfileRouter } from './routes/publicProfile.routes';
 import { startChatCleanupWorker } from './services/chatCrypto.service';
 
@@ -61,7 +62,6 @@ export function createApp() {
     res.json({ status: 'ok', service: 'bhashaquest-api', timestamp: new Date().toISOString() });
   });
 
-  // Public shareable shinobi profile link (/u/:username)
   app.use('/u', publicProfileRouter);
 
   app.use('/api/auth', authRouter);
@@ -73,6 +73,7 @@ export function createApp() {
   app.use('/api/stories', storiesRouter);
   app.use('/api/social', socialRouter);
   app.use('/api/chat', chatRouter);
+  app.use('/api/notifications', notificationsRouter);
 
   startChatCleanupWorker();
 

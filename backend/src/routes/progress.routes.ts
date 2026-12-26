@@ -273,6 +273,7 @@ progressRouter.get('/leaderboard', requireAuth, async (req, res, next) => {
       prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { xp: true } }),
       prisma.friendship.findMany({
         where: {
+          status: 'ACCEPTED',
           OR: [{ followerId: userId }, { followingId: userId }],
         },
         select: { followerId: true, followingId: true },

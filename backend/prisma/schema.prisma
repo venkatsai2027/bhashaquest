@@ -56,32 +56,53 @@ model User {
   lessonProgress      LessonProgress[]
   storyProgress       StoryProgress[]
   mistakes            UserMistake[]
-  following           Friendship[]     @relation("UserFollowing")
-  followers           Friendship[]     @relation("UserFollowers")
-  sentMessages        ChatMessage[]    @relation("SentMessages")
-  receivedMessages    ChatMessage[]    @relation("ReceivedMessages")
+  following           Friendship[]       @relation("UserFollowing")
+  followers           Friendship[]       @relation("UserFollowers")
+  sentMessages        ChatMessage[]      @relation("SentMessages")
+  receivedMessages    ChatMessage[]      @relation("ReceivedMessages")
   callsStarted        VoiceCallSession[] @relation("CallsStarted")
   callsReceived       VoiceCallSession[] @relation("CallsReceived")
+  notifications       AppNotification[]  @relation("NotificationRecipient")
+  actedNotifications  AppNotification[]  @relation("NotificationActor")
   auditLogs           SecurityAuditLog[]
 
   @@index([email])
 }
 
 model ChatMessage {
-  id          String   @id @default(cuid())
+  id          String    @id @default(cuid())
   senderId    String
   recipientId String
   ciphertext  String
   iv          String
   authTag     String
-  createdAt   DateTime @default(now())
+  readAt      DateTime?
+  createdAt   DateTime  @default(now())
   expiresAt   DateTime
 
-  sender      User     @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
-  recipient   User     @relation("ReceivedMessages", fields: [recipientId], references: [id], onDelete: Cascade)
+  sender      User      @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  recipient   User      @relation("ReceivedMessages", fields: [recipientId], references: [id], onDelete: Cascade)
 
   @@index([senderId, recipientId, createdAt])
+  @@index([recipientId, readAt])
   @@index([expiresAt])
+}
+
+model AppNotification {
+  id        String   @id @default(cuid())
+  userId    String
+  actorId   String?
+  type      String   // FRIEND_REQUEST | FRIEND_ACCEPTED | MESSAGE | CALL
+  title     String
+  body      String
+  dataJson  Json?
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user      User     @relation("NotificationRecipient", fields: [userId], references: [id], onDelete: Cascade)
+  actor     User?    @relation("NotificationActor", fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([userId, isRead, createdAt])
 }
 
 model RefreshToken {
@@ -244,6 +265,7 @@ model Friendship {
   id          String   @id @default(cuid())
   followerId  String
   followingId String
+  status      String   @default("ACCEPTED") // PENDING | ACCEPTED (existing rows default ACCEPTED)
   createdAt   DateTime @default(now())
 
   follower    User     @relation("UserFollowing", fields: [followerId], references: [id], onDelete: Cascade)
@@ -252,6 +274,7 @@ model Friendship {
   @@unique([followerId, followingId])
   @@index([followerId])
   @@index([followingId])
+  @@index([followingId, status])
 }
 
 model VoiceCallSession {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -14,6 +14,21 @@ import {
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 
+function formatAuthError(err: any): string {
+  const serverMsg = err?.response?.data?.error;
+  if (typeof serverMsg === 'string' && serverMsg.trim()) return serverMsg;
+  const status = err?.response?.status;
+  if (status === 429) return 'Too many attempts. Please wait a minute and try again.';
+  if (status && status >= 500) return 'Server is waking up. Please tap Sign In again in a few seconds.';
+  if (err?.code === 'ECONNABORTED' || String(err?.message || '').toLowerCase().includes('timeout')) {
+    return 'Server took a moment to wake up. Please tap Sign In once more.';
+  }
+  if (String(err?.message || '').toLowerCase().includes('network')) {
+    return 'No internet connection or server unreachable. Please check your network and retry.';
+  }
+  return 'Could not sign in right now. Please check your email and password.';
+}
+
 export const AuthScreen: React.FC = () => {
   const { login, register } = useAuth();
   const { palette, isDark, toggleTheme } = useTheme();
@@ -24,6 +39,8 @@ export const AuthScreen: React.FC = () => {
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [slowNotice, setSlowNotice] = useState(false);
+  const slowTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const handleSubmit = async () => {
     if (!email.trim() || !password) {
@@ -35,24 +52,24 @@ export const AuthScreen: React.FC = () => {
       return;
     }
     setSubmitting(true);
+    setSlowNotice(false);
+    slowTimerRef.current = setTimeout(() => setSlowNotice(true), 3500);
     try {
       if (isRegister) {
         await register({
-          email: email.trim(),
+          email: email.trim().toLowerCase(),
           username: username.trim(),
           displayName: displayName.trim(),
           password,
         });
       } else {
-        await login(email.trim(), password);
+        await login(email.trim().toLowerCase(), password);
       }
     } catch (err: any) {
-      const msg =
-        err?.response?.data?.error ||
-        err?.message ||
-        'Authentication failed. Check your details and network connection.';
-      Alert.alert('Unable to continue', msg);
+      Alert.alert('Unable to continue', formatAuthError(err));
     } finally {
+      if (slowTimerRef.current) clearTimeout(slowTimerRef.current);
+      setSlowNotice(false);
       setSubmitting(false);
     }
   };
@@ -189,6 +206,12 @@ export const AuthScreen: React.FC = () => {
             )}
           </Pressable>
 
+          {slowNotice ? (
+            <Text style={[styles.slowText, { color: palette.gold }]}>
+              ⏳ Waking up BhashaQuest server... almost there!
+            </Text>
+          ) : null}
+
           <Pressable onPress={() => setIsRegister((prev) => !prev)} style={styles.toggleBtn}>
             <Text style={[styles.toggleText, { color: palette.blue }]}>
               {isRegister
@@ -297,6 +320,12 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: '900',
     letterSpacing: 0.6,
+  },
+  slowText: {
+    fontSize: 12,
+    fontWeight: '700',
+    textAlign: 'center',
+    marginTop: 10,
   },
   toggleBtn: {
     marginTop: 16,
