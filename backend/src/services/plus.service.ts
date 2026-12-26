@@ -2,23 +2,28 @@ import { prisma } from '../db/prisma';
 
 export const FREE_DAILY_CALL_MINUTES = 20;
 export const FREE_DAILY_CALL_SECONDS = FREE_DAILY_CALL_MINUTES * 60;
-export const REWARDED_BONUS_MINUTES = 15;
+export const REWARDED_BONUS_MINUTES = 5;
 export const REWARDED_BONUS_SECONDS = REWARDED_BONUS_MINUTES * 60;
-export const MAX_REWARDED_BONUSES_PER_DAY = 3;
 export const FREE_DAILY_MATCHES = 2;
-export const FREE_MATCH_DURATION_SECONDS = 5 * 60; // 5 mins for free speaking partner match
-export const PLUS_MATCH_DURATION_SECONDS = 60 * 60; // 60 mins per session for Plus
+export const FREE_MATCH_DURATION_SECONDS = 5 * 60;
+export const PLUS_MATCH_DURATION_SECONDS = 60 * 60;
 export const FREE_DAILY_SPACES_HOSTED = 1;
-export const PLUS_CALL_SESSION_SECONDS = 4 * 60 * 60; // 4 hours per session ceiling
+export const PLUS_CALL_SESSION_SECONDS = 4 * 60 * 60;
+
+export const TALKTIME_PACKS = [
+  { id: 'pack_5m', label: '+5 Extra Minutes', minutes: 5, seconds: 5 * 60, priceInr: 15, badge: 'Quick Top-Up' },
+  { id: 'pack_15m', label: '+15 Extra Minutes', minutes: 15, seconds: 15 * 60, priceInr: 39, badge: 'Popular' },
+  { id: 'pack_60m', label: '+60 Extra Minutes', minutes: 60, seconds: 60 * 60, priceInr: 99, badge: 'Best Value' },
+] as const;
 
 export function startOfUtcDay(date: Date): Date {
   return new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
 }
 
-export function isUserPlusActive(user: {
-  isPlus: boolean;
-  plusExpiresAt?: Date | null;
-}, now: Date = new Date()): boolean {
+export function isUserPlusActive(
+  user: { isPlus: boolean; plusExpiresAt?: Date | null },
+  now: Date = new Date()
+): boolean {
   if (!user.isPlus) return false;
   if (!user.plusExpiresAt) return true;
   return user.plusExpiresAt > now;
@@ -52,15 +57,16 @@ export interface UserEntitlements {
   plusPlan: string | null;
   plusExpiresAt: string | null;
   speakingLevel: string;
-  dailyCallLimitMinutes: number | null; // null = unlimited
+  dailyCallLimitMinutes: number | null;
   dailyCallBonusMinutes: number;
+  paidCallWalletMinutes: number;
   dailyCallUsedSeconds: number;
   dailyCallRemainingSeconds: number;
   canClaimRewardedBonus: boolean;
-  dailyMatchesLimit: number | null; // null = unlimited
+  dailyMatchesLimit: number | null;
   dailyMatchesUsed: number;
   dailyMatchesRemaining: number | null;
-  dailySpacesLimit: number | null; // null = unlimited
+  dailySpacesLimit: number | null;
   dailySpacesHosted: number;
   dailySpacesRemaining: number | null;
   canCreatePrivateGroups: boolean;
@@ -81,17 +87,15 @@ export async function getUserEntitlements(userId: string): Promise<UserEntitleme
       plusExpiresAt: true,
       speakingLevel: true,
       dailyCallBonusSeconds: true,
+      paidCallSecondsBalance: true,
       dailyMatchesUsed: true,
       dailySpacesHosted: true,
       usageResetDate: true,
     },
   });
 
-  if (!user) {
-    throw new Error('User not found');
-  }
+  if (!user) throw new Error('User not found');
 
-  // Reset daily counters if usageResetDate is from a previous UTC day
   const needsReset = !user.usageResetDate || user.usageResetDate < dayStart;
   const expiredPlus = Boolean(user.isPlus && user.plusExpiresAt && user.plusExpiresAt <= now);
 
@@ -107,12 +111,7 @@ export async function getUserEntitlements(userId: string): Promise<UserEntitleme
               usageResetDate: now,
             }
           : {}),
-        ...(expiredPlus
-          ? {
-              isPlus: false,
-              plusPlan: null,
-            }
-          : {}),
+        ...(expiredPlus ? { isPlus: false, plusPlan: null } : {}),
       },
       select: {
         id: true,
@@ -121,6 +120,7 @@ export async function getUserEntitlements(userId: string): Promise<UserEntitleme
         plusExpiresAt: true,
         speakingLevel: true,
         dailyCallBonusSeconds: true,
+        paidCallSecondsBalance: true,
         dailyMatchesUsed: true,
         dailySpacesHosted: true,
         usageResetDate: true,
@@ -130,23 +130,22 @@ export async function getUserEntitlements(userId: string): Promise<UserEntitleme
 
   const plusActive = isUserPlusActive(user, now);
   const usedSeconds = await getDailyVoiceUsedSeconds(userId, now);
-  const totalFreeSeconds = FREE_DAILY_CALL_SECONDS + user.dailyCallBonusSeconds;
-  const remainingCallSeconds = plusActive
-    ? PLUS_CALL_SESSION_SECONDS
-    : Math.max(0, totalFreeSeconds - usedSeconds);
-
-  const bonusCountToday = Math.floor(user.dailyCallBonusSeconds / REWARDED_BONUS_SECONDS);
+  const totalAvailableSeconds =
+    FREE_DAILY_CALL_SECONDS + user.dailyCallBonusSeconds + user.paidCallSecondsBalance;
+  const remainingCallSeconds = Math.max(0, totalAvailableSeconds - usedSeconds);
 
   return {
     isPlus: plusActive,
-    plusPlan: plusActive ? user.plusPlan || 'monthly' : null,
+    plusPlan: plusActive ? user.plusPlan || 'wallet_pro' : null,
     plusExpiresAt: plusActive && user.plusExpiresAt ? user.plusExpiresAt.toISOString() : null,
     speakingLevel: user.speakingLevel || 'beginner',
-    dailyCallLimitMinutes: plusActive ? null : Math.round(totalFreeSeconds / 60),
+    dailyCallLimitMinutes: Math.round(totalAvailableSeconds / 60),
     dailyCallBonusMinutes: Math.round(user.dailyCallBonusSeconds / 60),
+    paidCallWalletMinutes: Math.round(user.paidCallSecondsBalance / 60),
     dailyCallUsedSeconds: usedSeconds,
     dailyCallRemainingSeconds: remainingCallSeconds,
-    canClaimRewardedBonus: !plusActive && bonusCountToday < MAX_REWARDED_BONUSES_PER_DAY,
+    // No daily cap per user on rewarded +5 min ads
+    canClaimRewardedBonus: true,
     dailyMatchesLimit: plusActive ? null : FREE_DAILY_MATCHES,
     dailyMatchesUsed: user.dailyMatchesUsed,
     dailyMatchesRemaining: plusActive ? null : Math.max(0, FREE_DAILY_MATCHES - user.dailyMatchesUsed),

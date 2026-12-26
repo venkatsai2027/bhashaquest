@@ -173,6 +173,24 @@ export const GroupsSpacesScreen: React.FC = () => {
         />
       }
     >
+      {/* 1-Tap Speaking Partner Match Hero */}
+      <Pressable
+        style={[
+          styles.matchBanner,
+          { backgroundColor: '#1E1B4B', borderColor: '#6366F1' },
+        ]}
+        onPress={() => navigation.navigate('SpeakingMatch')}
+      >
+        <View style={{ flex: 1, gap: 2 }}>
+          <Text style={styles.matchBannerPill}>⚡ 1-TAP SPEAKING PARTNER</Text>
+          <Text style={styles.matchBannerTitle}>Match for a Live Voice Practice Call</Text>
+          <Text style={styles.matchBannerSub}>
+            2 free 5-min matches/day • Top up ₹15 (+5m) or watch an ad anytime
+          </Text>
+        </View>
+        <Text style={{ fontSize: 28 }}>🤝</Text>
+      </Pressable>
+
       {/* Top Action Buttons */}
       <View style={styles.actionsRow}>
         <Pressable

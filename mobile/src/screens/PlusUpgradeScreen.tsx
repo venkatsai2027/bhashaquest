@@ -13,25 +13,12 @@ import { useFocusEffect } from '@react-navigation/native';
 import { apiClient } from '../services/apiClient';
 import { useTheme } from '../context/ThemeContext';
 
-interface Entitlements {
-  isPlus: boolean;
-  plusPlan: string | null;
-  plusExpiresAt: string | null;
-  speakingLevel: string;
-  dailyCallLimitMinutes: number | null;
-  dailyCallBonusMinutes: number;
-  dailyCallUsedSeconds: number;
-  dailyCallRemainingSeconds: number;
-  canClaimRewardedBonus: boolean;
-  dailyMatchesLimit: number | null;
-  dailyMatchesUsed: number;
-  dailyMatchesRemaining: number | null;
-  dailySpacesLimit: number | null;
-  dailySpacesHosted: number;
-  dailySpacesRemaining: number | null;
-  canCreatePrivateGroups: boolean;
-  canUseMatchFilters: boolean;
-  hasProHostBadge: boolean;
+interface Pack {
+  id: string;
+  label: string;
+  minutes: number;
+  priceInr: number;
+  badge: string;
 }
 
 const LEVELS = [
@@ -43,11 +30,15 @@ const LEVELS = [
 export const PlusUpgradeScreen: React.FC = () => {
   const { palette } = useTheme();
   const [loading, setLoading] = useState(true);
-  const [entitlements, setEntitlements] = useState<Entitlements | null>(null);
-  const [selectedPlan, setSelectedPlan] = useState<'monthly' | 'yearly'>('monthly');
+  const [entitlements, setEntitlements] = useState<any>(null);
+  const [packs, setPacks] = useState<Pack[]>([
+    { id: 'pack_5m', label: '+5 Extra Minutes', minutes: 5, priceInr: 15, badge: 'Quick Top-Up' },
+    { id: 'pack_15m', label: '+15 Extra Minutes', minutes: 15, priceInr: 39, badge: 'Popular' },
+    { id: 'pack_60m', label: '+60 Extra Minutes', minutes: 60, priceInr: 99, badge: 'Best Value' },
+  ]);
   const [busy, setBusy] = useState(false);
 
-  // Rewarded ad modal state (ready to swap with Google AdMob RewardedAd SDK in Play Store build)
+  // Rewarded ad preview modal (swaps to live Google AdMob RewardedAd SDK in Play Store .aab build)
   const [adModalVisible, setAdModalVisible] = useState(false);
   const [adCountdown, setAdCountdown] = useState(5);
   const adTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -56,6 +47,9 @@ export const PlusUpgradeScreen: React.FC = () => {
     try {
       const { data } = await apiClient.get('/monetization/status');
       setEntitlements(data.entitlements);
+      if (Array.isArray(data.packs) && data.packs.length > 0) {
+        setPacks(data.packs);
+      }
     } catch {
       // ignore
     } finally {
@@ -76,13 +70,6 @@ export const PlusUpgradeScreen: React.FC = () => {
   }, []);
 
   const handleStartRewardedAd = () => {
-    if (!entitlements?.canClaimRewardedBonus) {
-      Alert.alert(
-        'Daily Bonus Limit Reached',
-        'You have already claimed all rewarded call extensions today. Upgrade to BhashaQuest Plus for unlimited calling!'
-      );
-      return;
-    }
     setAdCountdown(5);
     setAdModalVisible(true);
     if (adTimerRef.current) clearInterval(adTimerRef.current);
@@ -103,7 +90,7 @@ export const PlusUpgradeScreen: React.FC = () => {
       const { data } = await apiClient.post('/monetization/reward-call-minutes');
       setAdModalVisible(false);
       setEntitlements(data.entitlements);
-      Alert.alert('Reward Unlocked 🎉', data.message || '+15 extra voice call minutes added!');
+      Alert.alert('Reward Unlocked 🎉', data.message || '+5 extra voice call minutes added!');
     } catch (err: any) {
       setAdModalVisible(false);
       Alert.alert('Could not add minutes', err?.response?.data?.error || 'Please try again.');
@@ -112,33 +99,26 @@ export const PlusUpgradeScreen: React.FC = () => {
     }
   };
 
-  const handleActivatePlus = async (plan: 'trial' | 'monthly' | 'yearly') => {
-    setBusy(true);
-    try {
-      const { data } = await apiClient.post('/monetization/plus/activate', { plan });
-      setEntitlements(data.entitlements);
-      Alert.alert('👑 BhashaQuest Plus Active!', data.message);
-    } catch (err: any) {
-      Alert.alert('Activation failed', err?.response?.data?.error || 'Please try again.');
-    } finally {
-      setBusy(false);
-    }
-  };
-
-  const handleCancelPlus = () => {
+  const handleBuyPack = (pack: Pack) => {
     Alert.alert(
-      'Switch to Free Plan?',
-      'You can re-activate BhashaQuest Plus anytime.',
+      `Top Up ${pack.label} (₹${pack.priceInr})`,
+      `No daily cap — minutes stay in your Voice Wallet and also unlock Pro perks (Partner Filters, Private Groups & ★ PRO Host badge).
+
+(Preview mode active until Google Play Billing is connected on Play Store.)`,
       [
-        { text: 'Keep Plus', style: 'cancel' },
+        { text: 'Cancel', style: 'cancel' },
         {
-          text: 'Switch to Free',
-          style: 'destructive',
+          text: `Pay ₹${pack.priceInr} (Preview)`,
           onPress: async () => {
             setBusy(true);
             try {
-              const { data } = await apiClient.post('/monetization/plus/cancel');
+              const { data } = await apiClient.post('/monetization/wallet/buy-pack', {
+                packId: pack.id,
+              });
               setEntitlements(data.entitlements);
+              Alert.alert('Top-Up Successful 🎉', data.message);
+            } catch (err: any) {
+              Alert.alert('Top-Up Failed', err?.response?.data?.error || 'Please try again.');
             } finally {
               setBusy(false);
             }
@@ -167,6 +147,7 @@ export const PlusUpgradeScreen: React.FC = () => {
 
   const isPlus = Boolean(entitlements?.isPlus);
   const minsLeft = Math.ceil((entitlements?.dailyCallRemainingSeconds || 0) / 60);
+  const walletMins = entitlements?.paidCallWalletMinutes || 0;
 
   return (
     <ScrollView
@@ -177,74 +158,77 @@ export const PlusUpgradeScreen: React.FC = () => {
       <View
         style={[
           styles.hero,
-          {
-            backgroundColor: isPlus ? '#1E1B4B' : '#0F172A',
-            borderColor: isPlus ? '#F59E0B' : '#334155',
-          },
+          { backgroundColor: '#0F172A', borderColor: isPlus ? '#F59E0B' : '#334155' },
         ]}
       >
         <View style={styles.heroBadge}>
           <Text style={styles.heroBadgeText}>
-            {isPlus ? '★ ACTIVE MEMBER' : '👑 BHASHAQUEST PLUS'}
+            {isPlus ? '★ PRO PERKS UNLOCKED' : '📞 VOICE WALLET & TOP-UPS'}
           </Text>
         </View>
-        <Text style={styles.heroTitle}>
-          {isPlus ? 'You are on BhashaQuest Plus!' : 'Speak Fluently, Without Limits'}
-        </Text>
+        <Text style={styles.heroTitle}>{minsLeft} Voice Minutes Available</Text>
         <Text style={styles.heroSub}>
-          {isPlus
-            ? `Plan: ${(entitlements?.plusPlan || 'plus').toUpperCase()}${
-                entitlements?.plusExpiresAt
-                  ? ` • Active until ${new Date(entitlements.plusExpiresAt).toLocaleDateString()}`
-                  : ''
-              }`
-            : 'Unlock unlimited voice practice calls, 1-tap matched partners with filters, private groups & Pro Host badges.'}
+          20 free mins every day • {walletMins} paid wallet mins (never expire) • No cap per user!
         </Text>
       </View>
 
-      {/* Today's Quota Card */}
+      {/* Rewarded Ad +5 Mins Card */}
       <View style={[styles.card, { backgroundColor: palette.surface, borderColor: palette.border }]}>
-        <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>📊 Your Daily Voice Quotas</Text>
-
-        <View style={styles.quotaRow}>
-          <Text style={[styles.quotaLabel, { color: palette.textSecondary }]}>📞 Voice Calls Today</Text>
-          <Text style={[styles.quotaVal, { color: isPlus ? '#F59E0B' : palette.primary }]}>
-            {isPlus ? '∞ Unlimited' : `${minsLeft} mins left`}
+        <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>🎬 Free Ad Reward (+5 Mins)</Text>
+        <Text style={[styles.smallHint, { color: palette.textSecondary }]}>
+          Watch a quick video ad anytime to add +5 extra call minutes — no daily cap per user.
+        </Text>
+        <Pressable
+          style={[styles.rewardBtn, { backgroundColor: palette.successBg, borderColor: palette.primary }]}
+          onPress={handleStartRewardedAd}
+          disabled={busy}
+        >
+          <Text style={[styles.rewardBtnText, { color: palette.primary }]}>
+            🎬 Watch Ad → Get +5 Extra Call Minutes
           </Text>
-        </View>
+        </Pressable>
+      </View>
 
-        <View style={styles.quotaRow}>
-          <Text style={[styles.quotaLabel, { color: palette.textSecondary }]}>🤝 Speaking Partner Matches</Text>
-          <Text style={[styles.quotaVal, { color: isPlus ? '#F59E0B' : palette.textPrimary }]}>
-            {isPlus ? '∞ Unlimited + Filters' : `${entitlements?.dailyMatchesRemaining ?? 0} / ${entitlements?.dailyMatchesLimit ?? 2} left`}
-          </Text>
-        </View>
+      {/* Pay-As-You-Go Talktime Packs */}
+      <View style={[styles.card, { backgroundColor: palette.surface, borderColor: '#F59E0B' }]}>
+        <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>⚡ Pay-As-You-Go Talktime</Text>
+        <Text style={[styles.smallHint, { color: palette.textSecondary }]}>
+          No monthly subscription! Buy only what you need (UPI / Play Billing). Any top-up also unlocks Partner Filters, Private Groups & ★ PRO Host badge.
+        </Text>
 
-        <View style={styles.quotaRow}>
-          <Text style={[styles.quotaLabel, { color: palette.textSecondary }]}>🎙️ Live Space Hosting</Text>
-          <Text style={[styles.quotaVal, { color: isPlus ? '#F59E0B' : palette.textPrimary }]}>
-            {isPlus ? '∞ Unlimited + ★ PRO Badge' : `${entitlements?.dailySpacesRemaining ?? 0} / ${entitlements?.dailySpacesLimit ?? 1} left`}
-          </Text>
-        </View>
-
-        {!isPlus ? (
+        {packs.map((pack) => (
           <Pressable
-            style={[styles.rewardBtn, { backgroundColor: palette.successBg, borderColor: palette.primary }]}
-            onPress={handleStartRewardedAd}
+            key={pack.id}
+            style={[
+              styles.packRow,
+              { backgroundColor: palette.surfaceElevated, borderColor: palette.border },
+            ]}
+            onPress={() => handleBuyPack(pack)}
             disabled={busy}
           >
-            <Text style={[styles.rewardBtnText, { color: palette.primary }]}>
-              🎬 Watch Quick Ad → Get +15 Extra Call Minutes
-            </Text>
+            <View style={{ flex: 1 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                <Text style={[styles.packTitle, { color: palette.textPrimary }]}>{pack.label}</Text>
+                <View style={styles.packBadge}>
+                  <Text style={styles.packBadgeText}>{pack.badge}</Text>
+                </View>
+              </View>
+              <Text style={[styles.packSub, { color: palette.textSecondary }]}>
+                Never expires • No cap per user
+              </Text>
+            </View>
+            <View style={styles.priceBtn}>
+              <Text style={styles.priceBtnText}>₹{pack.priceInr}</Text>
+            </View>
           </Pressable>
-        ) : null}
+        ))}
       </View>
 
-      {/* Your Speaking Level (used by Speaking Partner Match) */}
+      {/* Your Speaking Level */}
       <View style={[styles.card, { backgroundColor: palette.surface, borderColor: palette.border }]}>
         <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>🗣️ Your Speaking Level</Text>
         <Text style={[styles.smallHint, { color: palette.textSecondary }]}>
-          Helps Speaking Partner Match pair you with the right learners.
+          Used when pairing you in 1-Tap Speaking Partner Match.
         </Text>
         <View style={styles.levelRow}>
           {LEVELS.map((lv) => {
@@ -275,121 +259,32 @@ export const PlusUpgradeScreen: React.FC = () => {
         </View>
       </View>
 
-      {/* Perks Breakdown */}
-      <View style={[styles.card, { backgroundColor: palette.surface, borderColor: palette.border }]}>
-        <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>✨ What BhashaQuest Plus Unlocks</Text>
-        {[
-          ['📞 Unlimited Voice Calls', 'No 20-minute daily cap on 1-on-1 voice practice calls.'],
-          ['🤝 Unlimited Partner Matches + Filters', 'Filter 1-tap partners by Native Speaker, Intermediate, or Beginner.'],
-          ['🎙️ Unlimited Live Space Hosting', 'Host as many Twitter-style Audio Spaces as you want with a ★ PRO HOST badge.'],
-          ['🔒 Private Invite-Only Groups', 'Create private Language Groups accessible only via your invite code.'],
-          ['🚫 Ad-Free Experience', 'Zero post-lesson or rewarded ads across all 6 Indian languages.'],
-        ].map(([title, desc]) => (
-          <View key={title} style={styles.perkItem}>
-            <Text style={[styles.perkTitle, { color: palette.textPrimary }]}>{title}</Text>
-            <Text style={[styles.perkDesc, { color: palette.textSecondary }]}>{desc}</Text>
-          </View>
-        ))}
-      </View>
-
-      {/* Pricing & CTA */}
-      {!isPlus ? (
-        <View style={[styles.card, { backgroundColor: palette.surface, borderColor: '#F59E0B' }]}>
-          <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>Choose Your Plan</Text>
-
-          <View style={styles.planRow}>
-            <Pressable
-              style={[
-                styles.planBox,
-                {
-                  borderColor: selectedPlan === 'monthly' ? '#F59E0B' : palette.border,
-                  backgroundColor: selectedPlan === 'monthly' ? 'rgba(245,158,11,0.12)' : palette.surfaceElevated,
-                },
-              ]}
-              onPress={() => setSelectedPlan('monthly')}
-            >
-              <Text style={[styles.planName, { color: palette.textPrimary }]}>Monthly</Text>
-              <Text style={[styles.planPrice, { color: '#F59E0B' }]}>₹99</Text>
-              <Text style={[styles.planSub, { color: palette.textSecondary }]}>per month</Text>
-            </Pressable>
-
-            <Pressable
-              style={[
-                styles.planBox,
-                {
-                  borderColor: selectedPlan === 'yearly' ? '#F59E0B' : palette.border,
-                  backgroundColor: selectedPlan === 'yearly' ? 'rgba(245,158,11,0.12)' : palette.surfaceElevated,
-                },
-              ]}
-              onPress={() => setSelectedPlan('yearly')}
-            >
-              <View style={styles.saveTag}>
-                <Text style={styles.saveTagText}>SAVE 41%</Text>
-              </View>
-              <Text style={[styles.planName, { color: palette.textPrimary }]}>Yearly</Text>
-              <Text style={[styles.planPrice, { color: '#F59E0B' }]}>₹699</Text>
-              <Text style={[styles.planSub, { color: palette.textSecondary }]}>~₹58/month</Text>
-            </Pressable>
-          </View>
-
-          <Pressable
-            style={[styles.primaryCta, { backgroundColor: '#F59E0B' }]}
-            onPress={() => handleActivatePlus('trial')}
-            disabled={busy}
-          >
-            <Text style={styles.primaryCtaText}>
-              {busy ? 'Activating...' : 'Start 7-Day Free Trial (Instant Access)'}
-            </Text>
-          </Pressable>
-
-          <Pressable
-            style={[styles.secondaryCta, { borderColor: palette.border }]}
-            onPress={() => handleActivatePlus(selectedPlan)}
-            disabled={busy}
-          >
-            <Text style={[styles.secondaryCtaText, { color: palette.textPrimary }]}>
-              Unlock {selectedPlan === 'monthly' ? '₹99/mo' : '₹699/yr'} Plan (Preview Mode)
-            </Text>
-          </Pressable>
-        </View>
-      ) : (
-        <Pressable
-          style={[styles.secondaryCta, { borderColor: palette.border, marginBottom: 16 }]}
-          onPress={handleCancelPlus}
-          disabled={busy}
-        >
-          <Text style={[styles.secondaryCtaText, { color: palette.textSecondary }]}>
-            Switch Back to Free Plan (Testing)
-          </Text>
-        </Pressable>
-      )}
-
-      {/* Rewarded Ad Sponsor Modal */}
+      {/* Rewarded Ad Modal */}
       <Modal visible={adModalVisible} transparent animationType="fade">
         <View style={styles.modalBackdrop}>
           <View style={[styles.modalCard, { backgroundColor: '#0F172A', borderColor: '#334155' }]}>
-            <Text style={styles.adPill}>🎬 REWARDED BONUS</Text>
-            <Text style={styles.adTitle}>Unlock +15 Extra Voice Call Minutes</Text>
+            <Text style={styles.adPill}>🎬 REWARDED AD PREVIEW</Text>
+            <Text style={styles.adTitle}>Unlock +5 Extra Voice Call Minutes</Text>
             <Text style={styles.adBody}>
-              Practice Kannada, Telugu, Tamil, Hindi, Malayalam, or Marathi live with friends and speaking partners!
+              Live Google AdMob video ads activate automatically once your AdMob ID is linked in the Play Store .aab build.
             </Text>
             {adCountdown > 0 ? (
               <View style={styles.countdownBox}>
-                <Text style={styles.countdownText}>Reward ready in {adCountdown}s...</Text>
+                <Text style={styles.countdownText}>Ad finishes in {adCountdown}s...</Text>
               </View>
             ) : (
               <Pressable
-                style={[styles.primaryCta, { backgroundColor: '#22C55E', width: '100%' }]}
+                style={[styles.claimCta, { backgroundColor: '#22C55E', width: '100%' }]}
                 onPress={handleClaimReward}
                 disabled={busy}
               >
-                <Text style={styles.primaryCtaText}>
-                  {busy ? 'Claiming...' : 'Claim +15 Call Minutes 🎉'}
+                <Text style={styles.claimCtaText}>
+                  {busy ? 'Adding...' : 'Claim +5 Call Minutes 🎉'}
                 </Text>
               </Pressable>
             )}
             <Pressable
-              style={{ marginTop: 12 }}
+              style={{ marginTop: 10 }}
               onPress={() => {
                 if (adTimerRef.current) clearInterval(adTimerRef.current);
                 setAdModalVisible(false);
@@ -417,64 +312,45 @@ const styles = StyleSheet.create({
   },
   heroBadgeText: { color: '#FBBF24', fontSize: 12, fontWeight: '900' },
   heroTitle: { color: '#FFFFFF', fontSize: 22, fontWeight: '900' },
-  heroSub: { color: '#CBD5E1', fontSize: 14, lineHeight: 20 },
+  heroSub: { color: '#CBD5E1', fontSize: 13, lineHeight: 19 },
   card: { borderRadius: 16, padding: 16, borderWidth: 1, gap: 10 },
   cardTitle: { fontSize: 16, fontWeight: '900' },
-  smallHint: { fontSize: 12, marginTop: -4 },
-  quotaRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  quotaLabel: { fontSize: 14, fontWeight: '700' },
-  quotaVal: { fontSize: 14, fontWeight: '900' },
+  smallHint: { fontSize: 12, lineHeight: 18 },
   rewardBtn: {
-    marginTop: 6,
     borderRadius: 12,
     borderWidth: 1,
-    paddingVertical: 11,
+    paddingVertical: 12,
     paddingHorizontal: 12,
     alignItems: 'center',
   },
   rewardBtnText: { fontSize: 13, fontWeight: '900' },
-  levelRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 },
-  levelChip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 999, borderWidth: 1 },
-  levelChipText: { fontSize: 12, fontWeight: '800' },
-  perkItem: { gap: 2 },
-  perkTitle: { fontSize: 14, fontWeight: '800' },
-  perkDesc: { fontSize: 13, lineHeight: 18 },
-  planRow: { flexDirection: 'row', gap: 10 },
-  planBox: {
-    flex: 1,
-    borderRadius: 14,
-    borderWidth: 2,
-    padding: 14,
+  packRow: {
+    flexDirection: 'row',
     alignItems: 'center',
-    gap: 2,
-    position: 'relative',
+    padding: 13,
+    borderRadius: 14,
+    borderWidth: 1,
+    gap: 10,
   },
-  saveTag: {
-    position: 'absolute',
-    top: -10,
-    backgroundColor: '#22C55E',
-    paddingHorizontal: 8,
+  packTitle: { fontSize: 15, fontWeight: '900' },
+  packBadge: {
+    backgroundColor: 'rgba(245,158,11,0.2)',
+    paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 999,
   },
-  saveTagText: { color: '#FFFFFF', fontSize: 10, fontWeight: '900' },
-  planName: { fontSize: 14, fontWeight: '800' },
-  planPrice: { fontSize: 24, fontWeight: '900' },
-  planSub: { fontSize: 12, fontWeight: '600' },
-  primaryCta: {
-    borderRadius: 14,
-    paddingVertical: 14,
-    alignItems: 'center',
-    marginTop: 4,
+  packBadgeText: { color: '#F59E0B', fontSize: 10, fontWeight: '900' },
+  packSub: { fontSize: 12, marginTop: 2 },
+  priceBtn: {
+    backgroundColor: '#F59E0B',
+    paddingHorizontal: 16,
+    paddingVertical: 9,
+    borderRadius: 12,
   },
-  primaryCtaText: { color: '#0F172A', fontSize: 15, fontWeight: '900' },
-  secondaryCta: {
-    borderRadius: 14,
-    borderWidth: 1,
-    paddingVertical: 12,
-    alignItems: 'center',
-  },
-  secondaryCtaText: { fontSize: 13, fontWeight: '800' },
+  priceBtnText: { color: '#0F172A', fontSize: 15, fontWeight: '900' },
+  levelRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 2 },
+  levelChip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 999, borderWidth: 1 },
+  levelChipText: { fontSize: 12, fontWeight: '800' },
   modalBackdrop: {
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.75)',
@@ -491,15 +367,16 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   adPill: { color: '#FBBF24', fontSize: 12, fontWeight: '900' },
-  adTitle: { color: '#FFFFFF', fontSize: 20, fontWeight: '900', textAlign: 'center' },
-  adBody: { color: '#CBD5E1', fontSize: 14, textAlign: 'center', lineHeight: 20 },
+  adTitle: { color: '#FFFFFF', fontSize: 19, fontWeight: '900', textAlign: 'center' },
+  adBody: { color: '#CBD5E1', fontSize: 13, textAlign: 'center', lineHeight: 19 },
   countdownBox: {
     backgroundColor: '#1E293B',
     borderRadius: 12,
     paddingVertical: 12,
-    paddingHorizontal: 20,
     width: '100%',
     alignItems: 'center',
   },
   countdownText: { color: '#38BDF8', fontSize: 15, fontWeight: '900' },
+  claimCta: { borderRadius: 14, paddingVertical: 13, alignItems: 'center' },
+  claimCtaText: { color: '#0F172A', fontSize: 15, fontWeight: '900' },
 });

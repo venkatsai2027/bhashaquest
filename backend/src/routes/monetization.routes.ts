@@ -10,10 +10,10 @@ import {
   FREE_DAILY_MATCHES,
   FREE_DAILY_SPACES_HOSTED,
   FREE_MATCH_DURATION_SECONDS,
-  MAX_REWARDED_BONUSES_PER_DAY,
   PLUS_MATCH_DURATION_SECONDS,
   REWARDED_BONUS_MINUTES,
   REWARDED_BONUS_SECONDS,
+  TALKTIME_PACKS,
   getUserEntitlements,
 } from '../services/plus.service';
 
@@ -40,20 +40,14 @@ function getIceServers() {
   ];
 }
 
-// Get current user's Plus status, daily quotas, and pricing
+// Get current user's Voice Wallet, daily quotas, and pay-as-you-go top-up packs
 monetizationRouter.get('/status', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
     const entitlements = await getUserEntitlements(userId);
     res.json({
       entitlements,
-      pricing: {
-        currency: 'INR',
-        monthlyDisplay: '₹99/mo',
-        yearlyDisplay: '₹699/yr',
-        yearlySavings: 'Save 41%',
-        trialDays: 7,
-      },
+      packs: TALKTIME_PACKS,
       limits: {
         freeDailyCallMinutes: FREE_DAILY_CALL_MINUTES,
         rewardedBonusMinutes: REWARDED_BONUS_MINUTES,
@@ -67,7 +61,7 @@ monetizationRouter.get('/status', requireAuth, async (req, res, next) => {
   }
 });
 
-// Update user's self-reported speaking level (used for Speaking Partner Match filters)
+// Update user's self-reported speaking level
 monetizationRouter.post('/speaking-level', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
@@ -86,28 +80,11 @@ monetizationRouter.post('/speaking-level', requireAuth, async (req, res, next) =
   }
 });
 
-// Grant +15 extra daily call minutes after watching a rewarded ad
+// Grant +5 extra call minutes after watching a rewarded ad (no cap per user)
 monetizationRouter.post('/reward-call-minutes', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const entitlements = await getUserEntitlements(userId);
-
-    if (entitlements.isPlus) {
-      res.json({
-        ok: true,
-        addedMinutes: 0,
-        message: 'You already have unlimited calling with BhashaQuest Plus!',
-        entitlements,
-      });
-      return;
-    }
-
-    if (!entitlements.canClaimRewardedBonus) {
-      throw new AppError(
-        403,
-        `You already claimed ${MAX_REWARDED_BONUSES_PER_DAY} rewarded extensions today. Upgrade to BhashaQuest Plus (₹99/mo) for unlimited calling!`
-      );
-    }
+    await getUserEntitlements(userId);
 
     await prisma.user.update({
       where: { id: userId },
@@ -116,7 +93,6 @@ monetizationRouter.post('/reward-call-minutes', requireAuth, async (req, res, ne
       },
     });
 
-    // If the user has an active call right now, extend its expiresAt by +15 mins
     const now = new Date();
     const activeCall = await prisma.voiceCallSession.findFirst({
       where: {
@@ -150,52 +126,49 @@ monetizationRouter.post('/reward-call-minutes', requireAuth, async (req, res, ne
   }
 });
 
-// Activate BhashaQuest Plus (7-day trial, or Google Play Billing / RevenueCat verified purchase)
-monetizationRouter.post('/plus/activate', requireAuth, async (req, res, next) => {
+// Buy a pay-as-you-go Talktime Pack (+5m ₹15, +15m ₹39, +60m ₹99) — no cap per user, never expires!
+// Also unlocks Pro Perks (Partner Filters, Private Groups, ★ PRO Host badge) for 30 days.
+monetizationRouter.post('/wallet/buy-pack', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
-    const plan = String(req.body?.plan || 'trial').trim().toLowerCase();
-    const validPlans = new Set(['trial', 'monthly', 'yearly']);
-    const safePlan = validPlans.has(plan) ? plan : 'trial';
+    const packId = String(req.body?.packId || 'pack_5m').trim();
+    const pack = TALKTIME_PACKS.find((p) => p.id === packId);
+    if (!pack) {
+      throw new AppError(400, 'Invalid talktime pack selected');
+    }
 
     const now = new Date();
-    const days = safePlan === 'yearly' ? 365 : safePlan === 'monthly' ? 30 : 7;
-    const expiresAt = new Date(now.getTime() + days * 24 * 60 * 60 * 1000);
+    const proUntil = new Date(now.getTime() + 30 * 24 * 60 * 60 * 1000);
 
     await prisma.user.update({
       where: { id: userId },
       data: {
+        paidCallSecondsBalance: { increment: pack.seconds },
         isPlus: true,
-        plusPlan: safePlan,
-        plusExpiresAt: expiresAt,
+        plusPlan: pack.id,
+        plusExpiresAt: proUntil,
       },
     });
 
-    const entitlements = await getUserEntitlements(userId);
+    const updated = await getUserEntitlements(userId);
     res.json({
       ok: true,
-      message:
-        safePlan === 'trial'
-          ? 'Welcome to BhashaQuest Plus! Your 7-day free trial is active.'
-          : `BhashaQuest Plus (${safePlan}) activated!`,
-      entitlements,
+      pack,
+      message: `Added ${pack.label} (₹${pack.priceInr}) to your Voice Wallet + unlocked Pro perks!`,
+      entitlements: updated,
     });
   } catch (err) {
     next(err);
   }
 });
 
-// Switch back to Free plan (useful for managing trial / testing)
+// Backwards-compatible cancel/reset for testing
 monetizationRouter.post('/plus/cancel', requireAuth, async (req, res, next) => {
   try {
     const userId = req.user!.sub;
     await prisma.user.update({
       where: { id: userId },
-      data: {
-        isPlus: false,
-        plusPlan: null,
-        plusExpiresAt: null,
-      },
+      data: { isPlus: false, plusPlan: null, plusExpiresAt: null },
     });
     const entitlements = await getUserEntitlements(userId);
     res.json({ ok: true, entitlements });
@@ -221,7 +194,7 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
 
     if (preferredLevel !== 'any' && !entitlements.canUseMatchFilters) {
       res.status(403).json({
-        error: 'Partner level & native-speaker filters are a BhashaQuest Plus perk (₹99/mo).',
+        error: 'Partner level & native-speaker filters unlock with any Talktime Top-Up (starting at ₹15).',
         code: 'PLUS_REQUIRED',
       });
       return;
@@ -229,15 +202,15 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
 
     if (!entitlements.isPlus && (entitlements.dailyMatchesRemaining ?? 0) <= 0) {
       res.status(403).json({
-        error: `You used all ${FREE_DAILY_MATCHES} free Speaking Partner matches today. Upgrade to BhashaQuest Plus (₹99/mo) for unlimited matches!`,
+        error: `You used both free Speaking Partner matches today. Top up +5 mins (₹15) to unlock unlimited matches!`,
         code: 'MATCH_LIMIT_REACHED',
       });
       return;
     }
 
-    if (!entitlements.isPlus && entitlements.dailyCallRemainingSeconds < 30) {
+    if (entitlements.dailyCallRemainingSeconds < 30) {
       res.status(403).json({
-        error: `Your ${FREE_DAILY_CALL_MINUTES}-minute daily free voice cap is used up. Watch a quick rewarded ad for +${REWARDED_BONUS_MINUTES} mins or upgrade to Plus!`,
+        error: `You have no voice minutes left. Watch an ad for +${REWARDED_BONUS_MINUTES} mins or top up +5 mins for ₹15!`,
         code: 'CALL_LIMIT_REACHED',
       });
       return;
@@ -246,13 +219,11 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
     const now = new Date();
     const freshCutoff = new Date(now.getTime() - 45 * 1000);
 
-    // Cancel any stale waiting tickets for this user first
     await prisma.voiceMatchTicket.updateMany({
       where: { userId, status: 'WAITING' },
       data: { status: 'CANCELLED' },
     });
 
-    // Find a compatible waiting partner in the same language
     const candidates = await prisma.voiceMatchTicket.findMany({
       where: {
         status: 'WAITING',
@@ -293,13 +264,10 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
       const partnerPlus = Boolean(
         partner.isPlus && (!partner.plusExpiresAt || partner.plusExpiresAt > now)
       );
-      const bothPlus = entitlements.isPlus && partnerPlus;
-      const sessionSeconds = bothPlus
-        ? PLUS_MATCH_DURATION_SECONDS
-        : Math.min(
-            entitlements.isPlus ? PLUS_MATCH_DURATION_SECONDS : entitlements.dailyCallRemainingSeconds,
-            FREE_MATCH_DURATION_SECONDS
-          );
+      const sessionSeconds = Math.min(
+        entitlements.dailyCallRemainingSeconds,
+        entitlements.isPlus ? PLUS_MATCH_DURATION_SECONDS : FREE_MATCH_DURATION_SECONDS
+      );
       const safeDuration = Math.max(60, sessionSeconds);
       const expiresAt = new Date(now.getTime() + safeDuration * 1000);
       const roomToken = `bqmatch_${crypto.randomBytes(16).toString('hex')}`;
@@ -313,7 +281,6 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
         },
       });
 
-      // Mark partner's ticket as MATCHED and create a MATCHED record for caller
       await prisma.$transaction([
         prisma.voiceMatchTicket.update({
           where: { id: matchedTicket.id },
@@ -374,7 +341,6 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
       return;
     }
 
-    // No partner waiting yet — enqueue this user
     const ticket = await prisma.voiceMatchTicket.create({
       data: {
         userId,
@@ -410,16 +376,12 @@ monetizationRouter.get('/match/status/:ticketId', requireAuth, realtimeLimiter, 
     const userId = req.user!.sub;
     const ticketId = String(req.params.ticketId);
 
-    const ticket = await prisma.voiceMatchTicket.findUnique({
-      where: { id: ticketId },
-    });
-
+    const ticket = await prisma.voiceMatchTicket.findUnique({ where: { id: ticketId } });
     if (!ticket || ticket.userId !== userId) {
       throw new AppError(404, 'Match ticket not found');
     }
 
     if (ticket.status === 'WAITING') {
-      // Heartbeat so we stay fresh in the queue
       await prisma.voiceMatchTicket.update({
         where: { id: ticket.id },
         data: { updatedAt: new Date() },

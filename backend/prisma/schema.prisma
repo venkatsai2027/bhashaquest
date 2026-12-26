@@ -54,6 +54,7 @@ model User {
   plusExpiresAt       DateTime?
   speakingLevel       String           @default("beginner")
   dailyCallBonusSeconds Int            @default(0)
+  paidCallSecondsBalance Int           @default(0)
   dailyMatchesUsed    Int              @default(0)
   dailySpacesHosted   Int              @default(0)
   usageResetDate      DateTime?

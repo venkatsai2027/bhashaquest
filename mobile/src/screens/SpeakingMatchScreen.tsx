@@ -145,7 +145,7 @@ export const SpeakingMatchScreen: React.FC = () => {
       if (code === 'PLUS_REQUIRED' || code === 'MATCH_LIMIT_REACHED' || code === 'CALL_LIMIT_REACHED') {
         Alert.alert('Upgrade to BhashaQuest Plus 👑', msg, [
           { text: 'Not Now', style: 'cancel' },
-          { text: 'View Plus / +15m Ad', onPress: () => navigation.navigate('PlusUpgrade') },
+          { text: 'Get +5m Ad / ₹15 Top-Up', onPress: () => navigation.navigate('PlusUpgrade') },
         ]);
       } else {
         Alert.alert('Match Error', msg);
@@ -175,7 +175,7 @@ export const SpeakingMatchScreen: React.FC = () => {
           <Text style={[styles.quotaSub, { color: palette.textSecondary }]}>
             {isPlus
               ? 'Partner filters unlocked • 60-min practice calls'
-              : '5-min free matches • Tap for +15m Ad or Plus (₹99/mo)'}
+              : '5-min free matches • Tap for +5m Ad or ₹15 Top-Up'}
           </Text>
         </View>
         <Text style={{ fontSize: 18 }}>{isPlus ? '★' : '👑'}</Text>
