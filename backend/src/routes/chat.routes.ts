@@ -294,7 +294,6 @@ chatRouter.get('/conversations/list', requireAuth, async (req, res, next) => {
                 startedByMe: call.callerId === userId,
                 expiresAt: call.expiresAt.toISOString(),
                 iceServers: getIceServers(),
-        isPlus: entitlements.isPlus,
               }
             : null,
           _sortTs: sortTs,
@@ -754,6 +753,7 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
     const now = new Date();
 
     const entitlements = await getUserEntitlements(userId);
+    const usedSecondsToday = entitlements.dailyCallUsedSeconds;
     const remainingSeconds = entitlements.dailyCallRemainingSeconds;
 
     if (!entitlements.isPlus && remainingSeconds < 30) {
@@ -844,6 +844,7 @@ chatRouter.post('/:username/call/start', requireAuth, async (req, res, next) => 
         startedByMe: session.callerId === userId,
         expiresAt: session.expiresAt.toISOString(),
         iceServers: getIceServers(),
+        isPlus: entitlements.isPlus,
       },
       friend: {
         username: friend.username,

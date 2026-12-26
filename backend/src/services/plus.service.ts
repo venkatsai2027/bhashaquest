@@ -1,4 +1,4 @@
-import { prisma } from '../config/prisma';
+import { prisma } from '../db/prisma';
 
 export const FREE_DAILY_CALL_MINUTES = 20;
 export const FREE_DAILY_CALL_SECONDS = FREE_DAILY_CALL_MINUTES * 60;

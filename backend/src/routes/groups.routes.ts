@@ -486,6 +486,7 @@ groupsRouter.get('/', requireAuth, async (req, res, next) => {
         languageLabel: LANG_LABELS[s.languageCode] || s.languageCode,
         groupId: s.group.id,
         groupName: s.group.name,
+        hostIsPlus: isUserPlusActive(s.host),
         host: {
           username: s.host.username,
           displayName: s.host.displayName,
@@ -685,7 +686,7 @@ groupsRouter.get('/:groupId', requireAuth, async (req, res, next) => {
           where: { isLive: true },
           take: 1,
           include: {
-            host: { select: { username: true, displayName: true } },
+            host: { select: { username: true, displayName: true, isPlus: true, plusExpiresAt: true } },
             participants: {
               where: { lastSeenAt: { gte: new Date(Date.now() - 40_000) } },
               select: { id: true, role: true },

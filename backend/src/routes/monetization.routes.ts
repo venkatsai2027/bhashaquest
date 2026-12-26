@@ -1,10 +1,10 @@
 import crypto from 'crypto';
 import { Router } from 'express';
-import { prisma } from '../config/prisma';
+import { prisma } from '../db/prisma';
 import { requireAuth } from '../middleware/auth';
 import { realtimeLimiter } from '../middleware/rateLimiter';
 import { AppError } from '../middleware/errorHandler';
-import { getShinobiRank } from '../services/shinobi.service';
+import { getShinobiRank } from '../services/shinobiRank.service';
 import {
   FREE_DAILY_CALL_MINUTES,
   FREE_DAILY_MATCHES,
@@ -281,7 +281,7 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
     });
 
     const myLevel = entitlements.speakingLevel || 'beginner';
-    const matchedTicket = candidates.find((c) => {
+    const matchedTicket = candidates.find((c: (typeof candidates)[number]) => {
       const theirLevel = c.userLevel || c.user.speakingLevel || 'beginner';
       const matchesMyFilter = preferredLevel === 'any' || theirLevel === preferredLevel;
       const matchesTheirFilter = c.preferredLevel === 'any' || myLevel === c.preferredLevel;
@@ -362,7 +362,7 @@ monetizationRouter.post('/match/join', requireAuth, async (req, res, next) => {
           nativeLanguage: partner.nativeLanguage,
           avatarKey: partner.avatarKey,
           avatarUrl: partner.avatarUrl,
-          rankColor: rank.color,
+          rankColor: rank.colorHex,
           isCaller: true,
           expiresAt: session.expiresAt.toISOString(),
           iceServers: getIceServers(),
@@ -467,7 +467,7 @@ monetizationRouter.get('/match/status/:ticketId', requireAuth, realtimeLimiter, 
           nativeLanguage: partner.nativeLanguage,
           avatarKey: partner.avatarKey,
           avatarUrl: partner.avatarUrl,
-          rankColor: rank.color,
+          rankColor: rank.colorHex,
           isCaller: session.callerId === userId,
           expiresAt: session.expiresAt.toISOString(),
           iceServers: getIceServers(),
