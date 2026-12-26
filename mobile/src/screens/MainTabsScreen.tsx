@@ -28,7 +28,7 @@ function formatBadge(count: number): string {
 export const MainTabsScreen: React.FC = () => {
   const { palette, isDark, toggleTheme } = useTheme();
   const navigation = useNavigation<any>();
-  const { unreadNotifications, unreadMessages, pendingFriendRequests } = useNotifications();
+  const { unreadNotifications, unreadMessages, pendingFriendRequests, liveSpacesCount } = useNotifications();
   const [activeTab, setActiveTab] = useState<TabKey>('home');
 
   const renderTab = () => {
@@ -61,6 +61,26 @@ export const MainTabsScreen: React.FC = () => {
         <Text style={[styles.brandTitle, { color: palette.primary }]}>🔥 BhashaQuest</Text>
 
         <View style={styles.topActions}>
+          {/* Language Groups & Live Audio Spaces Icon */}
+          <Pressable
+            style={[
+              styles.iconBtn,
+              {
+                backgroundColor: liveSpacesCount > 0 ? palette.successBg : palette.surfaceElevated,
+                borderColor: liveSpacesCount > 0 ? palette.primary : palette.border,
+              },
+            ]}
+            onPress={() => navigation.navigate('GroupsSpaces')}
+            accessibilityLabel="Groups and Live Spaces"
+          >
+            <Text style={styles.iconEmoji}>🎙️</Text>
+            {liveSpacesCount > 0 ? (
+              <View style={[styles.badge, { backgroundColor: palette.primary }]}>
+                <Text style={styles.badgeText}>{formatBadge(liveSpacesCount)}</Text>
+              </View>
+            ) : null}
+          </Pressable>
+
           {/* Facebook-style Notifications Bell with Red Unread Badge */}
           <Pressable
             style={[

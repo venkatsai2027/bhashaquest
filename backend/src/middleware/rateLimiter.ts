@@ -13,16 +13,18 @@ export const generalLimiter = rateLimit({
       p === '/health' ||
       p.includes('/call/signal') ||
       p.includes('/voice-bridge') ||
+      p.includes('/space-bridge') ||
+      p.includes('/spaces/') && p.endsWith('/signal') ||
       p === '/api/notifications/summary'
     );
   },
   message: { error: 'Too many requests. Please slow down and try again shortly.' },
 });
 
-// High-throughput limiter for WebRTC signaling & live notification polling
+// High-throughput limiter for WebRTC signaling & live notification/space polling
 export const realtimeLimiter = rateLimit({
   windowMs: 60_000,
-  max: 300,
+  max: 600,
   standardHeaders: true,
   legacyHeaders: false,
   message: { error: 'Realtime limit reached. Retrying shortly.' },

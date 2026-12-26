@@ -65,6 +65,11 @@ model User {
   notifications       AppNotification[]  @relation("NotificationRecipient")
   actedNotifications  AppNotification[]  @relation("NotificationActor")
   auditLogs           SecurityAuditLog[]
+  createdGroups       LanguageGroup[]          @relation("GroupCreator")
+  groupMemberships    GroupMember[]
+  groupMessages       GroupMessage[]
+  hostedSpaces        AudioSpace[]             @relation("SpaceHost")
+  spaceParticipations AudioSpaceParticipant[]
 
   @@index([email])
 }
@@ -293,4 +298,88 @@ model VoiceCallSession {
   @@index([callerId, startedAt])
   @@index([calleeId, startedAt])
   @@index([expiresAt])
+}
+
+
+model LanguageGroup {
+  id           String         @id @default(cuid())
+  name         String
+  description  String         @default("")
+  languageCode String         @default("kn") // kn, te, ta, hi, ml, mr, all
+  isPublic     Boolean        @default(true)
+  inviteCode   String         @unique
+  creatorId    String
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+
+  creator      User           @relation("GroupCreator", fields: [creatorId], references: [id], onDelete: Cascade)
+  members      GroupMember[]
+  messages     GroupMessage[]
+  spaces       AudioSpace[]
+
+  @@index([languageCode, isPublic])
+}
+
+model GroupMember {
+  id       String        @id @default(cuid())
+  groupId  String
+  userId   String
+  role     String        @default("MEMBER") // ADMIN | MEMBER
+  joinedAt DateTime      @default(now())
+
+  group    LanguageGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  user     User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([groupId, userId])
+  @@index([userId])
+}
+
+model GroupMessage {
+  id         String        @id @default(cuid())
+  groupId    String
+  senderId   String
+  ciphertext String
+  iv         String
+  authTag    String
+  createdAt  DateTime      @default(now())
+
+  group      LanguageGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  sender     User          @relation(fields: [senderId], references: [id], onDelete: Cascade)
+
+  @@index([groupId, createdAt])
+}
+
+model AudioSpace {
+  id           String                  @id @default(cuid())
+  groupId      String
+  hostId       String
+  title        String
+  languageCode String                  @default("kn")
+  isLive       Boolean                 @default(true)
+  startedAt    DateTime                @default(now())
+  endedAt      DateTime?
+
+  group        LanguageGroup           @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  host         User                    @relation("SpaceHost", fields: [hostId], references: [id], onDelete: Cascade)
+  participants AudioSpaceParticipant[]
+
+  @@index([groupId, isLive])
+  @@index([isLive, startedAt])
+}
+
+model AudioSpaceParticipant {
+  id         String     @id @default(cuid())
+  spaceId    String
+  userId     String
+  role       String     @default("LISTENER") // HOST | SPEAKER | LISTENER
+  handRaised Boolean    @default(false)
+  isMuted    Boolean    @default(true)
+  joinedAt   DateTime   @default(now())
+  lastSeenAt DateTime   @default(now())
+
+  space      AudioSpace @relation(fields: [spaceId], references: [id], onDelete: Cascade)
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([spaceId, userId])
+  @@index([spaceId, lastSeenAt])
 }

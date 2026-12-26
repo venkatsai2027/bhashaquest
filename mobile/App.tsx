@@ -27,6 +27,9 @@ import { ChatsScreen } from './src/screens/ChatsScreen';
 import { NotificationsScreen } from './src/screens/NotificationsScreen';
 import { ChatScreen } from './src/screens/ChatScreen';
 import { VoiceCallScreen } from './src/screens/VoiceCallScreen';
+import { GroupsSpacesScreen } from './src/screens/GroupsSpacesScreen';
+import { GroupChatScreen } from './src/screens/GroupChatScreen';
+import { AudioSpaceScreen } from './src/screens/AudioSpaceScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -158,6 +161,23 @@ function RootNavigator() {
             <Stack.Screen
               name="VoiceCall"
               component={VoiceCallScreen}
+              options={{ headerShown: false, gestureEnabled: false }}
+            />
+            <Stack.Screen
+              name="GroupsSpaces"
+              component={GroupsSpacesScreen}
+              options={{ title: 'Groups & Live Spaces' }}
+            />
+            <Stack.Screen
+              name="GroupChat"
+              component={GroupChatScreen}
+              options={({ route }: any) => ({
+                title: route.params?.name || 'Language Group',
+              })}
+            />
+            <Stack.Screen
+              name="AudioSpace"
+              component={AudioSpaceScreen}
               options={{ headerShown: false, gestureEnabled: false }}
             />
           </>

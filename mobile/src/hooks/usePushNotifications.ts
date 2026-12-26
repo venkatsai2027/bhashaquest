@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Alert, Platform } from 'react-native';
+import { Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import Constants from 'expo-constants';
 import { NavigationContainerRefWithCurrent } from '@react-navigation/native';
@@ -108,6 +108,11 @@ async function handleNotificationNavigation(
     });
   } else if (data.screen === 'Friends') {
     navigationRef.navigate('Friends');
+  } else if (data.screen === 'AudioSpace' && data.spaceId) {
+    navigationRef.navigate('AudioSpace', {
+      spaceId: data.spaceId,
+      title: data.title || 'Live Space',
+    });
   } else if (data.screen === 'Notifications') {
     navigationRef.navigate('Notifications');
   }

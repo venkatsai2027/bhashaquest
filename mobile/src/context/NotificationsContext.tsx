@@ -19,6 +19,7 @@ interface NotificationsContextValue {
   unreadNotifications: number;
   unreadMessages: number;
   pendingFriendRequests: number;
+  liveSpacesCount: number;
   incomingCall: IncomingCallPayload | null;
   dismissIncomingCall: (callId: string) => void;
   refreshSummary: () => Promise<void>;
@@ -28,6 +29,7 @@ const NotificationsContext = createContext<NotificationsContextValue>({
   unreadNotifications: 0,
   unreadMessages: 0,
   pendingFriendRequests: 0,
+  liveSpacesCount: 0,
   incomingCall: null,
   dismissIncomingCall: () => {},
   refreshSummary: async () => {},
@@ -38,6 +40,7 @@ export const NotificationsProvider: React.FC<{ children: React.ReactNode }> = ({
   const [unreadNotifications, setUnreadNotifications] = useState(0);
   const [unreadMessages, setUnreadMessages] = useState(0);
   const [pendingFriendRequests, setPendingFriendRequests] = useState(0);
+  const [liveSpacesCount, setLiveSpacesCount] = useState(0);
   const [incomingCall, setIncomingCall] = useState<IncomingCallPayload | null>(null);
   const dismissedCallsRef = useRef<Set<string>>(new Set());
   const appStateRef = useRef<AppStateStatus>(AppState.currentState);
@@ -54,6 +57,7 @@ export const NotificationsProvider: React.FC<{ children: React.ReactNode }> = ({
       setUnreadNotifications(Number(data.unreadNotifications || 0));
       setUnreadMessages(Number(data.unreadMessages || 0));
       setPendingFriendRequests(Number(data.pendingFriendRequests || 0));
+      setLiveSpacesCount(Number(data.liveSpacesCount || 0));
       const inc: IncomingCallPayload | null = data.incomingCall || null;
       if (inc && !dismissedCallsRef.current.has(inc.callId)) {
         setIncomingCall(inc);
@@ -70,6 +74,7 @@ export const NotificationsProvider: React.FC<{ children: React.ReactNode }> = ({
       setUnreadNotifications(0);
       setUnreadMessages(0);
       setPendingFriendRequests(0);
+      setLiveSpacesCount(0);
       setIncomingCall(null);
       return;
     }
@@ -100,6 +105,7 @@ export const NotificationsProvider: React.FC<{ children: React.ReactNode }> = ({
         unreadNotifications,
         unreadMessages,
         pendingFriendRequests,
+        liveSpacesCount,
         incomingCall,
         dismissIncomingCall,
         refreshSummary,

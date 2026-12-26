@@ -54,7 +54,7 @@ notificationsRouter.get('/summary', realtimeLimiter, requireAuth, async (req, re
     const now = new Date();
     const recentCallCutoff = new Date(now.getTime() - 90_000);
 
-    const [unreadNotifications, unreadMessages, pendingFriendRequests, activeIncomingCall] =
+    const [unreadNotifications, unreadMessages, pendingFriendRequests, activeIncomingCall, liveSpacesCount] =
       await Promise.all([
         prisma.appNotification.count({
           where: { userId, isRead: false },
@@ -93,10 +93,20 @@ notificationsRouter.get('/summary', realtimeLimiter, requireAuth, async (req, re
             },
           },
         }),
+        prisma.audioSpace.count({
+          where: {
+            isLive: true,
+            OR: [
+              { group: { isPublic: true } },
+              { group: { members: { some: { userId } } } },
+            ],
+          },
+        }),
       ]);
 
     res.json({
       unreadNotifications,
+      liveSpacesCount,
       unreadMessages,
       pendingFriendRequests,
       incomingCall: activeIncomingCall
