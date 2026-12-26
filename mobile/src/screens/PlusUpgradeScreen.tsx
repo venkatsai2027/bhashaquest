@@ -166,9 +166,9 @@ export const PlusUpgradeScreen: React.FC = () => {
             {isPlus ? '★ PRO PERKS UNLOCKED' : '📞 VOICE WALLET & TOP-UPS'}
           </Text>
         </View>
-        <Text style={styles.heroTitle}>{minsLeft} Voice Minutes Available</Text>
+        <Text style={styles.heroTitle}>{isPlus ? '∞ Unlimited Paid Voice Wallet' : `${minsLeft} Free Minutes Left Today`}</Text>
         <Text style={styles.heroSub}>
-          20 free mins every day • {walletMins} paid wallet mins (never expire) • No cap per user!
+          {isPlus ? `Paid wallet active (${walletMins} mins topped up) • Unlimited calls, no cap!` : '5 free mins every day • Watch an ad (+5m) or top up anytime — no cap per user!'}
         </Text>
       </View>
 
@@ -214,7 +214,7 @@ export const PlusUpgradeScreen: React.FC = () => {
                 </View>
               </View>
               <Text style={[styles.packSub, { color: palette.textSecondary }]}>
-                Never expires • No cap per user
+                Unlocks unlimited calling • No cap per user
               </Text>
             </View>
             <View style={styles.priceBtn}>

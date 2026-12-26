@@ -1,14 +1,14 @@
 import { prisma } from '../db/prisma';
 
-export const FREE_DAILY_CALL_MINUTES = 20;
+export const FREE_DAILY_CALL_MINUTES = 5;
 export const FREE_DAILY_CALL_SECONDS = FREE_DAILY_CALL_MINUTES * 60;
 export const REWARDED_BONUS_MINUTES = 5;
 export const REWARDED_BONUS_SECONDS = REWARDED_BONUS_MINUTES * 60;
 export const FREE_DAILY_MATCHES = 2;
 export const FREE_MATCH_DURATION_SECONDS = 5 * 60;
-export const PLUS_MATCH_DURATION_SECONDS = 60 * 60;
+export const PLUS_MATCH_DURATION_SECONDS = 24 * 60 * 60;
 export const FREE_DAILY_SPACES_HOSTED = 1;
-export const PLUS_CALL_SESSION_SECONDS = 4 * 60 * 60;
+export const PLUS_CALL_SESSION_SECONDS = 24 * 60 * 60;
 
 export const TALKTIME_PACKS = [
   { id: 'pack_5m', label: '+5 Extra Minutes', minutes: 5, seconds: 5 * 60, priceInr: 15, badge: 'Quick Top-Up' },
@@ -128,18 +128,20 @@ export async function getUserEntitlements(userId: string): Promise<UserEntitleme
     });
   }
 
-  const plusActive = isUserPlusActive(user, now);
+  const plusActive = isUserPlusActive(user, now) || user.paidCallSecondsBalance > 0;
   const usedSeconds = await getDailyVoiceUsedSeconds(userId, now);
   const totalAvailableSeconds =
     FREE_DAILY_CALL_SECONDS + user.dailyCallBonusSeconds + user.paidCallSecondsBalance;
-  const remainingCallSeconds = Math.max(0, totalAvailableSeconds - usedSeconds);
+  const remainingCallSeconds = plusActive
+    ? PLUS_CALL_SESSION_SECONDS
+    : Math.max(0, totalAvailableSeconds - usedSeconds);
 
   return {
     isPlus: plusActive,
     plusPlan: plusActive ? user.plusPlan || 'wallet_pro' : null,
     plusExpiresAt: plusActive && user.plusExpiresAt ? user.plusExpiresAt.toISOString() : null,
     speakingLevel: user.speakingLevel || 'beginner',
-    dailyCallLimitMinutes: Math.round(totalAvailableSeconds / 60),
+    dailyCallLimitMinutes: plusActive ? null : Math.round(totalAvailableSeconds / 60),
     dailyCallBonusMinutes: Math.round(user.dailyCallBonusSeconds / 60),
     paidCallWalletMinutes: Math.round(user.paidCallSecondsBalance / 60),
     dailyCallUsedSeconds: usedSeconds,

@@ -138,15 +138,14 @@ monetizationRouter.post('/wallet/buy-pack', requireAuth, async (req, res, next) 
     }
 
     const now = new Date();
-    const proUntil = new Date(now.getTime() + 30 * 24 * 60 * 60 * 1000);
-
+    
     await prisma.user.update({
       where: { id: userId },
       data: {
         paidCallSecondsBalance: { increment: pack.seconds },
         isPlus: true,
         plusPlan: pack.id,
-        plusExpiresAt: proUntil,
+        plusExpiresAt: null,
       },
     });
 

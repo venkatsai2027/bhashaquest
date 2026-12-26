@@ -174,7 +174,7 @@ export const SpeakingMatchScreen: React.FC = () => {
           </Text>
           <Text style={[styles.quotaSub, { color: palette.textSecondary }]}>
             {isPlus
-              ? 'Partner filters unlocked • 60-min practice calls'
+              ? 'Partner filters unlocked • Unlimited voice practice calls'
               : '5-min free matches • Tap for +5m Ad or ₹15 Top-Up'}
           </Text>
         </View>
