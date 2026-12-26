@@ -137,8 +137,6 @@ monetizationRouter.post('/wallet/buy-pack', requireAuth, async (req, res, next) 
       throw new AppError(400, 'Invalid talktime pack selected');
     }
 
-    const now = new Date();
-    
     await prisma.user.update({
       where: { id: userId },
       data: {
